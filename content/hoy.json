@@ -1,40 +1,21 @@
 {
-  "fecha": "Sábado 28 de noviembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Domingo 29 de noviembre de 2026",
+  "actualizado": "07:00 h",
   "clima": {
-    "max": 13,
-    "min": 6,
-    "texto": "Sábado frío, nublado y con lluvias ligeras en Santiago de Querétaro por la tormenta invernal y el frente frío número 8. Protección Civil estatal registró una mínima de 6° en la zona metropolitana y prevé una máxima cercana a 13°; en lo alto del Cerro del Zamorano, en Colón, cayó aguanieve hasta la madrugada. El SMN anticipa que los chubascos sigan el fin de semana, con mañanas frías y máximas que se recuperarán poco a poco.",
-    "lluvia": "Lluvias ligeras; posible aguanieve en zonas altas",
-    "viento": "Ligero a moderado, hasta 20 km/h con rachas de 35 km/h",
-    "fuente": "Protección Civil estatal y SMN (vía Expreso Querétaro y AlertaQro)"
+    "max": 22,
+    "min": 8,
+    "texto": "Domingo de recuperación en Santiago de Querétaro: el SMN prevé que cesen las lluvias de la primera tormenta invernal, que se debilita a una vaguada, con cielo mayormente despejado y ambiente fresco por la mañana. En zonas serranas del estado se esperan mínimas de 0 a 5 grados con posibles heladas. El frente frío número 9 entra por el norte y noreste del país.",
+    "lluvia": "Prácticamente nula",
+    "viento": "Ligero",
+    "fuente": "SMN (vía Panorama, TV Azteca Querétaro y Uno TV)"
   },
-  "municipios": [
-    {
-      "nombre": "San Juan del Río",
-      "max": 12.6,
-      "min": 5.7,
-      "lluvia": "75 % de probabilidad de lluvia"
-    },
-    {
-      "nombre": "Amealco de Bonfil",
-      "max": 7,
-      "min": 3,
-      "lluvia": "Lluvia ligera; mínima prevista de hasta 0°"
-    },
-    {
-      "nombre": "Sierra (San Joaquín y Pinal de Amoles)",
-      "max": 10,
-      "min": 5,
-      "lluvia": "Lluvia ligera; posible aguanieve en zonas altas"
-    }
-  ],
+  "municipios": [],
   "vialidades": [
     {
-      "nombre": "Autopista México-Querétaro",
-      "icono": "57D",
+      "nombre": "San Juan del Río: cierres por carrera",
+      "icono": "SJR",
       "color": "#b45309",
-      "estado": "Capufe reportó reducción de carriles hacia la CDMX en los km 50, 55 y 56 por accidentes de tractocamiones y maniobras de retiro; pavimento mojado. Emergencias al 074.",
+      "estado": "Este domingo de 6:00 a 10:00 se cierran tramos de Paso de los Guzmán, Av. Ayuntamiento, Av. General Felipe Ángeles, Paseo de la Venta, tramo Panamericana, Canal de Santa Clara, Camino Real del Espíritu Santo y Av. Maravillas por un evento deportivo.",
       "nivel": "warn"
     },
     {
@@ -54,8 +35,8 @@
   ],
   "avisos": [
     {
-      "titulo": "Tormenta invernal: lluvia y frío todo el fin de semana",
-      "texto": "Protección Civil estatal registró mínimas de 6° en la zona metropolitana, 3° en Amealco y 5° en Huimilpan, San Joaquín y Pinal de Amoles. El SMN prevé que los chubascos sigan el fin de semana. Maneja con precaución en pavimento mojado y no uses calentones dentro de casa. Emergencias al 911.",
+      "titulo": "Mañanas frías y posibles heladas en la sierra",
+      "texto": "La tormenta invernal se debilita y el SMN prevé que este domingo cesen las lluvias en Querétaro, pero en zonas serranas se esperan mínimas de 0 a 5 grados con posibles heladas. No uses calentones dentro de casa. Emergencias al 911.",
       "nivel": "warn"
     },
     {
@@ -72,11 +53,6 @@
       "titulo": "Costales gratis en La Cañada",
       "texto": "El Marqués entrega costales sin costo a vecinos de La Cañada en la Unidad Deportiva, de lunes a viernes de 8:30 a 16:00, con solicitud y comprobante de domicilio. Lleva tu propio transporte.",
       "nivel": "ok"
-    },
-    {
-      "titulo": "San Juan del Río: parques cerrados hoy",
-      "texto": "Los parques municipales de San Juan del Río siguen cerrados este sábado 28 de noviembre y se cancelan las actividades deportivas al aire libre por el clima.",
-      "nivel": "warn"
     },
     {
       "titulo": "Pasaporte: citas gratuitas y de un día para otro",
@@ -220,8 +196,8 @@
       "texto": "Décima edición del Festival Oxímoron en el Centro de las Artes y el Museo Anbanica"
     },
     {
-      "hora": "Sábado 28, 19:00 y 21:10",
-      "texto": "Liguilla, vuelta de cuartos de final: Atlas vs. Toluca (Estadio Jalisco) y América vs. Monterrey (Estadio Azteca)"
+      "hora": "Domingo 29, 6:00 a 10:00",
+      "texto": "Carrera con cierres viales en San Juan del Río (Paso de los Guzmán, Av. Ayuntamiento, Paseo de la Venta y otras)"
     },
     {
       "hora": "Domingo 29, 19:07 y 21:00",
@@ -232,20 +208,16 @@
       "texto": "Feria Ganadera: El Trono de México pospuso su presentación del viernes por el clima; nueva fecha por anunciar en sus redes"
     },
     {
-      "hora": "Sábado 28",
-      "texto": "Feria Ganadera: Ha*Ash en el Teatro del Pueblo (entrada general de 100 pesos)"
-    },
-    {
-      "hora": "Sábado 28, 9:00",
-      "texto": "Abre la pista de hielo gratuita del Festival Alegría en San Juan del Río (Independencia esq. Vicente Guerrero), de 9:00 a 14:00 y de 16:00 a 21:00; se pide CURP impresa"
-    },
-    {
       "hora": "Domingo 29",
       "texto": "Feria Ganadera: Alameños de la Sierra en el Teatro del Pueblo y María José en el Palenque"
     },
     {
       "hora": "Domingo 29, 17:00",
       "texto": "Encendido del árbol navideño en Patio Querétaro, con espectáculo de Plaza Sésamo"
+    },
+    {
+      "hora": "Domingo 29, 20:00",
+      "texto": "Encendido del pino navideño del Festival Alegría en San Juan del Río"
     },
     {
       "hora": "Hasta el 30 de noviembre",

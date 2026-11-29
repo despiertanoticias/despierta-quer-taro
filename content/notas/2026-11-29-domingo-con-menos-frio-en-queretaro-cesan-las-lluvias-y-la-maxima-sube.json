@@ -1,0 +1,26 @@
+{
+  "titulo": "Domingo con menos frío en Querétaro: cesan las lluvias y la máxima sube a 22 grados",
+  "seccion": "queretaro",
+  "fecha": "2026-11-29T06:55",
+  "resumen": "Tras dos días de lluvia y frío por la primera tormenta invernal, el SMN prevé que este domingo mejoren las condiciones en Querétaro y dejen de caer chubascos. El pronóstico para la capital es de cielo mayormente despejado, con mínima de 8 y máxima de 22 grados. A nivel nacional, la tormenta se debilita a una vaguada y el frente frío número 9 entra por el norte y noreste del país; en zonas serranas de Querétaro se esperan mínimas de 0 a 5 grados con posibles heladas.",
+  "cuerpo": "",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Panorama",
+      "enlace": "https://www.panoramaweb.com.mx/tendencias/2026/11/28/clima-en-queretaro-pronostico-para-este-domingo-29-de-noviembre-55252.html"
+    },
+    {
+      "medio": "TV Azteca Querétaro",
+      "enlace": "https://www.aztecaqueretaro.com/noticias/tormenta-invernal-mantiene-su-paso-por-queretaro-estas-seran-la-zonas-con-mas-frio/"
+    },
+    {
+      "medio": "Uno TV",
+      "enlace": "https://www.unotv.com/clima/clima-mexico-hoy-29-de-noviembre-2026-tormenta-invernal-y-frente-frio-mantendran-las-lluvias-y-bajas-temperaturas/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
