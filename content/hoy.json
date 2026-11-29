@@ -1,13 +1,13 @@
 {
   "fecha": "Sábado 28 de noviembre de 2026",
-  "actualizado": "07:45 h",
+  "actualizado": "18:55 h",
   "clima": {
-    "max": 12,
-    "min": 7,
-    "texto": "Sábado frío y nublado en Santiago de Querétaro, con lluvias ligeras a moderadas por la primera tormenta invernal. Protección Civil estatal prevé máximas cercanas a 12° y mínimas de 7° en la zona metropolitana; el SMN anticipa heladas de 0 a 5° en la sierra y posible nieve o aguanieve por encima de 2,800 metros. Desde el domingo las temperaturas subirían y bajaría la probabilidad de lluvia.",
-    "lluvia": "Lluvia ligera a moderada; chubascos de 5 a 25 mm en el estado",
-    "viento": "Rachas de 30 a 50 km/h en el estado",
-    "fuente": "Protección Civil estatal (vía Amanecer Querétaro) y SMN (vía Rotativo y Uno TV)"
+    "max": 13,
+    "min": 6,
+    "texto": "Sábado frío, nublado y con lluvias ligeras en Santiago de Querétaro por la tormenta invernal y el frente frío número 8. Protección Civil estatal registró una mínima de 6° en la zona metropolitana y prevé una máxima cercana a 13°; en lo alto del Cerro del Zamorano, en Colón, cayó aguanieve hasta la madrugada. El SMN anticipa que los chubascos sigan el fin de semana, con mañanas frías y máximas que se recuperarán poco a poco.",
+    "lluvia": "Lluvias ligeras; posible aguanieve en zonas altas",
+    "viento": "Ligero a moderado, hasta 20 km/h con rachas de 35 km/h",
+    "fuente": "Protección Civil estatal y SMN (vía Expreso Querétaro y AlertaQro)"
   },
   "municipios": [
     {
@@ -17,13 +17,26 @@
       "lluvia": "75 % de probabilidad de lluvia"
     },
     {
+      "nombre": "Amealco de Bonfil",
+      "max": 7,
+      "min": 3,
+      "lluvia": "Lluvia ligera; mínima prevista de hasta 0°"
+    },
+    {
       "nombre": "Sierra (San Joaquín y Pinal de Amoles)",
-      "max": 11,
-      "min": 4,
-      "lluvia": "Lluvia ligera a moderada; heladas"
+      "max": 10,
+      "min": 5,
+      "lluvia": "Lluvia ligera; posible aguanieve en zonas altas"
     }
   ],
   "vialidades": [
+    {
+      "nombre": "Autopista México-Querétaro",
+      "icono": "57D",
+      "color": "#b45309",
+      "estado": "Capufe reportó reducción de carriles hacia la CDMX en los km 50, 55 y 56 por accidentes de tractocamiones y maniobras de retiro; pavimento mojado. Emergencias al 074.",
+      "nivel": "warn"
+    },
     {
       "nombre": "Qrobús",
       "icono": "QB",
@@ -41,8 +54,13 @@
   ],
   "avisos": [
     {
-      "titulo": "Tormenta invernal: frío, lluvia y heladas en la sierra",
-      "texto": "El SMN prevé chubascos de 5 a 25 mm, rachas de viento de 30 a 50 km/h, heladas de 0 a 5° en la sierra y posible nieve o aguanieve por encima de 2,800 metros este sábado. Protección Civil estatal mantiene vigilancia con las unidades municipales; maneja con precaución en pavimento mojado y no tires basura en las coladeras. Emergencias al 911.",
+      "titulo": "Tormenta invernal: lluvia y frío todo el fin de semana",
+      "texto": "Protección Civil estatal registró mínimas de 6° en la zona metropolitana, 3° en Amealco y 5° en Huimilpan, San Joaquín y Pinal de Amoles. El SMN prevé que los chubascos sigan el fin de semana. Maneja con precaución en pavimento mojado y no uses calentones dentro de casa. Emergencias al 911.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Cerro del Zamorano: acceso cerrado",
+      "texto": "Cayó aguanieve en la zona de Las Antenas, en lo alto del Cerro del Zamorano (Colón). El acceso está restringido y el municipio pide no subir hasta nuevo aviso por frío, niebla y superficies resbaladizas.",
       "nivel": "warn"
     },
     {
@@ -204,6 +222,10 @@
     {
       "hora": "Sábado 28, 19:00 y 21:10",
       "texto": "Liguilla, vuelta de cuartos de final: Atlas vs. Toluca (Estadio Jalisco) y América vs. Monterrey (Estadio Azteca)"
+    },
+    {
+      "hora": "Domingo 29, 19:07 y 21:00",
+      "texto": "Liguilla, vuelta de cuartos: Chivas vs. Pachuca (Estadio Akron) y Cruz Azul vs. León (Estadio Banorte)"
     },
     {
       "hora": "Pendiente",
