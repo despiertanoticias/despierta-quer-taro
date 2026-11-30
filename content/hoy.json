@@ -1,13 +1,13 @@
 {
-  "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "19:00 h",
+  "fecha": "Lunes 30 de noviembre de 2026",
+  "actualizado": "06:55 h",
   "clima": {
     "max": 22,
-    "min": 8,
-    "texto": "La primera tormenta invernal dejó de afectar a Querétaro: Protección Civil estatal reportó este domingo cielo despejado, viento ligero y solo lluvias ligeras en Colón y Tolimán, sin afectaciones. Las mínimas fueron de 4 °C en Amealco y 6 °C en San Juan del Río, Huimilpan, Cadereyta y otros municipios; las máximas llegaron a 27 °C en Jalpan y Arroyo Seco. Para el lunes, Meteored prevé en la capital máxima de 22 °C, mínima de 5 °C y sin lluvia.",
-    "lluvia": "Prácticamente nula",
+    "min": 5,
+    "texto": "Lunes frío por la mañana y soleado por la tarde. El SMN ubica a Querétaro entre los estados con mínimas de 0 a 5 °C y posibles heladas en zonas serranas, por la masa de aire del frente frío 9; no se esperan lluvias fuertes en el estado. Para la capital, Meteored prevé máxima de 22 °C y mínima de 5 °C.",
+    "lluvia": "Sin lluvia prevista",
     "viento": "Ligero",
-    "fuente": "SMN y Protección Civil estatal (vía Código Qro), Panorama y Meteored"
+    "fuente": "SMN (vía López-Dóriga e Infobae) y Meteored"
   },
   "municipios": [],
   "vialidades": [
@@ -29,12 +29,17 @@
   "avisos": [
     {
       "titulo": "Mañanas frías en la sierra y el sur del estado",
-      "texto": "La tormenta invernal ya no afecta a Querétaro, pero las mañanas siguen frías: este domingo Amealco registró 4 °C. No uses calentones dentro de casa. Emergencias al 911.",
+      "texto": "El SMN prevé este lunes mínimas de 0 a 5 °C con posibles heladas en la sierra queretana. No uses calentones dentro de casa. Emergencias al 911.",
       "nivel": "warn"
     },
     {
       "titulo": "Cerro del Zamorano: acceso cerrado",
       "texto": "Cayó aguanieve en la zona de Las Antenas, en lo alto del Cerro del Zamorano (Colón). El acceso está restringido y el municipio pide no subir hasta nuevo aviso por frío, niebla y superficies resbaladizas.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Alerta por Ozempic y Saxenda falsificados",
+      "texto": "Cofepris pide no comprar Ozempic de los lotes PP5K617 y PP7K381, Saxenda del lote MZF3L04, Ozempic o Saxenda de los lotes MP5B060 y MP5B896, ni plumas de semaglutida genérica sin registro vendidas en internet o redes sociales. Revisa que el empaque esté en español y tenga registro sanitario.",
       "nivel": "warn"
     },
     {
@@ -118,8 +123,8 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Feria Ganadera: último día el lunes 30",
-      "texto": "La FIGQ cierra el lunes 30 de noviembre con Banda MS en el Teatro del Pueblo del Ecocentro Expositor (El Marqués). Entrada general de 100 pesos con acceso al Teatro del Pueblo.",
+      "titulo": "Feria Ganadera: hoy es el último día",
+      "texto": "La FIGQ cierra este lunes 30 de noviembre con Banda MS en el Teatro del Pueblo del Ecocentro Expositor (El Marqués). Entrada general de 100 pesos con acceso al Teatro del Pueblo.",
       "nivel": "ok"
     },
     {
@@ -133,7 +138,7 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Predial: lunes 30, último día del 80 % de descuento",
+      "titulo": "Predial: hoy vence el 80 % de descuento",
       "texto": "El Municipio de Querétaro descuenta 80 % en multas, recargos y gastos de ejecución del predial con rezago, y 80 % en recargos de Traslado de Dominio, hasta el 30 de noviembre. Pago en Centro Cívico, delegaciones, Recaudamóvil o en línea; informes al 442 238 7700.",
       "nivel": "ok"
     },
@@ -179,7 +184,7 @@
     },
     {
       "titulo": "Festival Alegría en San Juan del Río: desde el 28 de noviembre",
-      "texto": "Pista de hielo gratuita en Independencia esquina Vicente Guerrero del 28 de noviembre al 12 de diciembre (se pide CURP impresa), encendido del pino el 29 a las 20:00 y desfile navideño el 9 de diciembre a las 19:00, con cierres viales en el centro.",
+      "texto": "Pista de hielo gratuita en Independencia esquina Vicente Guerrero hasta el 12 de diciembre (se pide CURP impresa) y desfile navideño el 9 de diciembre a las 19:00, con cierres viales en el centro.",
       "nivel": "ok"
     }
   ],
@@ -189,39 +194,23 @@
       "texto": "Décima edición del Festival Oxímoron en el Centro de las Artes y el Museo Anbanica"
     },
     {
-      "hora": "Domingo 29, 19:07 y 21:00",
-      "texto": "Liguilla, vuelta de cuartos: Chivas vs. Pachuca (Estadio Akron) y Cruz Azul vs. León (Estadio Banorte)"
-    },
-    {
       "hora": "Pendiente",
       "texto": "Feria Ganadera: El Trono de México pospuso su presentación del viernes por el clima; nueva fecha por anunciar en sus redes"
     },
     {
-      "hora": "Domingo 29",
-      "texto": "Feria Ganadera: Los Alameños de la Sierra en el Teatro del Pueblo y María José en el Palenque"
-    },
-    {
-      "hora": "Domingo 29, 20:00",
-      "texto": "Encendido del pino navideño del Festival Alegría en San Juan del Río"
-    },
-    {
-      "hora": "Domingo 29, 20:00",
-      "texto": "Callejoneada gratuita con la Estudiantina de Tequisquiapan desde el kiosco de la Plaza Principal"
-    },
-    {
-      "hora": "Lunes 30",
+      "hora": "Hoy",
       "texto": "Clausura de la Feria Ganadera con Banda MS en el Teatro del Pueblo"
     },
     {
-      "hora": "Lunes 30",
+      "hora": "Hoy",
       "texto": "El Consejo General del INE discute la asignación de diputaciones plurinominales para 2027"
     },
     {
-      "hora": "Hasta el 30 de noviembre",
+      "hora": "Último día",
       "texto": "Exposición fotográfica «Una economía entrelazada con la naturaleza» en la Galería Perimetral de la Alameda Hidalgo"
     },
     {
-      "hora": "Hasta el 30 de noviembre",
+      "hora": "Último día",
       "texto": "Exposición itinerante de Santiago Carbonell en el Museo de la Muñeca Artesanal de Amealco"
     },
     {
