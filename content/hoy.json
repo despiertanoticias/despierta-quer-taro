@@ -1,23 +1,16 @@
 {
   "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "07:00 h",
+  "actualizado": "19:00 h",
   "clima": {
     "max": 22,
     "min": 8,
-    "texto": "Domingo de recuperación en Santiago de Querétaro: el SMN prevé que cesen las lluvias de la primera tormenta invernal, que se debilita a una vaguada, con cielo mayormente despejado y ambiente fresco por la mañana. En zonas serranas del estado se esperan mínimas de 0 a 5 grados con posibles heladas. El frente frío número 9 entra por el norte y noreste del país.",
+    "texto": "La primera tormenta invernal dejó de afectar a Querétaro: Protección Civil estatal reportó este domingo cielo despejado, viento ligero y solo lluvias ligeras en Colón y Tolimán, sin afectaciones. Las mínimas fueron de 4 °C en Amealco y 6 °C en San Juan del Río, Huimilpan, Cadereyta y otros municipios; las máximas llegaron a 27 °C en Jalpan y Arroyo Seco. Para el lunes, Meteored prevé en la capital máxima de 22 °C, mínima de 5 °C y sin lluvia.",
     "lluvia": "Prácticamente nula",
     "viento": "Ligero",
-    "fuente": "SMN (vía Panorama, TV Azteca Querétaro y Uno TV)"
+    "fuente": "SMN y Protección Civil estatal (vía Código Qro), Panorama y Meteored"
   },
   "municipios": [],
   "vialidades": [
-    {
-      "nombre": "San Juan del Río: cierres por carrera",
-      "icono": "SJR",
-      "color": "#b45309",
-      "estado": "Este domingo de 6:00 a 10:00 se cierran tramos de Paso de los Guzmán, Av. Ayuntamiento, Av. General Felipe Ángeles, Paseo de la Venta, tramo Panamericana, Canal de Santa Clara, Camino Real del Espíritu Santo y Av. Maravillas por un evento deportivo.",
-      "nivel": "warn"
-    },
     {
       "nombre": "Qrobús",
       "icono": "QB",
@@ -35,8 +28,8 @@
   ],
   "avisos": [
     {
-      "titulo": "Mañanas frías y posibles heladas en la sierra",
-      "texto": "La tormenta invernal se debilita y el SMN prevé que este domingo cesen las lluvias en Querétaro, pero en zonas serranas se esperan mínimas de 0 a 5 grados con posibles heladas. No uses calentones dentro de casa. Emergencias al 911.",
+      "titulo": "Mañanas frías en la sierra y el sur del estado",
+      "texto": "La tormenta invernal ya no afecta a Querétaro, pero las mañanas siguen frías: este domingo Amealco registró 4 °C. No uses calentones dentro de casa. Emergencias al 911.",
       "nivel": "warn"
     },
     {
@@ -110,13 +103,13 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Primer caso de influenza de la temporada",
-      "texto": "La Secretaría de Salud estatal confirmó el primer contagio de influenza de la temporada invernal. Vacúnate en centros de salud y unidades de medicina familiar.",
+      "titulo": "Influenza: 9 casos en la temporada",
+      "texto": "La Secretaría de Salud estatal suma nueve casos de influenza al 27 de noviembre, todos en el municipio de Querétaro, sin defunciones. Vacúnate en los 198 centros de salud del estado.",
       "nivel": "warn"
     },
     {
       "titulo": "Vacunación contra influenza: módulo en Plaza de Armas",
-      "texto": "La Secretaría de Salud estatal vacuna en centros de salud, en un módulo en Plaza de Armas de 8:30 a 14:00 y en jornadas itinerantes los fines de semana. La campaña lleva 22 % de avance.",
+      "texto": "La Secretaría de Salud estatal vacuna en 198 centros de salud de los 18 municipios y en un módulo en Plaza de Armas, de lunes a viernes de 8:30 a 13:30. Van 276 mil 201 dosis aplicadas, 41 % de la meta.",
       "nivel": "ok"
     },
     {
@@ -125,8 +118,8 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Feria Ganadera: hasta el 30 de noviembre",
-      "texto": "En el Ecocentro Expositor (El Marqués). Entrada general de 100 pesos con acceso al Teatro del Pueblo; estacionamiento de 100 pesos y Palenque con boleto aparte. Operativo de seguridad con 1,669 elementos, siete ambulancias y 30 paramédicos.",
+      "titulo": "Feria Ganadera: último día el lunes 30",
+      "texto": "La FIGQ cierra el lunes 30 de noviembre con Banda MS en el Teatro del Pueblo del Ecocentro Expositor (El Marqués). Entrada general de 100 pesos con acceso al Teatro del Pueblo.",
       "nivel": "ok"
     },
     {
@@ -140,7 +133,7 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Predial: 80 % de descuento en multas y recargos",
+      "titulo": "Predial: lunes 30, último día del 80 % de descuento",
       "texto": "El Municipio de Querétaro descuenta 80 % en multas, recargos y gastos de ejecución del predial con rezago, y 80 % en recargos de Traslado de Dominio, hasta el 30 de noviembre. Pago en Centro Cívico, delegaciones, Recaudamóvil o en línea; informes al 442 238 7700.",
       "nivel": "ok"
     },
@@ -196,10 +189,6 @@
       "texto": "Décima edición del Festival Oxímoron en el Centro de las Artes y el Museo Anbanica"
     },
     {
-      "hora": "Domingo 29, 6:00 a 10:00",
-      "texto": "Carrera con cierres viales en San Juan del Río (Paso de los Guzmán, Av. Ayuntamiento, Paseo de la Venta y otras)"
-    },
-    {
       "hora": "Domingo 29, 19:07 y 21:00",
       "texto": "Liguilla, vuelta de cuartos: Chivas vs. Pachuca (Estadio Akron) y Cruz Azul vs. León (Estadio Banorte)"
     },
@@ -209,15 +198,23 @@
     },
     {
       "hora": "Domingo 29",
-      "texto": "Feria Ganadera: Alameños de la Sierra en el Teatro del Pueblo y María José en el Palenque"
-    },
-    {
-      "hora": "Domingo 29, 17:00",
-      "texto": "Encendido del árbol navideño en Patio Querétaro, con espectáculo de Plaza Sésamo"
+      "texto": "Feria Ganadera: Los Alameños de la Sierra en el Teatro del Pueblo y María José en el Palenque"
     },
     {
       "hora": "Domingo 29, 20:00",
       "texto": "Encendido del pino navideño del Festival Alegría en San Juan del Río"
+    },
+    {
+      "hora": "Domingo 29, 20:00",
+      "texto": "Callejoneada gratuita con la Estudiantina de Tequisquiapan desde el kiosco de la Plaza Principal"
+    },
+    {
+      "hora": "Lunes 30",
+      "texto": "Clausura de la Feria Ganadera con Banda MS en el Teatro del Pueblo"
+    },
+    {
+      "hora": "Lunes 30",
+      "texto": "El Consejo General del INE discute la asignación de diputaciones plurinominales para 2027"
     },
     {
       "hora": "Hasta el 30 de noviembre",
