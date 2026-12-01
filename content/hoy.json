@@ -1,47 +1,33 @@
 {
-  "fecha": "Lunes 30 de noviembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Martes 1 de diciembre de 2026",
+  "actualizado": "06:55 h",
   "clima": {
-    "max": 22,
-    "min": 6,
-    "texto": "Tarde soleada y noche fresca en la capital: Meteored prevé 12 °C a las 21:00 y 10 °C a medianoche, sin lluvia. Protección Civil estatal envió alertas preventivas por frío para la Sierra Gorda y prevé mínimas de 2 a 3 °C esta semana en Amealco, San Joaquín y Pinal de Amoles. Para el martes, Meteored pronostica 24 °C de máxima y 8 °C de mínima, soleado.",
+    "max": 24,
+    "min": 8,
+    "texto": "Mañana fría y día soleado en la capital: Meteored prevé 24 °C de máxima y 8 °C de mínima, sin lluvia; Protección Civil estatal estima máximas cercanas a 23 °C y mínimas de hasta 6 °C esta semana por el frente frío número 9. El SMN prevé heladas de 0 a 5 °C en las zonas serranas de Querétaro. Hoy arranca el operativo invernal estatal.",
     "lluvia": "0 %",
     "viento": "Del este, de 11 a 27 km/h",
-    "fuente": "Meteored, AlertaQro y Protección Civil estatal (vía Quadratín y Expreso)"
+    "fuente": "Meteored, SMN (vía Infobae) y Protección Civil estatal (vía Expreso)"
   },
   "municipios": [],
   "vialidades": [
     {
-      "nombre": "Libramiento Norponiente",
-      "icono": "LN",
-      "color": "#b45309",
-      "estado": "Carambola de cuatro vehículos por la tarde, sentido Celaya, a la altura de Huertas La Joya; sin lesionados. El tránsito se desvió a laterales y la vía se liberó de forma gradual.",
-      "nivel": "warn"
-    },
-    {
-      "nombre": "Avenida Zaragoza",
-      "icono": "AZ",
-      "color": "#b45309",
-      "estado": "Bloqueo momentáneo por la tarde hacia Calzada de los Arcos, de personas que denuncian presunto fraude con terrenos en Huimilpan.",
-      "nivel": "warn"
-    },
-    {
       "nombre": "Autopista México-Querétaro",
       "icono": "57D",
       "color": "#b45309",
-      "estado": "Sin accidentes ni bloqueos reportados por la mañana. Desde hoy sube la caseta de Palmillas: de 113 a 115 pesos en auto.",
+      "estado": "Sin reportes de cierres esta mañana. Ayer, un choque entre dos camiones de personal en el km 191 dejó tres lesionados y carga vehicular hacia Querétaro. Caseta de Palmillas: 115 pesos en auto desde el 30 de noviembre.",
       "nivel": "ok"
     }
   ],
   "avisos": [
     {
-      "titulo": "Operativo invernal desde el martes",
-      "texto": "Protección Civil estatal arranca el operativo invernal el 1 de diciembre y envió alertas por SMS para la Sierra Gorda, donde se vigila posible aguanieve en Pinal de Amoles y San Joaquín. Pinal ya tuvo su primera helada. No uses calentones dentro de casa; emergencias al 911.",
+      "titulo": "Operativo invernal arranca hoy",
+      "texto": "Protección Civil estatal inicia este 1 de diciembre el operativo invernal con autoridades de los tres órdenes de gobierno. Hay alertas preventivas por SMS para la Sierra Gorda y vigilancia por posible aguanieve en Pinal de Amoles y San Joaquín. No uses calentones dentro de casa; emergencias al 911.",
       "nivel": "warn"
     },
     {
-      "titulo": "Casetas más caras desde hoy",
-      "texto": "Capufe aumentó sus tarifas desde el 30 de noviembre: en Palmillas el automóvil pasa de 113 a 115 pesos.",
+      "titulo": "Casetas más caras",
+      "texto": "Desde el 30 de noviembre rigen las nuevas tarifas de Capufe: en Palmillas el automóvil pasa de 113 a 115 pesos.",
       "nivel": "warn"
     },
     {
@@ -135,11 +121,6 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Feria Ganadera: hoy es el último día",
-      "texto": "La FIGQ cierra este lunes 30 de noviembre con Banda MS en el Teatro del Pueblo del Ecocentro Expositor (El Marqués). Entrada general de 100 pesos con acceso al Teatro del Pueblo.",
-      "nivel": "ok"
-    },
-    {
       "titulo": "Gusano barrenador: 9 casos en 2026",
       "texto": "La SESEQ suma nueve casos de miasis por gusano barrenador en 2026 y una defunción confirmada; investiga si una segunda muerte, en Pinal de Amoles, se debió a esta causa. Mantén las heridas limpias y cubiertas, no te automediques y acude a tu unidad de salud si notas dolor intenso, secreción, mal olor o larvas.",
       "nivel": "warn"
@@ -148,11 +129,6 @@
       "titulo": "Luces navideñas: precaución",
       "texto": "Protección Civil estatal pide instalar luces y cables lejos de las líneas eléctricas, luego de que dos personas se electrocutaran en Acequia Blanca al colocar adornos.",
       "nivel": "warn"
-    },
-    {
-      "titulo": "Predial: hoy vence el 80 % de descuento",
-      "texto": "El Municipio de Querétaro descuenta 80 % en multas, recargos y gastos de ejecución del predial con rezago, y 80 % en recargos de Traslado de Dominio, hasta el 30 de noviembre. Pago en Centro Cívico, delegaciones, Recaudamóvil o en línea; informes al 442 238 7700.",
-      "nivel": "ok"
     },
     {
       "titulo": "Credencial del INE: plazo al 25 de enero",
@@ -202,52 +178,48 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy, 20:00",
-      "texto": "Inicia el Festival de Coros «Los Niños le Cantan a la Navidad» en el Templo de Teresitas; sigue hasta el viernes 4 de diciembre"
-    },
-    {
-      "hora": "En receso",
-      "texto": "La sesión del Consejo General del INE sobre diputaciones plurinominales quedó suspendida tras la toma del pleno por la oposición"
-    },
-    {
-      "hora": "Martes 1 de diciembre, 19:00",
+      "hora": "Hoy, 19:00",
       "texto": "Encendido del Árbol de la Amistad y del Nacimiento Monumental en el Jardín de la Corregidora"
+    },
+    {
+      "hora": "Hasta el viernes 4 de diciembre",
+      "texto": "Festival de Coros «Los Niños le Cantan a la Navidad» en el Templo de Teresitas"
     },
     {
       "hora": "Miércoles 2 de diciembre",
       "texto": "El Gobierno estatal presenta el operativo vial por las obras del tren en la calle Invierno"
     },
     {
-      "hora": "25 de noviembre al 3 de diciembre",
+      "hora": "Hasta el 3 de diciembre",
       "texto": "Décima edición del Festival Oxímoron en el Centro de las Artes y el Museo Anbanica"
     },
     {
-      "hora": "Pendiente",
-      "texto": "Feria Ganadera: El Trono de México pospuso su presentación del viernes por el clima; nueva fecha por anunciar en sus redes"
+      "hora": "3, 4 y 5 de diciembre, 16:00 y 19:00",
+      "texto": "«Fantasía sobre Hielo», seis funciones gratuitas en El Marqués (requieren pulsera); patinaje libre el sábado 5 de 10:00 a 13:00"
     },
     {
-      "hora": "Hoy",
-      "texto": "Clausura de la Feria Ganadera con Banda MS en el Teatro del Pueblo"
+      "hora": "Viernes 4 de diciembre",
+      "texto": "Abre la segunda tienda de Costco en Querétaro, en Corregidora"
     },
     {
-      "hora": "Último día",
-      "texto": "Exposición fotográfica «Una economía entrelazada con la naturaleza» en la Galería Perimetral de la Alameda Hidalgo"
-    },
-    {
-      "hora": "Último día",
-      "texto": "Exposición itinerante de Santiago Carbonell en el Museo de la Muñeca Artesanal de Amealco"
+      "hora": "Viernes 4 de diciembre, 19:00",
+      "texto": "Encendido de la Villa Navideña de El Marqués en el Centro Municipal de Jesús María; abre fines de semana hasta el 20 de diciembre"
     },
     {
       "hora": "Hasta el 6 de diciembre",
       "texto": "Exposiciones «Julio Castillo: hombre y obra» y «Ecos de la Bodega 2.0» en la Galería Libertad"
     },
     {
+      "hora": "Jueves 10 de diciembre, 19:00",
+      "texto": "Coronación de la Reina de las Fiestas de Navidad 2026 en el Auditorio Josefa Ortiz de Domínguez"
+    },
+    {
       "hora": "Hasta el 10 de enero",
       "texto": "Exposición «Abelardo Ávila y sus contemporáneos» en el Museo de la Restauración de la República, entrada libre"
     },
     {
-      "hora": "Viernes 4 de diciembre, 19:00",
-      "texto": "Encendido de la Villa Navideña de El Marqués en el Centro Municipal de Jesús María; abre fines de semana hasta el 20 de diciembre"
+      "hora": "Pendiente",
+      "texto": "Feria Ganadera: El Trono de México pospuso su presentación por el clima; nueva fecha por anunciar en sus redes"
     }
   ]
 }
