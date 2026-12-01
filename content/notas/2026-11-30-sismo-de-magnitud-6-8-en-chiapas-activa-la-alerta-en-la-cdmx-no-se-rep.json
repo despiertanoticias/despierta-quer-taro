@@ -1,0 +1,22 @@
+{
+  "titulo": "Sismo de magnitud 6.8 en Chiapas activa la alerta en la CDMX; no se reportan daños",
+  "seccion": "nacional",
+  "fecha": "2026-11-30T18:46",
+  "resumen": "El Servicio Sismológico Nacional registró a las 7:36 un sismo de magnitud preliminar 6.8 a 30 kilómetros al suroeste de Tonalá, Chiapas, con 80 kilómetros de profundidad. La alerta sísmica sonó en la Ciudad de México, donde se desalojó el salón de la mañanera. La presidenta Claudia Sheinbaum informó que no hubo afectaciones en la capital ni en Chiapas, y el gobernador Eduardo Ramírez reportó saldo blanco.",
+  "cuerpo": "",
+  "imagen_tema": "zocalo",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/mexico/2026/11/30/empezamos-movidos-sheinbaum-informa-que-no-hay-danos-tras-sismo-de-68-en-chiapas/"
+    },
+    {
+      "medio": "Excélsior",
+      "enlace": "https://www.excelsior.com.mx/nacional/sismo-hoy-30-noviembre-2026-chiapas-activa-alerta-sismica"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}

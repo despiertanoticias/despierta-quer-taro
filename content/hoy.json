@@ -1,35 +1,47 @@
 {
   "fecha": "Lunes 30 de noviembre de 2026",
-  "actualizado": "06:55 h",
+  "actualizado": "18:55 h",
   "clima": {
     "max": 22,
-    "min": 5,
-    "texto": "Lunes frío por la mañana y soleado por la tarde. El SMN ubica a Querétaro entre los estados con mínimas de 0 a 5 °C y posibles heladas en zonas serranas, por la masa de aire del frente frío 9; no se esperan lluvias fuertes en el estado. Para la capital, Meteored prevé máxima de 22 °C y mínima de 5 °C.",
-    "lluvia": "Sin lluvia prevista",
-    "viento": "Ligero",
-    "fuente": "SMN (vía López-Dóriga e Infobae) y Meteored"
+    "min": 6,
+    "texto": "Tarde soleada y noche fresca en la capital: Meteored prevé 12 °C a las 21:00 y 10 °C a medianoche, sin lluvia. Protección Civil estatal envió alertas preventivas por frío para la Sierra Gorda y prevé mínimas de 2 a 3 °C esta semana en Amealco, San Joaquín y Pinal de Amoles. Para el martes, Meteored pronostica 24 °C de máxima y 8 °C de mínima, soleado.",
+    "lluvia": "0 %",
+    "viento": "Del este, de 11 a 27 km/h",
+    "fuente": "Meteored, AlertaQro y Protección Civil estatal (vía Quadratín y Expreso)"
   },
   "municipios": [],
   "vialidades": [
     {
-      "nombre": "Qrobús",
-      "icono": "QB",
+      "nombre": "Libramiento Norponiente",
+      "icono": "LN",
       "color": "#b45309",
-      "estado": "Ya opera la ruta eléctrica gratuita CH3 de eQrobús (Constituyentes–Centro Histórico), de lunes a viernes de 6:00 a 21:00 y fines de semana de 7:00 a 21:00; se aborda con tarjeta Qrobús. Sigue la ruta gratuita a la Feria Ganadera de jueves a domingo.",
-      "nivel": "ok"
+      "estado": "Carambola de cuatro vehículos por la tarde, sentido Celaya, a la altura de Huertas La Joya; sin lesionados. El tránsito se desvió a laterales y la vía se liberó de forma gradual.",
+      "nivel": "warn"
     },
     {
-      "nombre": "Circuito Universidades",
-      "icono": "41",
+      "nombre": "Avenida Zaragoza",
+      "icono": "AZ",
       "color": "#b45309",
-      "estado": "Fresado y repavimentación en la carretera estatal 41; la CEI prevé terminar en unos 10 días.",
+      "estado": "Bloqueo momentáneo por la tarde hacia Calzada de los Arcos, de personas que denuncian presunto fraude con terrenos en Huimilpan.",
       "nivel": "warn"
+    },
+    {
+      "nombre": "Autopista México-Querétaro",
+      "icono": "57D",
+      "color": "#b45309",
+      "estado": "Sin accidentes ni bloqueos reportados por la mañana. Desde hoy sube la caseta de Palmillas: de 113 a 115 pesos en auto.",
+      "nivel": "ok"
     }
   ],
   "avisos": [
     {
-      "titulo": "Mañanas frías en la sierra y el sur del estado",
-      "texto": "El SMN prevé este lunes mínimas de 0 a 5 °C con posibles heladas en la sierra queretana. No uses calentones dentro de casa. Emergencias al 911.",
+      "titulo": "Operativo invernal desde el martes",
+      "texto": "Protección Civil estatal arranca el operativo invernal el 1 de diciembre y envió alertas por SMS para la Sierra Gorda, donde se vigila posible aguanieve en Pinal de Amoles y San Joaquín. Pinal ya tuvo su primera helada. No uses calentones dentro de casa; emergencias al 911.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Casetas más caras desde hoy",
+      "texto": "Capufe aumentó sus tarifas desde el 30 de noviembre: en Palmillas el automóvil pasa de 113 a 115 pesos.",
       "nivel": "warn"
     },
     {
@@ -190,6 +202,22 @@
   ],
   "agenda": [
     {
+      "hora": "Hoy, 20:00",
+      "texto": "Inicia el Festival de Coros «Los Niños le Cantan a la Navidad» en el Templo de Teresitas; sigue hasta el viernes 4 de diciembre"
+    },
+    {
+      "hora": "En receso",
+      "texto": "La sesión del Consejo General del INE sobre diputaciones plurinominales quedó suspendida tras la toma del pleno por la oposición"
+    },
+    {
+      "hora": "Martes 1 de diciembre, 19:00",
+      "texto": "Encendido del Árbol de la Amistad y del Nacimiento Monumental en el Jardín de la Corregidora"
+    },
+    {
+      "hora": "Miércoles 2 de diciembre",
+      "texto": "El Gobierno estatal presenta el operativo vial por las obras del tren en la calle Invierno"
+    },
+    {
       "hora": "25 de noviembre al 3 de diciembre",
       "texto": "Décima edición del Festival Oxímoron en el Centro de las Artes y el Museo Anbanica"
     },
@@ -200,10 +228,6 @@
     {
       "hora": "Hoy",
       "texto": "Clausura de la Feria Ganadera con Banda MS en el Teatro del Pueblo"
-    },
-    {
-      "hora": "Hoy",
-      "texto": "El Consejo General del INE discute la asignación de diputaciones plurinominales para 2027"
     },
     {
       "hora": "Último día",
