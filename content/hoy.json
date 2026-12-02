@@ -1,13 +1,13 @@
 {
   "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "06:55 h",
+  "actualizado": "18:50 h",
   "clima": {
     "max": 24,
-    "min": 8,
-    "texto": "Mañana fría y día soleado en la capital: Meteored prevé 24 °C de máxima y 8 °C de mínima, sin lluvia; Protección Civil estatal estima máximas cercanas a 23 °C y mínimas de hasta 6 °C esta semana por el frente frío número 9. El SMN prevé heladas de 0 a 5 °C en las zonas serranas de Querétaro. Hoy arranca el operativo invernal estatal.",
+    "min": 7,
+    "texto": "Día soleado y noche fría en la capital: Meteored prevé 24 °C de máxima y 7 °C de mínima, sin lluvia, y un miércoles igual de despejado. El SMN mantiene la previsión de heladas en la Sierra Gorda y en Corregidora la sensación térmica nocturna llega a 5 °C, según Protección Civil municipal.",
     "lluvia": "0 %",
-    "viento": "Del este, de 11 a 27 km/h",
-    "fuente": "Meteored, SMN (vía Infobae) y Protección Civil estatal (vía Expreso)"
+    "viento": "Flojo del oeste, de 5 a 16 km/h",
+    "fuente": "Meteored y Protección Civil de Corregidora (vía Expreso Querétaro)"
   },
   "municipios": [],
   "vialidades": [
@@ -15,11 +15,38 @@
       "nombre": "Autopista México-Querétaro",
       "icono": "57D",
       "color": "#b45309",
-      "estado": "Sin reportes de cierres esta mañana. Ayer, un choque entre dos camiones de personal en el km 191 dejó tres lesionados y carga vehicular hacia Querétaro. Caseta de Palmillas: 115 pesos en auto desde el 30 de noviembre.",
-      "nivel": "ok"
+      "estado": "Capufe reportó hoy carga vehicular en el km 56 rumbo a Querétaro y reducción de carriles en el km 148 hacia la CDMX por mantenimiento; sin cierres totales. Caseta de Palmillas: 115 pesos en auto.",
+      "nivel": "warn"
+    },
+    {
+      "nombre": "Bernardo Quintana (lateral)",
+      "icono": "BQ",
+      "color": "#1d4ed8",
+      "estado": "Reencarpetado nocturno de 22:00 a 5:30 en más de 16 mil m², durante tres jornadas. Reportes de baches: 442 817 1238.",
+      "nivel": "warn"
     }
   ],
   "avisos": [
+    {
+      "titulo": "Predial: descuentos en multas y recargos",
+      "texto": "Todo diciembre, el Municipio de Querétaro descuenta 50 % en multas, recargos y gastos de ejecución del Predial (no en el impuesto), en Centro Cívico, delegaciones, Recaudamóvil y en línea. Corregidora descuenta 60 % en multas y recargos.",
+      "nivel": "ok"
+    },
+    {
+      "titulo": "Tráileres: restricción en carreteras federales",
+      "texto": "La SICT restringe la carga pesada y grúas industriales del 11 de diciembre al 6 de enero; las grúas y equipos especiales con permiso no podrán circular el 11, 12, 13, 18, 20, 24, 25, 27 y 31 de diciembre y el 1, 3 y 6 de enero.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Funcionarios: prohibido aceptar regalos",
+      "texto": "La Contraloría estatal recuerda que los servidores públicos no pueden recibir obsequios de contratistas ni proveedores. Denuncias al 442 235 3482, ext. 2000, en AppQro o en Av. Corregidora Sur 16.",
+      "nivel": "ok"
+    },
+    {
+      "titulo": "UNEA Querétaro cierra el 20 de diciembre",
+      "texto": "Alumnos con dudas sobre su reubicación pueden acudir a Prolongación Zaragoza 64, col. Ensueño, o llamar al 800 008 2667 (lunes a viernes de 9:00 a 18:00, sábados de 9:00 a 14:00).",
+      "nivel": "warn"
+    },
     {
       "titulo": "Operativo invernal arranca hoy",
       "texto": "Protección Civil estatal inicia este 1 de diciembre el operativo invernal con autoridades de los tres órdenes de gobierno. Hay alertas preventivas por SMS para la Sierra Gorda y vigilancia por posible aguanieve en Pinal de Amoles y San Joaquín. No uses calentones dentro de casa; emergencias al 911.",
@@ -186,6 +213,10 @@
       "texto": "Festival de Coros «Los Niños le Cantan a la Navidad» en el Templo de Teresitas"
     },
     {
+      "hora": "Miércoles 2 de diciembre, 20:00",
+      "texto": "Toluca-Cruz Azul, ida de semifinales de la Liga MX, en el Nemesio Díez"
+    },
+    {
       "hora": "Miércoles 2 de diciembre",
       "texto": "El Gobierno estatal presenta el operativo vial por las obras del tren en la calle Invierno"
     },
@@ -194,12 +225,12 @@
       "texto": "Décima edición del Festival Oxímoron en el Centro de las Artes y el Museo Anbanica"
     },
     {
-      "hora": "3, 4 y 5 de diciembre, 16:00 y 19:00",
-      "texto": "«Fantasía sobre Hielo», seis funciones gratuitas en El Marqués (requieren pulsera); patinaje libre el sábado 5 de 10:00 a 13:00"
+      "hora": "Viernes 4 de diciembre",
+      "texto": "Abre la segunda tienda de Costco en Querétaro, en el Bulevar Metropolitano de Corregidora, con operativo vial los dos primeros fines de semana"
     },
     {
-      "hora": "Viernes 4 de diciembre",
-      "texto": "Abre la segunda tienda de Costco en Querétaro, en Corregidora"
+      "hora": "3, 4 y 5 de diciembre, 16:00 y 19:00",
+      "texto": "«Fantasía sobre Hielo», seis funciones gratuitas en El Marqués (requieren pulsera); patinaje libre el sábado 5 de 10:00 a 13:00"
     },
     {
       "hora": "Viernes 4 de diciembre, 19:00",
