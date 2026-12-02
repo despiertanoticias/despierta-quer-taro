@@ -1,13 +1,13 @@
 {
-  "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Miércoles 2 de diciembre de 2026",
+  "actualizado": "06:51 h",
   "clima": {
-    "max": 24,
-    "min": 7,
-    "texto": "Día soleado y noche fría en la capital: Meteored prevé 24 °C de máxima y 7 °C de mínima, sin lluvia, y un miércoles igual de despejado. El SMN mantiene la previsión de heladas en la Sierra Gorda y en Corregidora la sensación térmica nocturna llega a 5 °C, según Protección Civil municipal.",
+    "max": 25,
+    "min": 4,
+    "texto": "Mañana fría y día despejado en la capital: se prevén 25 °C de máxima y 4 °C de mínima, sin lluvia. El SMN mantiene la posibilidad de heladas en las zonas serranas del estado hasta hoy miércoles; abrígate en la madrugada y la mañana.",
     "lluvia": "0 %",
-    "viento": "Flojo del oeste, de 5 a 16 km/h",
-    "fuente": "Meteored y Protección Civil de Corregidora (vía Expreso Querétaro)"
+    "viento": "En calma, alrededor de 1 m/s",
+    "fuente": "Panorama y SMN (vía Rotativo)"
   },
   "municipios": [],
   "vialidades": [
@@ -15,7 +15,7 @@
       "nombre": "Autopista México-Querétaro",
       "icono": "57D",
       "color": "#b45309",
-      "estado": "Capufe reportó hoy carga vehicular en el km 56 rumbo a Querétaro y reducción de carriles en el km 148 hacia la CDMX por mantenimiento; sin cierres totales. Caseta de Palmillas: 115 pesos en auto.",
+      "estado": "La Guardia Nacional y Capufe reportan afectaciones esta mañana en el tramo mexiquense; N+ registra una volcadura a la altura del km 51 (Coyotepec) y carga en la caseta de Tepotzotlán. Consulta el 074 de Capufe antes de salir.",
       "nivel": "warn"
     },
     {
@@ -27,6 +27,11 @@
     }
   ],
   "avisos": [
+    {
+      "titulo": "Prueba de VIH gratuita",
+      "texto": "La Secretaría de Salud estatal ofrece pruebas gratuitas y confidenciales, orientación y atención en el CAPASITS de avenida 5 de Febrero 105, colonia Los Virreyes. Teléfono: 442 215 8370.",
+      "nivel": "ok"
+    },
     {
       "titulo": "Predial: descuentos en multas y recargos",
       "texto": "Todo diciembre, el Municipio de Querétaro descuenta 50 % en multas, recargos y gastos de ejecución del Predial (no en el impuesto), en Centro Cívico, delegaciones, Recaudamóvil y en línea. Corregidora descuenta 60 % en multas y recargos.",
@@ -45,11 +50,6 @@
     {
       "titulo": "UNEA Querétaro cierra el 20 de diciembre",
       "texto": "Alumnos con dudas sobre su reubicación pueden acudir a Prolongación Zaragoza 64, col. Ensueño, o llamar al 800 008 2667 (lunes a viernes de 9:00 a 18:00, sábados de 9:00 a 14:00).",
-      "nivel": "warn"
-    },
-    {
-      "titulo": "Operativo invernal arranca hoy",
-      "texto": "Protección Civil estatal inicia este 1 de diciembre el operativo invernal con autoridades de los tres órdenes de gobierno. Hay alertas preventivas por SMS para la Sierra Gorda y vigilancia por posible aguanieve en Pinal de Amoles y San Joaquín. No uses calentones dentro de casa; emergencias al 911.",
       "nivel": "warn"
     },
     {
@@ -205,19 +205,15 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy, 19:00",
-      "texto": "Encendido del Árbol de la Amistad y del Nacimiento Monumental en el Jardín de la Corregidora"
-    },
-    {
       "hora": "Hasta el viernes 4 de diciembre",
       "texto": "Festival de Coros «Los Niños le Cantan a la Navidad» en el Templo de Teresitas"
     },
     {
-      "hora": "Miércoles 2 de diciembre, 20:00",
+      "hora": "Hoy, 20:00",
       "texto": "Toluca-Cruz Azul, ida de semifinales de la Liga MX, en el Nemesio Díez"
     },
     {
-      "hora": "Miércoles 2 de diciembre",
+      "hora": "Hoy",
       "texto": "El Gobierno estatal presenta el operativo vial por las obras del tren en la calle Invierno"
     },
     {
@@ -227,6 +223,10 @@
     {
       "hora": "Viernes 4 de diciembre",
       "texto": "Abre la segunda tienda de Costco en Querétaro, en el Bulevar Metropolitano de Corregidora, con operativo vial los dos primeros fines de semana"
+    },
+    {
+      "hora": "Domingo 6 de diciembre, 18:00",
+      "texto": "«Noche Knockout»: 13 peleas de box (10 amateur y 3 profesionales) en el Salón CUBO del Hotel Domun; pesaje el sábado 5"
     },
     {
       "hora": "3, 4 y 5 de diciembre, 16:00 y 19:00",
