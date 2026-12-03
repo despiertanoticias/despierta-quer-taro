@@ -1,16 +1,23 @@
 {
   "fecha": "Miércoles 2 de diciembre de 2026",
-  "actualizado": "06:51 h",
+  "actualizado": "19:10 h",
   "clima": {
     "max": 25,
     "min": 4,
-    "texto": "Mañana fría y día despejado en la capital: se prevén 25 °C de máxima y 4 °C de mínima, sin lluvia. El SMN mantiene la posibilidad de heladas en las zonas serranas del estado hasta hoy miércoles; abrígate en la madrugada y la mañana.",
+    "texto": "Día despejado y templado en la capital, con noche fría: Panorama prevé 25 °C de máxima y 4 °C de mínima, sin lluvia. Abrígate para la madrugada del jueves.",
     "lluvia": "0 %",
     "viento": "En calma, alrededor de 1 m/s",
-    "fuente": "Panorama y SMN (vía Rotativo)"
+    "fuente": "Panorama"
   },
   "municipios": [],
   "vialidades": [
+    {
+      "nombre": "Calle Invierno (El Tepetate)",
+      "icono": "TR",
+      "color": "#7c3aed",
+      "estado": "Desde hoy hay trabajos preliminares del tren México-Querétaro, con polvo, ruido y paso de transporte pesado. El operativo vial empezará el 10 de diciembre.",
+      "nivel": "warn"
+    },
     {
       "nombre": "Autopista México-Querétaro",
       "icono": "57D",
@@ -24,9 +31,26 @@
       "color": "#1d4ed8",
       "estado": "Reencarpetado nocturno de 22:00 a 5:30 en más de 16 mil m², durante tres jornadas. Reportes de baches: 442 817 1238.",
       "nivel": "warn"
+    },
+    {
+      "nombre": "Carretera estatal 200 (a Bernal)",
+      "icono": "200",
+      "color": "#b45309",
+      "estado": "Hoy, un choque de tres vehículos en el km 6, rumbo a Bernal, cerró parcialmente la circulación; se habilitó una vía alterna.",
+      "nivel": "warn"
     }
   ],
   "avisos": [
+    {
+      "titulo": "Fin de clases el 11 de diciembre",
+      "texto": "Las escuelas públicas de educación básica terminan actividades académicas el viernes 11 de diciembre y regresan el jueves 7 de enero; desde el 14 de diciembre pueden hacer convivios navideños (USEBEQ).",
+      "nivel": "ok"
+    },
+    {
+      "titulo": "Oficinas estatales: guardias en vacaciones",
+      "texto": "Las dependencias del Gobierno del Estado tendrán vacaciones del 22 de diciembre al 6 de enero, con personal de guardia; seguridad y Protección Civil no se detienen.",
+      "nivel": "ok"
+    },
     {
       "titulo": "Prueba de VIH gratuita",
       "texto": "La Secretaría de Salud estatal ofrece pruebas gratuitas y confidenciales, orientación y atención en el CAPASITS de avenida 5 de Febrero 105, colonia Los Virreyes. Teléfono: 442 215 8370.",
@@ -209,12 +233,20 @@
       "texto": "Festival de Coros «Los Niños le Cantan a la Navidad» en el Templo de Teresitas"
     },
     {
-      "hora": "Hoy, 20:00",
-      "texto": "Toluca-Cruz Azul, ida de semifinales de la Liga MX, en el Nemesio Díez"
+      "hora": "Domingo 6 de diciembre",
+      "texto": "Marcha en defensa del INE; el PAN Querétaro anunció que se sumará"
     },
     {
-      "hora": "Hoy",
-      "texto": "El Gobierno estatal presenta el operativo vial por las obras del tren en la calle Invierno"
+      "hora": "Desde el 10 de diciembre",
+      "texto": "Arranca el operativo vial en la calle Invierno (El Tepetate) por las obras del tren México-Querétaro"
+    },
+    {
+      "hora": "Jueves 10 de diciembre, 19:00",
+      "texto": "Mega Desfile del Festival Alegría Contigo en El Pueblito, Corregidora, sobre avenida Fray Eulalio Hernández"
+    },
+    {
+      "hora": "Hoy, 20:00",
+      "texto": "Toluca-Cruz Azul, ida de semifinales de la Liga MX, en el Nemesio Díez"
     },
     {
       "hora": "Hasta el 3 de diciembre",
