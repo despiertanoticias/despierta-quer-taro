@@ -1,12 +1,12 @@
 {
-  "fecha": "Miércoles 2 de diciembre de 2026",
-  "actualizado": "19:10 h",
+  "fecha": "Jueves 3 de diciembre de 2026",
+  "actualizado": "07:25 h",
   "clima": {
-    "max": 25,
+    "max": 24,
     "min": 4,
-    "texto": "Día despejado y templado en la capital, con noche fría: Panorama prevé 25 °C de máxima y 4 °C de mínima, sin lluvia. Abrígate para la madrugada del jueves.",
+    "texto": "Cielo despejado todo el día en la capital, con mañana fresca y sin cambios bruscos de temperatura: Panorama prevé 24 °C de máxima y 4 °C de mínima. No se esperan lluvias.",
     "lluvia": "0 %",
-    "viento": "En calma, alrededor de 1 m/s",
+    "viento": "Muy débil, alrededor de 1 m/s",
     "fuente": "Panorama"
   },
   "municipios": [],
@@ -22,7 +22,7 @@
       "nombre": "Autopista México-Querétaro",
       "icono": "57D",
       "color": "#b45309",
-      "estado": "La Guardia Nacional y Capufe reportan afectaciones esta mañana en el tramo mexiquense; N+ registra una volcadura a la altura del km 51 (Coyotepec) y carga en la caseta de Tepotzotlán. Consulta el 074 de Capufe antes de salir.",
+      "estado": "N+ reportó el cierre del km 67, sentido Querétaro, desde las 00:19 por una fuga de gas natural; el tramo se reabrió a las 4:55. Hay carga vehicular en la caseta de Tepotzotlán. Consulta el 074 de Capufe antes de salir.",
       "nivel": "warn"
     },
     {
@@ -31,16 +31,19 @@
       "color": "#1d4ed8",
       "estado": "Reencarpetado nocturno de 22:00 a 5:30 en más de 16 mil m², durante tres jornadas. Reportes de baches: 442 817 1238.",
       "nivel": "warn"
-    },
-    {
-      "nombre": "Carretera estatal 200 (a Bernal)",
-      "icono": "200",
-      "color": "#b45309",
-      "estado": "Hoy, un choque de tres vehículos en el km 6, rumbo a Bernal, cerró parcialmente la circulación; se habilitó una vía alterna.",
-      "nivel": "warn"
     }
   ],
   "avisos": [
+    {
+      "titulo": "Tenencia: descuentos y baja de vehículos",
+      "texto": "Finanzas estatal reactivó Regularízate (hasta 50 % de descuento en adeudos de tenencia si aún tienes el vehículo) y Bájate (baja administrativa de autos vendidos o perdidos por unos 2 mil 800 pesos), en los horarios habituales de las oficinas recaudadoras.",
+      "nivel": "ok"
+    },
+    {
+      "titulo": "App para ubicar el camión de la basura",
+      "texto": "El Municipio de Querétaro lanzó la app Red Ambiental: registra tu domicilio y ve en tiempo real la ruta y la hora aproximada del camión recolector.",
+      "nivel": "ok"
+    },
     {
       "titulo": "Fin de clases el 11 de diciembre",
       "texto": "Las escuelas públicas de educación básica terminan actividades académicas el viernes 11 de diciembre y regresan el jueves 7 de enero; desde el 14 de diciembre pueden hacer convivios navideños (USEBEQ).",
@@ -229,6 +232,14 @@
   ],
   "agenda": [
     {
+      "hora": "Hoy, 21:00",
+      "texto": "Rayados-Chivas, ida de semifinales de la Liga MX, en el Estadio BBVA (Canal 5, Azteca 7, TUDN)"
+    },
+    {
+      "hora": "Sábado 5 de diciembre",
+      "texto": "Cruz Azul-Toluca, vuelta de semifinales en el Estadio Banorte; Toluca ganó 2-1 la ida"
+    },
+    {
       "hora": "Hasta el viernes 4 de diciembre",
       "texto": "Festival de Coros «Los Niños le Cantan a la Navidad» en el Templo de Teresitas"
     },
@@ -245,11 +256,7 @@
       "texto": "Mega Desfile del Festival Alegría Contigo en El Pueblito, Corregidora, sobre avenida Fray Eulalio Hernández"
     },
     {
-      "hora": "Hoy, 20:00",
-      "texto": "Toluca-Cruz Azul, ida de semifinales de la Liga MX, en el Nemesio Díez"
-    },
-    {
-      "hora": "Hasta el 3 de diciembre",
+      "hora": "Hoy, último día",
       "texto": "Décima edición del Festival Oxímoron en el Centro de las Artes y el Museo Anbanica"
     },
     {
