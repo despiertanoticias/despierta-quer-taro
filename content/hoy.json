@@ -1,16 +1,30 @@
 {
   "fecha": "Jueves 3 de diciembre de 2026",
-  "actualizado": "07:25 h",
+  "actualizado": "18:59 h",
   "clima": {
     "max": 24,
-    "min": 4,
-    "texto": "Cielo despejado todo el día en la capital, con mañana fresca y sin cambios bruscos de temperatura: Panorama prevé 24 °C de máxima y 4 °C de mínima. No se esperan lluvias.",
+    "min": 9,
+    "texto": "Nubes dispersas en la capital, con mañana fría y posibles heladas en las zonas altas; tarde templada. El SMN no prevé lluvia en ninguna zona del estado.",
     "lluvia": "0 %",
-    "viento": "Muy débil, alrededor de 1 m/s",
-    "fuente": "Panorama"
+    "viento": "Del oeste, con rachas de hasta 30 km/h",
+    "fuente": "SMN / Conagua (vía Rotativo)"
   },
   "municipios": [],
   "vialidades": [
+    {
+      "nombre": "Avenida Corregidora Norte",
+      "icono": "CN",
+      "color": "#15803d",
+      "estado": "Un árbol cayó sobre la banqueta y parte del arroyo vehicular; Protección Civil lo retiró por secciones. Hubo tránsito lento; se pidió usar rutas alternas.",
+      "nivel": "warn"
+    },
+    {
+      "nombre": "Libramiento Norponiente (acceso a Viñedos)",
+      "icono": "LN",
+      "color": "#b45309",
+      "estado": "Choque entre dos autos en la lateral por la tarde, sin lesionados; la Guardia Nacional atendió y grúas retiraron los vehículos.",
+      "nivel": "warn"
+    },
     {
       "nombre": "Calle Invierno (El Tepetate)",
       "icono": "TR",
@@ -19,21 +33,19 @@
       "nivel": "warn"
     },
     {
-      "nombre": "Autopista México-Querétaro",
-      "icono": "57D",
-      "color": "#b45309",
-      "estado": "N+ reportó el cierre del km 67, sentido Querétaro, desde las 00:19 por una fuga de gas natural; el tramo se reabrió a las 4:55. Hay carga vehicular en la caseta de Tepotzotlán. Consulta el 074 de Capufe antes de salir.",
-      "nivel": "warn"
-    },
-    {
       "nombre": "Bernardo Quintana (lateral)",
       "icono": "BQ",
       "color": "#1d4ed8",
-      "estado": "Reencarpetado nocturno de 22:00 a 5:30 en más de 16 mil m², durante tres jornadas. Reportes de baches: 442 817 1238.",
+      "estado": "Reencarpetado nocturno de 22:00 a 5:30 en más de 16 mil m², durante tres jornadas. Reportes de baches: 442 817 1238. Por la tarde hubo un choque sin heridos graves en Bernardo Quintana y Juan Caballero y Osio (Pathé).",
       "nivel": "warn"
     }
   ],
   "avisos": [
+    {
+      "titulo": "Policía Estatal, sin vacaciones en diciembre",
+      "texto": "Toda la Policía Estatal trabaja en el operativo de fin de año en los 18 municipios, sin permisos ni vacaciones, hasta después del 6 de enero.",
+      "nivel": "ok"
+    },
     {
       "titulo": "Tenencia: descuentos y baja de vehículos",
       "texto": "Finanzas estatal reactivó Regularízate (hasta 50 % de descuento en adeudos de tenencia si aún tienes el vehículo) y Bájate (baja administrativa de autos vendidos o perdidos por unos 2 mil 800 pesos), en los horarios habituales de las oficinas recaudadoras.",
@@ -238,6 +250,10 @@
     {
       "hora": "Sábado 5 de diciembre",
       "texto": "Cruz Azul-Toluca, vuelta de semifinales en el Estadio Banorte; Toluca ganó 2-1 la ida"
+    },
+    {
+      "hora": "Del 3 al 18 de diciembre",
+      "texto": "Posadas Navideñas del DIF estatal en Amealco, Landa, Tolimán, San Joaquín, Cadereyta, Pedro Escobedo, Ezequiel Montes, Arroyo Seco, San Juan del Río y Plan Vida (Querétaro)"
     },
     {
       "hora": "Hasta el viernes 4 de diciembre",
