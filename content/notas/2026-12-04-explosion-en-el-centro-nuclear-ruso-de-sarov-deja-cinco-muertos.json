@@ -1,0 +1,22 @@
+{
+  "titulo": "Explosión en el centro nuclear ruso de Sarov deja cinco muertos",
+  "seccion": "internacional",
+  "fecha": "2026-12-04T18:50",
+  "resumen": "Cinco trabajadores murieron por un incendio en el Centro Nuclear Federal de Sarov, en Rusia. La comisión investigadora atribuyó el accidente, de forma preliminar, a la explosión accidental de una carga de pólvora en una instalación de producción.",
+  "cuerpo": "El centro aseguró que no hay riesgo para el ambiente ni para la población cercana y que el fuego se controló rápido. El Kremlin dijo que la situación ya está resuelta y que la prioridad es apoyar a las familias.",
+  "imagen_tema": "zocalo",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae (EFE)",
+      "enlace": "https://www.infobae.com/america/agencias/2026/12/04/el-accidente-en-un-centro-nuclear-ruso-se-debio-a-explosion-de-polvora-segun-autoridades/"
+    },
+    {
+      "medio": "La Silla Rota",
+      "enlace": "https://lasillarota.com/mundo/2026/12/4/explosion-en-el-centro-nuclear-ruso-de-sarov-deja-cinco-muertos-540366.html"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

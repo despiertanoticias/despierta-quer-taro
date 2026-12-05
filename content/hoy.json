@@ -1,15 +1,22 @@
 {
   "fecha": "Viernes 4 de diciembre de 2026",
-  "actualizado": "07:20 h",
+  "actualizado": "18:55 h",
   "clima": {
-    "max": 26,
-    "min": 6,
-    "texto": "Cielo despejado todo el día en Santiago de Querétaro, con amanecer frío y tarde templada. No se prevé lluvia.",
+    "max": 25,
+    "min": 8,
+    "ahora": 18,
+    "texto": "Soleado en Santiago de Querétaro, con noche fresca y cielo despejado. Para el sábado se esperan 25 °C de máxima y 10 °C de mínima, también soleado.",
     "lluvia": "0 %",
-    "viento": "Leve, alrededor de 1 m/s",
-    "fuente": "Panorama (pronóstico para Querétaro)"
+    "viento": "Flojo del oeste, de 5 a 14 km/h",
+    "fuente": "Meteored"
   },
   "municipios": [
+    {
+      "nombre": "San Juan del Río",
+      "max": 24,
+      "min": 7,
+      "lluvia": "Sin lluvia; soleado"
+    },
     {
       "nombre": "Tequisquiapan",
       "max": 25,
@@ -29,11 +36,23 @@
       "nombre": "Bernardo Quintana (lateral)",
       "icono": "BQ",
       "color": "#1d4ed8",
-      "estado": "Reencarpetado nocturno de 22:00 a 5:30 en más de 16 mil m², durante tres jornadas. Reportes de baches: 442 817 1238.",
+      "estado": "Reencarpetado nocturno de 22:00 a 5:30 en más de 16 mil m², durante tres jornadas. Reportes de baches: 442 817 1238. Este viernes por la mañana un vehículo se incendió en los carriles centrales, a la altura de Pie de la Cuesta (dirección 5 de Febrero); hubo cierre temporal y no hubo lesionados.",
+      "nivel": "warn"
+    },
+    {
+      "nombre": "Puente de El Sauz (Pedro Escobedo)",
+      "icono": "57",
+      "color": "#b45309",
+      "estado": "Este viernes volcó un tráiler con 25 toneladas de cereal en el acceso al puente; Capufe y la Guardia Nacional retiraron la unidad con dos grúas.",
       "nivel": "warn"
     }
   ],
   "avisos": [
+    {
+      "titulo": "Héroes Paisanos: apoyo en la carretera 57",
+      "texto": "La Guardia Nacional orienta y asiste a connacionales en casetas y puntos de la carretera federal 57, con tarjetas de números de emergencia y bebidas calientes; los Ángeles Verdes atienden fallas mecánicas.",
+      "nivel": "ok"
+    },
     {
       "titulo": "San Juan del Río: cierres viales en diciembre",
       "texto": "Domingo 6, desde las 10:00, cierres temporales por el Día del Motociclista en Paseo de La Venta, carretera 57, El Porvenir, Visthá, San Pedro Ahuacatlán, Paseo Central y la zona del CECUCO. Por ventas nocturnas (17:00 a 24:00): Riva Palacio el 5; Mina y J. Campos el 12; Hidalgo Norte el 13; Hidalgo Sur el 19 y Vicente Guerrero el 20.",
@@ -246,8 +265,8 @@
       "texto": "Chivas-Rayados, vuelta de semifinales en el Estadio Akron (Prime Video); la ida terminó 0-0"
     },
     {
-      "hora": "Sábado 5 de diciembre",
-      "texto": "Cruz Azul-Toluca, vuelta de semifinales en el Estadio Banorte; Toluca ganó 2-1 la ida"
+      "hora": "Sábado 5 de diciembre, 21:00",
+      "texto": "Cruz Azul-Toluca, vuelta de semifinales en el Estadio Banorte (Canal 5 y TUDN); Toluca ganó 2-1 la ida"
     },
     {
       "hora": "Del 3 al 18 de diciembre",
