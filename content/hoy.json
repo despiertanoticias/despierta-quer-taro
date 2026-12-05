@@ -1,13 +1,13 @@
 {
-  "fecha": "Viernes 4 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Sábado 5 de diciembre de 2026",
+  "actualizado": "07:40 h",
   "clima": {
     "max": 25,
-    "min": 8,
-    "ahora": 18,
-    "texto": "Soleado en Santiago de Querétaro, con noche fresca y cielo despejado. Para el sábado se esperan 25 °C de máxima y 10 °C de mínima, también soleado.",
+    "min": 10,
+    "ahora": null,
+    "texto": "Soleado y cielo despejado en Santiago de Querétaro, con mañana fría y tarde templada. Sin lluvia prevista.",
     "lluvia": "0 %",
-    "viento": "Flojo del oeste, de 5 a 14 km/h",
+    "viento": "Del oeste, de 12 a 29 km/h",
     "fuente": "Meteored"
   },
   "municipios": [
@@ -36,18 +36,23 @@
       "nombre": "Bernardo Quintana (lateral)",
       "icono": "BQ",
       "color": "#1d4ed8",
-      "estado": "Reencarpetado nocturno de 22:00 a 5:30 en más de 16 mil m², durante tres jornadas. Reportes de baches: 442 817 1238. Este viernes por la mañana un vehículo se incendió en los carriles centrales, a la altura de Pie de la Cuesta (dirección 5 de Febrero); hubo cierre temporal y no hubo lesionados.",
+      "estado": "Reencarpetado nocturno de 22:00 a 5:30 en más de 16 mil m², durante tres jornadas. Reportes de baches: 442 817 1238.",
       "nivel": "warn"
     },
     {
-      "nombre": "Puente de El Sauz (Pedro Escobedo)",
-      "icono": "57",
-      "color": "#b45309",
-      "estado": "Este viernes volcó un tráiler con 25 toneladas de cereal en el acceso al puente; Capufe y la Guardia Nacional retiraron la unidad con dos grúas.",
+      "nombre": "Bulevar Metropolitano (Costco Corregidora)",
+      "icono": "CO",
+      "color": "#0f766e",
+      "estado": "Operativo de movilidad y seguridad de Corregidora por la apertura de la nueva tienda Costco, con ajustes para este fin de semana. Espera carga vehicular en la zona.",
       "nivel": "warn"
     }
   ],
   "avisos": [
+    {
+      "titulo": "Qrobús: módulos cerrados este sábado",
+      "texto": "Hoy no abren los módulos de Qrobús de Calzada Guadalupe 103 (Felipe Carrillo Puerto), Tláloc 100 (Epigmenio González) y Avenida de la Luz 603 (Félix Osores). Atiende la oficina de la AMEQ en Constituyentes Oriente 20, Centro, de 9:00 a 14:00.",
+      "nivel": "warn"
+    },
     {
       "titulo": "Héroes Paisanos: apoyo en la carretera 57",
       "texto": "La Guardia Nacional orienta y asiste a connacionales en casetas y puntos de la carretera federal 57, con tarjetas de números de emergencia y bebidas calientes; los Ángeles Verdes atienden fallas mecánicas.",
@@ -219,11 +224,6 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Colecta Invernal Corregidora",
-      "texto": "Hoy es el último día: el DIF de Corregidora recibe cobijas y ropa de abrigo en sus oficinas de El Pueblito, los CAM El Pueblito y Candiles y los centros culturales de Tejeda y Pirámides.",
-      "nivel": "ok"
-    },
-    {
       "titulo": "Celulares restringidos en escuelas",
       "texto": "Desde el 3 de noviembre rige el acuerdo de la SEP que restringe celulares, tabletas y relojes inteligentes durante toda la jornada en preescolar, primaria y secundaria, salvo actividades didácticas y casos médicos o de accesibilidad.",
       "nivel": "warn"
@@ -265,16 +265,16 @@
       "texto": "Chivas-Rayados, vuelta de semifinales en el Estadio Akron (Prime Video); la ida terminó 0-0"
     },
     {
-      "hora": "Sábado 5 de diciembre, 21:00",
+      "hora": "Viernes a domingo, hasta el 20 de diciembre",
+      "texto": "Conciertos del corredor «Navidad en Avenida Universidad», en cuatro escenarios entre Ezequiel Montes y Gutiérrez Nájera"
+    },
+    {
+      "hora": "Hoy, 21:00",
       "texto": "Cruz Azul-Toluca, vuelta de semifinales en el Estadio Banorte (Canal 5 y TUDN); Toluca ganó 2-1 la ida"
     },
     {
       "hora": "Del 3 al 18 de diciembre",
       "texto": "Posadas Navideñas del DIF estatal en Amealco, Landa, Tolimán, San Joaquín, Cadereyta, Pedro Escobedo, Ezequiel Montes, Arroyo Seco, San Juan del Río y Plan Vida (Querétaro)"
-    },
-    {
-      "hora": "Hoy, último día",
-      "texto": "Festival de Coros «Los Niños le Cantan a la Navidad» en el Templo de Teresitas"
     },
     {
       "hora": "Domingo 6 de diciembre",
@@ -289,20 +289,12 @@
       "texto": "Mega Desfile del Festival Alegría Contigo en El Pueblito, Corregidora, sobre avenida Fray Eulalio Hernández"
     },
     {
-      "hora": "Hoy",
-      "texto": "Abre la segunda tienda de Costco en Querétaro, en el Bulevar Metropolitano de Corregidora, con operativo vial los dos primeros fines de semana"
-    },
-    {
       "hora": "Domingo 6 de diciembre, 18:00",
       "texto": "«Noche Knockout»: 13 peleas de box (10 amateur y 3 profesionales) en el Salón CUBO del Hotel Domun; pesaje el sábado 5"
     },
     {
-      "hora": "3, 4 y 5 de diciembre, 16:00 y 19:00",
+      "hora": "Hoy, 16:00 y 19:00 (último día)",
       "texto": "«Fantasía sobre Hielo», seis funciones gratuitas en El Marqués (requieren pulsera); patinaje libre el sábado 5 de 10:00 a 13:00"
-    },
-    {
-      "hora": "Hoy, 19:00",
-      "texto": "Encendido de la Villa Navideña de El Marqués en el Centro Municipal de Jesús María; abre fines de semana hasta el 20 de diciembre"
     },
     {
       "hora": "Hasta el 6 de diciembre",
@@ -319,6 +311,10 @@
     {
       "hora": "Pendiente",
       "texto": "Feria Ganadera: El Trono de México pospuso su presentación por el clima; nueva fecha por anunciar en sus redes"
+    },
+    {
+      "hora": "Desde el 13 de diciembre",
+      "texto": "Pista de hielo gratuita en el Parque La Pila, Tequisquiapan, como parte de la Villa Navideña"
     }
   ]
 }
