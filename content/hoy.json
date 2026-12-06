@@ -1,26 +1,26 @@
 {
-  "fecha": "Sábado 5 de diciembre de 2026",
-  "actualizado": "18:59 h",
+  "fecha": "Domingo 6 de diciembre de 2026",
+  "actualizado": "07:00 h",
   "clima": {
     "max": 25,
-    "min": 8,
+    "min": 6,
     "ahora": null,
-    "texto": "Soleado y despejado en Santiago de Querétaro, con mañana fría y tarde templada; sin lluvia el sábado. Para el domingo el SMN prevé chubascos de 5 a 25 mm por el frente frío 11.",
-    "lluvia": "0 %",
-    "viento": "Del oeste, de 15 a 35 km/h",
-    "fuente": "Meteored y SMN"
+    "texto": "Mañana fría y tarde templada en Santiago de Querétaro, con cielo mayormente despejado según pronósticos locales. El SMN prevé chubascos de 5 a 25 mm en el estado por el frente frío 11 y lluvias aisladas el lunes.",
+    "lluvia": "Chubascos posibles (SMN)",
+    "viento": "Ligero",
+    "fuente": "Panorama y SMN"
   },
   "municipios": [
     {
-      "nombre": "San Juan del Río",
+      "nombre": "Tequisquiapan",
       "max": 24,
-      "min": 7,
-      "lluvia": "Sin lluvia; soleado"
+      "min": 6,
+      "lluvia": "Sin lluvia; cielo despejado"
     },
     {
-      "nombre": "Tequisquiapan",
-      "max": 25,
-      "min": 6,
+      "nombre": "Bernal (Ezequiel Montes)",
+      "max": 23,
+      "min": 4,
       "lluvia": "Sin lluvia; cielo despejado"
     }
   ],
@@ -33,13 +33,6 @@
       "nivel": "warn"
     },
     {
-      "nombre": "Bernardo Quintana (lateral)",
-      "icono": "BQ",
-      "color": "#1d4ed8",
-      "estado": "Reencarpetado nocturno de 22:00 a 5:30 en más de 16 mil m², durante tres jornadas. Reportes de baches: 442 817 1238.",
-      "nivel": "warn"
-    },
-    {
       "nombre": "Bulevar Metropolitano (Costco Corregidora)",
       "icono": "CO",
       "color": "#0f766e",
@@ -49,8 +42,8 @@
   ],
   "avisos": [
     {
-      "titulo": "Qrobús: módulos cerrados este sábado",
-      "texto": "Hoy no abren los módulos de Qrobús de Calzada Guadalupe 103 (Felipe Carrillo Puerto), Tláloc 100 (Epigmenio González) y Avenida de la Luz 603 (Félix Osores). Atiende la oficina de la AMEQ en Constituyentes Oriente 20, Centro, de 9:00 a 14:00.",
+      "titulo": "Aguinaldo: plazo al 20 de diciembre",
+      "texto": "Las empresas deben pagar al menos 15 días de salario (o la parte proporcional) a más tardar el 20 de diciembre. Quejas ante la Procuraduría de la Defensa de los Trabajadores; calculadora en cclqueretaro.gob.mx.",
       "nivel": "warn"
     },
     {
@@ -174,11 +167,6 @@
       "nivel": "warn"
     },
     {
-      "titulo": "«The Pyramid» en Corregidora, sin permisos",
-      "texto": "El Municipio de Corregidora advierte que el evento «The Pyramid (Chapter One)», anunciado para el 5 de diciembre, no tiene autorización.",
-      "nivel": "warn"
-    },
-    {
       "titulo": "Carretera 300 en San Juan del Río: precaución",
       "texto": "El paso bajo las vías del tren cerca de Vista Hermosa opera a un carril con banderilleros por las obras del tren; el martes un camión volcó junto a la rampa de frenado.",
       "nivel": "warn"
@@ -261,27 +249,27 @@
   ],
   "agenda": [
     {
-      "hora": "Domingo 6 de diciembre, 20:00",
-      "texto": "Chivas-Rayados, vuelta de semifinales en el Estadio Akron (Prime Video); la ida terminó 0-0"
+      "hora": "Hoy, 20:00",
+      "texto": "Chivas-Rayados, vuelta de semifinales en el Estadio Akron (Prime Video); la ida terminó 0-0. El ganador enfrenta a Cruz Azul en la final (10 y 13 de diciembre)"
     },
     {
       "hora": "Viernes a domingo, hasta el 20 de diciembre",
       "texto": "Conciertos del corredor «Navidad en Avenida Universidad», en cuatro escenarios entre Ezequiel Montes y Gutiérrez Nájera"
     },
     {
-      "hora": "Fines de semana, hasta el 20 de diciembre",
-      "texto": "Villa Navideña gratuita en el Centro Municipal de El Marqués: viernes de 16:00 a 21:00, sábados y domingos de 11:00 a 21:00"
+      "hora": "Lunes 7 de diciembre (por confirmar)",
+      "texto": "Acto por los 30 años de la declaratoria del Centro Histórico como Patrimonio Mundial"
     },
     {
-      "hora": "Hoy, 21:00",
-      "texto": "Cruz Azul-Toluca, vuelta de semifinales en el Estadio Banorte (Canal 5 y TUDN); Toluca ganó 2-1 la ida"
+      "hora": "Fines de semana, hasta el 20 de diciembre",
+      "texto": "Villa Navideña gratuita en el Centro Municipal de El Marqués: viernes de 16:00 a 21:00, sábados y domingos de 11:00 a 21:00"
     },
     {
       "hora": "Del 3 al 18 de diciembre",
       "texto": "Posadas Navideñas del DIF estatal en Amealco, Landa, Tolimán, San Joaquín, Cadereyta, Pedro Escobedo, Ezequiel Montes, Arroyo Seco, San Juan del Río y Plan Vida (Querétaro)"
     },
     {
-      "hora": "Domingo 6 de diciembre, 10:00",
+      "hora": "Hoy, 10:00",
       "texto": "Marcha «INE Ciudadano Ya» convocada por Marea Mexicana en Plaza de Armas; el PAN Querétaro anunció que se sumará"
     },
     {
@@ -293,15 +281,11 @@
       "texto": "Mega Desfile del Festival Alegría Contigo en El Pueblito, Corregidora, sobre avenida Fray Eulalio Hernández"
     },
     {
-      "hora": "Domingo 6 de diciembre, 18:00",
-      "texto": "«Noche Knockout»: 13 peleas de box (10 amateur y 3 profesionales) en el Salón CUBO del Hotel Domun; pesaje el sábado 5"
+      "hora": "Hoy, 18:00",
+      "texto": "«Noche Knockout»: 13 peleas de box (10 amateur y 3 profesionales) en el Salón CUBO del Hotel Domun"
     },
     {
-      "hora": "Hoy, 16:00 y 19:00 (último día)",
-      "texto": "«Fantasía sobre Hielo», seis funciones gratuitas en El Marqués (requieren pulsera); patinaje libre el sábado 5 de 10:00 a 13:00"
-    },
-    {
-      "hora": "Hasta el 6 de diciembre",
+      "hora": "Hoy, último día",
       "texto": "Exposiciones «Julio Castillo: hombre y obra» y «Ecos de la Bodega 2.0» en la Galería Libertad"
     },
     {
