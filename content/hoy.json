@@ -1,14 +1,14 @@
 {
   "fecha": "Sábado 5 de diciembre de 2026",
-  "actualizado": "07:40 h",
+  "actualizado": "18:59 h",
   "clima": {
     "max": 25,
-    "min": 10,
+    "min": 8,
     "ahora": null,
-    "texto": "Soleado y cielo despejado en Santiago de Querétaro, con mañana fría y tarde templada. Sin lluvia prevista.",
+    "texto": "Soleado y despejado en Santiago de Querétaro, con mañana fría y tarde templada; sin lluvia el sábado. Para el domingo el SMN prevé chubascos de 5 a 25 mm por el frente frío 11.",
     "lluvia": "0 %",
-    "viento": "Del oeste, de 12 a 29 km/h",
-    "fuente": "Meteored"
+    "viento": "Del oeste, de 15 a 35 km/h",
+    "fuente": "Meteored y SMN"
   },
   "municipios": [
     {
@@ -194,13 +194,13 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Influenza: 9 casos en la temporada",
-      "texto": "La Secretaría de Salud estatal suma nueve casos de influenza al 27 de noviembre, todos en el municipio de Querétaro, sin defunciones. Vacúnate en los 198 centros de salud del estado.",
+      "titulo": "Influenza: 17 casos en la temporada",
+      "texto": "La Secretaría de Salud estatal suma 17 casos de influenza (13 en el municipio de Querétaro y uno en Corregidora, Ezequiel Montes, Pedro Escobedo y San Juan del Río), sin defunciones. Vacúnate en los 198 centros de salud del estado.",
       "nivel": "warn"
     },
     {
       "titulo": "Vacunación contra influenza: módulo en Plaza de Armas",
-      "texto": "La Secretaría de Salud estatal vacuna en 198 centros de salud de los 18 municipios y en un módulo en Plaza de Armas, de lunes a viernes de 8:30 a 13:30. Van 276 mil 201 dosis aplicadas, 41 % de la meta.",
+      "texto": "La Secretaría de Salud estatal vacuna en 198 centros de salud de los 18 municipios y en un módulo en Plaza de Armas, de lunes a viernes. Van 313 mil 350 dosis aplicadas, 46.77 % de la meta de 669 mil 980.",
       "nivel": "ok"
     },
     {
@@ -269,6 +269,10 @@
       "texto": "Conciertos del corredor «Navidad en Avenida Universidad», en cuatro escenarios entre Ezequiel Montes y Gutiérrez Nájera"
     },
     {
+      "hora": "Fines de semana, hasta el 20 de diciembre",
+      "texto": "Villa Navideña gratuita en el Centro Municipal de El Marqués: viernes de 16:00 a 21:00, sábados y domingos de 11:00 a 21:00"
+    },
+    {
       "hora": "Hoy, 21:00",
       "texto": "Cruz Azul-Toluca, vuelta de semifinales en el Estadio Banorte (Canal 5 y TUDN); Toluca ganó 2-1 la ida"
     },
@@ -277,8 +281,8 @@
       "texto": "Posadas Navideñas del DIF estatal en Amealco, Landa, Tolimán, San Joaquín, Cadereyta, Pedro Escobedo, Ezequiel Montes, Arroyo Seco, San Juan del Río y Plan Vida (Querétaro)"
     },
     {
-      "hora": "Domingo 6 de diciembre",
-      "texto": "Marcha en defensa del INE; el PAN Querétaro anunció que se sumará"
+      "hora": "Domingo 6 de diciembre, 10:00",
+      "texto": "Marcha «INE Ciudadano Ya» convocada por Marea Mexicana en Plaza de Armas; el PAN Querétaro anunció que se sumará"
     },
     {
       "hora": "Desde el 10 de diciembre",
