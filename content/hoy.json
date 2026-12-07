@@ -1,6 +1,6 @@
 {
   "fecha": "Domingo 6 de diciembre de 2026",
-  "actualizado": "07:00 h",
+  "actualizado": "18:55 h",
   "clima": {
     "max": 25,
     "min": 6,
@@ -53,7 +53,7 @@
     },
     {
       "titulo": "San Juan del Río: cierres viales en diciembre",
-      "texto": "Domingo 6, desde las 10:00, cierres temporales por el Día del Motociclista en Paseo de La Venta, carretera 57, El Porvenir, Visthá, San Pedro Ahuacatlán, Paseo Central y la zona del CECUCO. Por ventas nocturnas (17:00 a 24:00): Riva Palacio el 5; Mina y J. Campos el 12; Hidalgo Norte el 13; Hidalgo Sur el 19 y Vicente Guerrero el 20.",
+      "texto": "Cierres temporales por ventas nocturnas (17:00 a 24:00): Mina y J. Campos el 12; Hidalgo Norte el 13; Hidalgo Sur el 19 y Vicente Guerrero el 20 de diciembre.",
       "nivel": "warn"
     },
     {
@@ -249,8 +249,16 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy, 20:00",
+      "hora": "Hoy, 20:07",
       "texto": "Chivas-Rayados, vuelta de semifinales en el Estadio Akron (Prime Video); la ida terminó 0-0. El ganador enfrenta a Cruz Azul en la final (10 y 13 de diciembre)"
+    },
+    {
+      "hora": "Lunes 7 de diciembre",
+      "texto": "La presidenta Sheinbaum anunciará el aumento al salario mínimo para 2027"
+    },
+    {
+      "hora": "9 al 24 de diciembre",
+      "texto": "Actividades navideñas gratuitas en Pedro Escobedo: pastorela (9), desfile en avenida Panamericana (10), piñatas con la Estudiantina de la UAQ (16), danza folclórica (18) y Santa Claus (24)"
     },
     {
       "hora": "Viernes a domingo, hasta el 20 de diciembre",
@@ -269,24 +277,12 @@
       "texto": "Posadas Navideñas del DIF estatal en Amealco, Landa, Tolimán, San Joaquín, Cadereyta, Pedro Escobedo, Ezequiel Montes, Arroyo Seco, San Juan del Río y Plan Vida (Querétaro)"
     },
     {
-      "hora": "Hoy, 10:00",
-      "texto": "Marcha «INE Ciudadano Ya» convocada por Marea Mexicana en Plaza de Armas; el PAN Querétaro anunció que se sumará"
-    },
-    {
       "hora": "Desde el 10 de diciembre",
       "texto": "Arranca el operativo vial en la calle Invierno (El Tepetate) por las obras del tren México-Querétaro"
     },
     {
       "hora": "Jueves 10 de diciembre, 19:00",
       "texto": "Mega Desfile del Festival Alegría Contigo en El Pueblito, Corregidora, sobre avenida Fray Eulalio Hernández"
-    },
-    {
-      "hora": "Hoy, 18:00",
-      "texto": "«Noche Knockout»: 13 peleas de box (10 amateur y 3 profesionales) en el Salón CUBO del Hotel Domun"
-    },
-    {
-      "hora": "Hoy, último día",
-      "texto": "Exposiciones «Julio Castillo: hombre y obra» y «Ecos de la Bodega 2.0» en la Galería Libertad"
     },
     {
       "hora": "Jueves 10 de diciembre, 19:00",
