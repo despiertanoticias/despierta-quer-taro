@@ -1,27 +1,27 @@
 {
-  "fecha": "Domingo 6 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Lunes 7 de diciembre de 2026",
+  "actualizado": "07:00 h",
   "clima": {
-    "max": 25,
-    "min": 6,
+    "max": 22,
+    "min": 7,
     "ahora": null,
-    "texto": "Mañana fría y tarde templada en Santiago de Querétaro, con cielo mayormente despejado según pronósticos locales. El SMN prevé chubascos de 5 a 25 mm en el estado por el frente frío 11 y lluvias aisladas el lunes.",
-    "lluvia": "Chubascos posibles (SMN)",
-    "viento": "Ligero",
+    "texto": "Mañana fría y día fresco y despejado en Santiago de Querétaro. El SMN prevé lluvias aisladas de 0.1 a 5 mm en el estado y ambiente frío a muy frío por la mañana y la noche por el frente frío 11.",
+    "lluvia": "Baja probabilidad; lluvias aisladas posibles (SMN)",
+    "viento": "Ligero, unos 4 m/s",
     "fuente": "Panorama y SMN"
   },
   "municipios": [
     {
       "nombre": "Tequisquiapan",
-      "max": 24,
-      "min": 6,
-      "lluvia": "Sin lluvia; cielo despejado"
+      "max": 21,
+      "min": 7,
+      "lluvia": "Sin lluvia prevista; parcialmente nublado"
     },
     {
       "nombre": "Bernal (Ezequiel Montes)",
-      "max": 23,
-      "min": 4,
-      "lluvia": "Sin lluvia; cielo despejado"
+      "max": 20,
+      "min": 6,
+      "lluvia": "Nubes dispersas"
     }
   ],
   "vialidades": [
@@ -31,16 +31,19 @@
       "color": "#7c3aed",
       "estado": "Trabajos preliminares del tren México-Querétaro. Desde el 10 de diciembre habrá operativo vial por dos meses, de 6:30 a 21:30, con 40 elementos y 60 puntos de señalización. Rutas alternas: @ObrasTrenQro o 070.",
       "nivel": "warn"
-    },
-    {
-      "nombre": "Bulevar Metropolitano (Costco Corregidora)",
-      "icono": "CO",
-      "color": "#0f766e",
-      "estado": "Operativo de movilidad y seguridad de Corregidora por la apertura de la nueva tienda Costco, con ajustes para este fin de semana. Espera carga vehicular en la zona.",
-      "nivel": "warn"
     }
   ],
   "avisos": [
+    {
+      "titulo": "Cadereyta: eventos navideños suspendidos",
+      "texto": "El municipio suspendió hasta nuevo aviso el encendido del árbol, la pista de hielo y el carrusel por incumplimiento de proveedores. Los comerciantes que ya pagaron recibirán reembolso.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Canastas dobles en enero y febrero",
+      "texto": "Beneficiarios de Contigo en tu Mesa y Contigo y tu Bebé podrán recibir hasta dos canastas en enero y febrero de 2027, según presupuesto. Registro en programas.queretaro.gob.mx.",
+      "nivel": "ok"
+    },
     {
       "titulo": "Aguinaldo: plazo al 20 de diciembre",
       "texto": "Las empresas deben pagar al menos 15 días de salario (o la parte proporcional) a más tardar el 20 de diciembre. Quejas ante la Procuraduría de la Defensa de los Trabajadores; calculadora en cclqueretaro.gob.mx.",
@@ -249,12 +252,16 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy, 20:07",
-      "texto": "Chivas-Rayados, vuelta de semifinales en el Estadio Akron (Prime Video); la ida terminó 0-0. El ganador enfrenta a Cruz Azul en la final (10 y 13 de diciembre)"
+      "hora": "Hoy",
+      "texto": "La presidenta Sheinbaum anunciará el aumento al salario mínimo para 2027"
     },
     {
-      "hora": "Lunes 7 de diciembre",
-      "texto": "La presidenta Sheinbaum anunciará el aumento al salario mínimo para 2027"
+      "hora": "Hoy",
+      "texto": "Luis Miguel prometió un anuncio, que podría ser sobre su gira 2027"
+    },
+    {
+      "hora": "Jueves 10 y domingo 13 de diciembre",
+      "texto": "Final del Apertura 2026: Cruz Azul-Chivas, ida en el Estadio Azteca y vuelta en el Estadio Akron"
     },
     {
       "hora": "9 al 24 de diciembre",
@@ -265,7 +272,7 @@
       "texto": "Conciertos del corredor «Navidad en Avenida Universidad», en cuatro escenarios entre Ezequiel Montes y Gutiérrez Nájera"
     },
     {
-      "hora": "Lunes 7 de diciembre (por confirmar)",
+      "hora": "Hoy (por confirmar)",
       "texto": "Acto por los 30 años de la declaratoria del Centro Histórico como Patrimonio Mundial"
     },
     {
@@ -299,6 +306,10 @@
     {
       "hora": "Desde el 13 de diciembre",
       "texto": "Pista de hielo gratuita en el Parque La Pila, Tequisquiapan, como parte de la Villa Navideña"
+    },
+    {
+      "hora": "15 al 20 de diciembre",
+      "texto": "Feria Ganadera Huimilpan 2026, con juegos mecánicos gratuitos; entrada libre el 15 y el 20 (10:00 a 15:00)"
     }
   ]
 }
