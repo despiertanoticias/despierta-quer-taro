@@ -1,14 +1,14 @@
 {
   "fecha": "Lunes 7 de diciembre de 2026",
-  "actualizado": "07:00 h",
+  "actualizado": "18:45 h",
   "clima": {
-    "max": 22,
-    "min": 7,
+    "max": 23,
+    "min": 10,
     "ahora": null,
-    "texto": "Mañana fría y día fresco y despejado en Santiago de Querétaro. El SMN prevé lluvias aisladas de 0.1 a 5 mm en el estado y ambiente frío a muy frío por la mañana y la noche por el frente frío 11.",
-    "lluvia": "Baja probabilidad; lluvias aisladas posibles (SMN)",
-    "viento": "Ligero, unos 4 m/s",
-    "fuente": "Panorama y SMN"
+    "texto": "Día de nubes y claros en Santiago de Querétaro, con noche fría. Para el martes 8, el SMN prevé máximas de 24 a 26 °C y mínimas de 7 a 9 °C; el miércoles, de 25 a 27 °C.",
+    "lluvia": "Sin lluvia prevista en las próximas horas",
+    "viento": "Moderado del este, de 20 a 45 km/h",
+    "fuente": "Meteored y SMN"
   },
   "municipios": [
     {
@@ -34,6 +34,16 @@
     }
   ],
   "avisos": [
+    {
+      "titulo": "Bares y antros hasta las 4:00 en fiestas",
+      "texto": "Del 24 al 26 de diciembre y del 31 de diciembre al 2 de enero, bares, antros y centros de entretenimiento podrán cerrar a las 4:00; la venta de alcohol termina a las 3:00 (Secretaría de Gobierno).",
+      "nivel": "ok"
+    },
+    {
+      "titulo": "Salario mínimo 2027: 348.12 pesos diarios",
+      "texto": "Desde el 1 de enero el salario mínimo general sube 10.5 %, de 315.04 a 348.12 pesos diarios, y la jornada laboral máxima baja de 48 a 46 horas sin reducir sueldos.",
+      "nivel": "ok"
+    },
     {
       "titulo": "Cadereyta: eventos navideños suspendidos",
       "texto": "El municipio suspendió hasta nuevo aviso el encendido del árbol, la pista de hielo y el carrusel por incumplimiento de proveedores. Los comerciantes que ya pagaron recibirán reembolso.",
@@ -252,16 +262,12 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy",
-      "texto": "La presidenta Sheinbaum anunciará el aumento al salario mínimo para 2027"
+      "hora": "Domingo 13 de diciembre",
+      "texto": "El alcalde de San Juan del Río coloca el nacimiento en el atrio del templo de San Juan Bautista"
     },
     {
-      "hora": "Hoy",
-      "texto": "Luis Miguel prometió un anuncio, que podría ser sobre su gira 2027"
-    },
-    {
-      "hora": "Jueves 10 y domingo 13 de diciembre",
-      "texto": "Final del Apertura 2026: Cruz Azul-Chivas, ida en el Estadio Azteca y vuelta en el Estadio Akron"
+      "hora": "Jueves 10 (20:00) y domingo 13 de diciembre (20:06)",
+      "texto": "Final del Apertura 2026: Cruz Azul-Chivas, ida en el Estadio Banorte y vuelta en el Estadio Akron"
     },
     {
       "hora": "9 al 24 de diciembre",
@@ -270,10 +276,6 @@
     {
       "hora": "Viernes a domingo, hasta el 20 de diciembre",
       "texto": "Conciertos del corredor «Navidad en Avenida Universidad», en cuatro escenarios entre Ezequiel Montes y Gutiérrez Nájera"
-    },
-    {
-      "hora": "Hoy (por confirmar)",
-      "texto": "Acto por los 30 años de la declaratoria del Centro Histórico como Patrimonio Mundial"
     },
     {
       "hora": "Fines de semana, hasta el 20 de diciembre",
