@@ -1,29 +1,16 @@
 {
-  "fecha": "Lunes 7 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Martes 8 de diciembre de 2026",
+  "actualizado": "07:25 h",
   "clima": {
-    "max": 23,
+    "max": 27,
     "min": 10,
     "ahora": null,
-    "texto": "Día de nubes y claros en Santiago de Querétaro, con noche fría. Para el martes 8, el SMN prevé máximas de 24 a 26 °C y mínimas de 7 a 9 °C; el miércoles, de 25 a 27 °C.",
-    "lluvia": "Sin lluvia prevista en las próximas horas",
-    "viento": "Moderado del este, de 20 a 45 km/h",
-    "fuente": "Meteored y SMN"
+    "texto": "Cielo despejado todo el día en Santiago de Querétaro. Por el frente frío 11, el SMN prevé lluvias ligeras el miércoles 9, chubascos de 5 a 25 mm el jueves 10 y heladas de 0 a 5 °C en zonas serranas en las madrugadas del jueves y el viernes.",
+    "lluvia": "Prácticamente nula hoy",
+    "viento": "Calma, alrededor de 7 km/h",
+    "fuente": "Panorama y SMN (vía Proceso)"
   },
-  "municipios": [
-    {
-      "nombre": "Tequisquiapan",
-      "max": 21,
-      "min": 7,
-      "lluvia": "Sin lluvia prevista; parcialmente nublado"
-    },
-    {
-      "nombre": "Bernal (Ezequiel Montes)",
-      "max": 20,
-      "min": 6,
-      "lluvia": "Nubes dispersas"
-    }
-  ],
+  "municipios": [],
   "vialidades": [
     {
       "nombre": "Calle Invierno (El Tepetate)",
@@ -35,6 +22,11 @@
   ],
   "avisos": [
     {
+      "titulo": "Frente frío 11: heladas en la sierra",
+      "texto": "El SMN prevé heladas de 0 a 5 °C en zonas serranas de Querétaro en las madrugadas del jueves 10 y viernes 11, y lluvias el miércoles y jueves. Abrígate y no uses calentones dentro de casa.",
+      "nivel": "warn"
+    },
+    {
       "titulo": "Bares y antros hasta las 4:00 en fiestas",
       "texto": "Del 24 al 26 de diciembre y del 31 de diciembre al 2 de enero, bares, antros y centros de entretenimiento podrán cerrar a las 4:00; la venta de alcohol termina a las 3:00 (Secretaría de Gobierno).",
       "nivel": "ok"
@@ -43,11 +35,6 @@
       "titulo": "Salario mínimo 2027: 348.12 pesos diarios",
       "texto": "Desde el 1 de enero el salario mínimo general sube 10.5 %, de 315.04 a 348.12 pesos diarios, y la jornada laboral máxima baja de 48 a 46 horas sin reducir sueldos.",
       "nivel": "ok"
-    },
-    {
-      "titulo": "Cadereyta: eventos navideños suspendidos",
-      "texto": "El municipio suspendió hasta nuevo aviso el encendido del árbol, la pista de hielo y el carrusel por incumplimiento de proveedores. Los comerciantes que ya pagaron recibirán reembolso.",
-      "nivel": "warn"
     },
     {
       "titulo": "Canastas dobles en enero y febrero",
@@ -261,6 +248,26 @@
     }
   ],
   "agenda": [
+    {
+      "hora": "Martes 8 de diciembre",
+      "texto": "Continúa el congreso docente de la USEBEQ"
+    },
+    {
+      "hora": "Miércoles 9 de diciembre, 17:00",
+      "texto": "Posada navideña gratuita de El Marqués en Los Héroes; el jueves 10 en La Pradera"
+    },
+    {
+      "hora": "Viernes 11 de diciembre",
+      "texto": "Reapertura de las Casas Consistoriales de San Juan del Río, con museo, espacio del vino y viñedo"
+    },
+    {
+      "hora": "Domingo 13 de diciembre, 19:00",
+      "texto": "Desfile del Festival de la Alegría en avenida Constituyentes (de Ejército Republicano a Ezequiel Montes), con transporte gratuito desde Santa Rosa Jáuregui, Montenegro y Buenavista"
+    },
+    {
+      "hora": "Martes 15 de diciembre",
+      "texto": "Fecha prevista para que la Legislatura vote el Presupuesto de Egresos 2027"
+    },
     {
       "hora": "Domingo 13 de diciembre",
       "texto": "El alcalde de San Juan del Río coloca el nacimiento en el atrio del templo de San Juan Bautista"
