@@ -1,16 +1,22 @@
 {
-  "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Miércoles 9 de diciembre de 2026",
+  "actualizado": "06:54 h",
   "clima": {
-    "max": 26,
-    "min": 8,
-    "ahora": 20,
-    "texto": "Tarde despejada en Santiago de Querétaro, con 20 °C a las 18:00. Para el miércoles 9 se espera día soleado, con máxima de 27 °C y mínima de 11 °C. Protección Civil prevé un nuevo descenso de temperatura el jueves; en Amealco y San Joaquín ya se registraron hasta 2 °C.",
-    "lluvia": "0 % esta noche",
-    "viento": "Del oeste, de 10 a 26 km/h; el miércoles, del este, de 17 a 37 km/h",
-    "fuente": "Meteored y Protección Civil estatal (vía Expreso Querétaro)"
+    "max": 28,
+    "min": 12,
+    "texto": "Día mayormente despejado en Santiago de Querétaro, con máxima de 28 °C y mínima de 12 °C por la noche. Protección Civil prevé un nuevo descenso de temperatura el jueves 10.",
+    "lluvia": "0 %",
+    "viento": "Ligero",
+    "fuente": "Panorama Web y AlertaQro (con datos del SMN)"
   },
-  "municipios": [],
+  "municipios": [
+    {
+      "nombre": "Tequisquiapan",
+      "max": 26,
+      "min": 11,
+      "lluvia": "0 %, cielo despejado"
+    }
+  ],
   "vialidades": [
     {
       "nombre": "Calle Invierno (El Tepetate)",
@@ -21,6 +27,11 @@
     }
   ],
   "avisos": [
+    {
+      "titulo": "San Juan del Río: cierres hoy y el viernes",
+      "texto": "Hoy desde las 19:00, cierres en el centro y sobre Benito Juárez hasta Galerías por el Desfile de la Alegría. El viernes 11, de 16:00 a 22:00, cierres por la peregrinación de Los Farolitos (de Epic Center por Benito Juárez y Miguel Hidalgo al centro).",
+      "nivel": "warn"
+    },
     {
       "titulo": "¿Viajas a la CDMX? Doble Hoy No Circula el miércoles",
       "texto": "La CAMe mantuvo la fase 1 de contingencia por ozono: el miércoles 9, de 5:00 a 22:00, no circulan en la CDMX y 18 municipios mexiquenses los autos foráneos o sin holograma, los de holograma 1 con placas 1, 3, 4, 5, 7 y 9, y los 0 y 00 de engomado rojo (placas 3 y 4).",
@@ -263,12 +274,24 @@
       "texto": "Toluca-Palmeiras, Derbi de las Américas de la Copa Intercontinental, en Doha"
     },
     {
+      "hora": "Miércoles 9 de diciembre, mañana",
+      "texto": "Sheinbaum prevé inaugurar el Centro de Comando Carretero (C5) en las instalaciones de la SSPC, en Constituyentes"
+    },
+    {
+      "hora": "Miércoles 9 de diciembre, 13:00",
+      "texto": "La Reserva Federal de EE.UU. anuncia su decisión de tasas de interés"
+    },
+    {
+      "hora": "Miércoles 9 de diciembre",
+      "texto": "La Corte Suprema de EE.UU. escucha el caso de las deportaciones a terceros países"
+    },
+    {
       "hora": "Miércoles 9 de diciembre, 19:00",
       "texto": "Desfile navideño del Festival Alegría en San Juan del Río: de Vicente Guerrero por Independencia, Hidalgo y Juárez hasta Galerías"
     },
     {
-      "hora": "Miércoles 9 de diciembre",
-      "texto": "Reunión del INAH para definir las actas de los monumentos cercanos a la calle Invierno"
+      "hora": "Viernes 11 de diciembre, 16:00 a 22:00",
+      "texto": "Peregrinación de Los Farolitos en San Juan del Río, de Epic Center al centro histórico"
     },
     {
       "hora": "Miércoles 9 de diciembre, 17:00",
