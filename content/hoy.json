@@ -1,50 +1,76 @@
 {
-  "fecha": "Miércoles 9 de diciembre de 2026",
-  "actualizado": "18:59 h",
+  "fecha": "Jueves 10 de diciembre de 2026",
+  "actualizado": "06:55 h",
   "clima": {
-    "max": 27,
-    "min": 11,
-    "texto": "Día soleado en Santiago de Querétaro, con máxima prevista de 27 °C. El jueves 10 bajará la temperatura: máxima de 22 °C, mínima de 8 a 9 °C, nubes y claros, y viento fuerte.",
-    "lluvia": "0 % esta noche",
-    "viento": "Del este, de 17 a 37 km/h; el jueves, rachas de hasta 51 km/h",
-    "fuente": "Meteored"
+    "max": 22,
+    "min": 8,
+    "texto": "Día fresco y parcialmente nublado en Santiago de Querétaro, con viento moderado a fuerte. El SMN prevé chubascos aislados en el estado por el frente frío 11. El viernes sube la temperatura: hasta 25 °C.",
+    "lluvia": "0 % en la capital; posibles chubascos en el estado",
+    "viento": "Del noreste, de 23 a 51 km/h",
+    "fuente": "Meteored, SMN y Panorama"
   },
-  "municipios": [],
+  "municipios": [
+    {
+      "nombre": "San Juan del Río",
+      "max": 18,
+      "min": 8,
+      "lluvia": "Sin lluvia; parcialmente nublado"
+    },
+    {
+      "nombre": "Tequisquiapan",
+      "max": 17,
+      "min": 8,
+      "lluvia": "Sin lluvia prevista; nublado"
+    },
+    {
+      "nombre": "Bernal (Ezequiel Montes)",
+      "max": 14,
+      "min": 7,
+      "lluvia": "Mayormente nublado"
+    }
+  ],
   "vialidades": [
     {
-      "nombre": "México-Querétaro (El Colorado, El Marqués)",
-      "icono": "57",
+      "nombre": "El Pueblito, Corregidora",
+      "icono": "CV",
       "color": "#dc2626",
-      "estado": "Accidente mortal la tarde del miércoles, cerca de las 16:00, en los carriles hacia la Ciudad de México. La zona quedó acordonada en espera de peritos, según el último reporte disponible. Circula con precaución.",
+      "estado": "Cierres parciales hoy de 16:00 a 22:00 por el desfile navideño (19:00), de avenida Fray Eulalio Hernández Rivera a avenida Constituyentes. Usa vías alternas.",
       "nivel": "warn"
     },
     {
       "nombre": "Calle Invierno (El Tepetate)",
       "icono": "TR",
       "color": "#7c3aed",
-      "estado": "Trabajos preliminares del tren México-Querétaro. Desde el 10 de diciembre habrá operativo vial por dos meses, de 6:30 a 21:30, con 40 elementos y 60 puntos de señalización. Rutas alternas: @ObrasTrenQro o 070.",
+      "estado": "Arranca hoy el operativo vial de dos meses por las obras del tren, desde las 6:30. No hay cierre total; no te estaciones en la acera izquierda. Alternas: Corregidora, o Diamante, San Roque y Felipe Ángeles. Informes: 070.",
+      "nivel": "warn"
+    },
+    {
+      "nombre": "Qrobús",
+      "icono": "QB",
+      "color": "#2563eb",
+      "estado": "Las rutas C-21, C-22, C-23, L-101 y L-56 cambian de recorrido hoy por el desfile en El Pueblito.",
       "nivel": "warn"
     }
   ],
   "avisos": [
     {
-      "titulo": "San Juan del Río: cierres hoy y el viernes",
-      "texto": "Esta noche siguen los cierres en el centro y sobre Benito Juárez hasta Galerías por el Desfile de la Alegría (desde las 19:00). El viernes 11, de 16:00 a 22:00, cierres por la peregrinación de Los Farolitos (de Epic Center por Benito Juárez y Miguel Hidalgo al centro); se esperan hasta 15 mil personas.",
+      "titulo": "San Juan del Río: cierres el viernes",
+      "texto": "El viernes 11, de 16:00 a 22:00, cierres por la peregrinación de Los Farolitos (de Epic Center por Benito Juárez y Miguel Hidalgo al centro); se esperan hasta 15 mil personas.",
       "nivel": "warn"
     },
     {
-      "titulo": "¿Viajas a la CDMX? Posible doble Hoy No Circula el jueves",
-      "texto": "Sigue la fase 1 de contingencia por ozono. Si la CAMe la mantiene, el jueves 10, de 5:00 a 22:00, no circularían los autos foráneos, sin holograma o con holograma 2, los de holograma 1 con placa par, y los 0 y 00 de engomado verde (placas 1 y 2). Consulta el aviso de la CAMe de las 20:00 antes de salir.",
-      "nivel": "warn"
+      "titulo": "¿Viajas a la CDMX? Termina la contingencia",
+      "texto": "La CAMe levantó el miércoles a las 20:00 la contingencia por ozono. Hoy aplica el Hoy No Circula normal, de 5:00 a 22:00: descansan los autos con engomado verde, placas terminadas en 1 y 2 y holograma 1 o 2. Los foráneos deben revisar las reglas según su verificación.",
+      "nivel": "ok"
     },
     {
-      "titulo": "Frío intenso el jueves",
-      "texto": "Protección Civil estatal prevé un nuevo descenso de temperatura el jueves 10; Amealco y San Joaquín ya registraron hasta 2 °C y una helada. No se descarta otra tormenta invernal.",
+      "titulo": "Frío intenso hoy",
+      "texto": "Protección Civil estatal anticipó un nuevo descenso de temperatura para este jueves; Amealco y San Joaquín ya registraron hasta 2 °C y una helada. No se descarta otra tormenta invernal.",
       "nivel": "warn"
     },
     {
       "titulo": "Frente frío 11: heladas en la sierra",
-      "texto": "El SMN prevé heladas de 0 a 5 °C en zonas serranas de Querétaro en las madrugadas del jueves 10 y viernes 11, y posibles lluvias el jueves. Abrígate y no uses calentones dentro de casa.",
+      "texto": "El SMN prevé heladas de 0 a 5 °C en zonas serranas de Querétaro en la madrugada del viernes 11, y posibles chubascos hoy. Abrígate y no uses calentones dentro de casa.",
       "nivel": "warn"
     },
     {
@@ -263,19 +289,27 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Festival Alegría en San Juan del Río: desde el 28 de noviembre",
-      "texto": "Pista de hielo gratuita en Independencia esquina Vicente Guerrero hasta el 12 de diciembre (se pide CURP impresa) y desfile navideño el 9 de diciembre a las 19:00, con cierres viales en el centro.",
+      "titulo": "Pista de hielo en San Juan del Río",
+      "texto": "Pista gratuita en Independencia esquina Vicente Guerrero hasta el 12 de diciembre (se pide CURP impresa).",
       "nivel": "ok"
     }
   ],
   "agenda": [
     {
-      "hora": "Miércoles 9 de diciembre, 19:00",
-      "texto": "Desfile navideño del Festival Alegría en San Juan del Río: de Vicente Guerrero por Independencia, Hidalgo y Juárez hasta Galerías"
-    },
-    {
       "hora": "Jueves 10 de diciembre",
       "texto": "Posada navideña gratuita de El Marqués en La Pradera"
+    },
+    {
+      "hora": "Jueves 10 (20:00) y domingo 13 de diciembre (20:06)",
+      "texto": "Final del Apertura 2026: Cruz Azul-Chivas, ida en el Estadio Banorte y vuelta en el Estadio Akron"
+    },
+    {
+      "hora": "Jueves 10 de diciembre, 19:00",
+      "texto": "Mega Desfile del Festival Alegría Contigo en El Pueblito, Corregidora, sobre avenida Fray Eulalio Hernández"
+    },
+    {
+      "hora": "Jueves 10 de diciembre, 19:00",
+      "texto": "Coronación de la Reina de las Fiestas de Navidad 2026 en el Auditorio Josefa Ortiz de Domínguez"
     },
     {
       "hora": "Viernes 11 de diciembre, 16:00 a 22:00",
@@ -302,12 +336,8 @@
       "texto": "El alcalde de San Juan del Río coloca el nacimiento en el atrio del templo de San Juan Bautista"
     },
     {
-      "hora": "Jueves 10 (20:00) y domingo 13 de diciembre (20:06)",
-      "texto": "Final del Apertura 2026: Cruz Azul-Chivas, ida en el Estadio Banorte y vuelta en el Estadio Akron"
-    },
-    {
-      "hora": "9 al 24 de diciembre",
-      "texto": "Actividades navideñas gratuitas en Pedro Escobedo: pastorela (9), desfile en avenida Panamericana (10), piñatas con la Estudiantina de la UAQ (16), danza folclórica (18) y Santa Claus (24)"
+      "hora": "Hasta el 24 de diciembre",
+      "texto": "Actividades navideñas gratuitas en Pedro Escobedo: desfile en avenida Panamericana (10), piñatas con la Estudiantina de la UAQ (16), danza folclórica (18) y Santa Claus (24)"
     },
     {
       "hora": "Viernes a domingo, hasta el 20 de diciembre",
@@ -322,16 +352,8 @@
       "texto": "Posadas Navideñas del DIF estatal en Amealco, Landa, Tolimán, San Joaquín, Cadereyta, Pedro Escobedo, Ezequiel Montes, Arroyo Seco, San Juan del Río y Plan Vida (Querétaro)"
     },
     {
-      "hora": "Desde el 10 de diciembre",
+      "hora": "Desde hoy, 10 de diciembre",
       "texto": "Arranca el operativo vial en la calle Invierno (El Tepetate) por las obras del tren México-Querétaro"
-    },
-    {
-      "hora": "Jueves 10 de diciembre, 19:00",
-      "texto": "Mega Desfile del Festival Alegría Contigo en El Pueblito, Corregidora, sobre avenida Fray Eulalio Hernández"
-    },
-    {
-      "hora": "Jueves 10 de diciembre, 19:00",
-      "texto": "Coronación de la Reina de las Fiestas de Navidad 2026 en el Auditorio Josefa Ortiz de Domínguez"
     },
     {
       "hora": "Hasta el 10 de enero",
