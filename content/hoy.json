@@ -1,78 +1,46 @@
 {
-  "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "19:05 h",
+  "fecha": "Viernes 11 de diciembre de 2026",
+  "actualizado": "06:59 h",
   "clima": {
-    "max": 21,
-    "min": 9,
-    "texto": "Tarde fresca y parcialmente nublada en Santiago de Querétaro, con viento moderado del este. El viernes 11 se espera un día soleado, con máxima de 25 °C y mínima de 6 °C; el SMN prevé heladas en la sierra en la madrugada.",
+    "max": 24,
+    "min": 8,
+    "texto": "Día fresco con nubes y claros en Santiago de Querétaro, sin lluvia prevista y con viento moderado del este. Mañana y noche frías: abrígate si sales temprano.",
     "lluvia": "0 % en la capital",
-    "viento": "Del este, de 21 a 47 km/h",
-    "fuente": "Meteored y SMN"
+    "viento": "Del este, de 17 a 38 km/h",
+    "fuente": "Meteored"
   },
   "municipios": [
     {
-      "nombre": "San Juan del Río",
-      "max": 18,
-      "min": 8,
-      "lluvia": "Sin lluvia; parcialmente nublado"
-    },
-    {
       "nombre": "Tequisquiapan",
-      "max": 17,
-      "min": 8,
-      "lluvia": "Sin lluvia prevista; nublado"
-    },
-    {
-      "nombre": "Bernal (Ezequiel Montes)",
-      "max": 14,
-      "min": 7,
-      "lluvia": "Mayormente nublado"
+      "max": 22,
+      "min": 6,
+      "lluvia": "Sin lluvia significativa; mayormente nublado"
     }
   ],
   "vialidades": [
     {
-      "nombre": "El Pueblito, Corregidora",
-      "icono": "CV",
+      "nombre": "San Juan del Río (centro)",
+      "icono": "SJ",
       "color": "#dc2626",
-      "estado": "Cierres parciales hoy de 16:00 a 22:00 por el desfile navideño (19:00), de avenida Fray Eulalio Hernández Rivera a avenida Constituyentes. Usa vías alternas.",
+      "estado": "Cierres hoy de 16:00 a 22:00 por la Peregrinación de Los Farolitos, por Juárez e Hidalgo hacia el Santuario Guadalupano. Usa vías alternas.",
+      "nivel": "warn"
+    },
+    {
+      "nombre": "Pasteur Sur y Zaragoza (Centro)",
+      "icono": "OB",
+      "color": "#ea580c",
+      "estado": "Reducción de carriles de 22:00 a 5:00 hasta el 14 de diciembre por rehabilitación de la carpeta asfáltica: Pasteur Sur entre Zaragoza y Constituyentes, y Zaragoza de Prolongación Corregidora Sur a Pasteur.",
       "nivel": "warn"
     },
     {
       "nombre": "Calle Invierno (El Tepetate)",
       "icono": "TR",
       "color": "#7c3aed",
-      "estado": "Arranca hoy el operativo vial de dos meses por las obras del tren, desde las 6:30. No hay cierre total; no te estaciones en la acera izquierda. Alternas: Corregidora, o Diamante, San Roque y Felipe Ángeles. Informes: 070.",
-      "nivel": "warn"
-    },
-    {
-      "nombre": "Qrobús",
-      "icono": "QB",
-      "color": "#2563eb",
-      "estado": "Las rutas C-21, C-22, C-23, L-101 y L-56 cambian de recorrido hoy por el desfile en El Pueblito.",
+      "estado": "Sigue el operativo vial por las obras del tren, sin cierre total. No te estaciones en la acera izquierda. Alternas: Corregidora, o Diamante, San Roque y Felipe Ángeles. Informes: 070.",
       "nivel": "warn"
     }
   ],
   "avisos": [
-    {
-      "titulo": "San Juan del Río: cierres el viernes",
-      "texto": "El viernes 11, de 16:00 a 22:00, cierres por la peregrinación de Los Farolitos (de Epic Center por Benito Juárez y Miguel Hidalgo al centro); se esperan hasta 15 mil personas.",
-      "nivel": "warn"
-    },
-    {
-      "titulo": "¿Viajas a la CDMX? Termina la contingencia",
-      "texto": "La CAMe levantó el miércoles a las 20:00 la contingencia por ozono. Hoy aplica el Hoy No Circula normal, de 5:00 a 22:00: descansan los autos con engomado verde, placas terminadas en 1 y 2 y holograma 1 o 2. Los foráneos deben revisar las reglas según su verificación.",
-      "nivel": "ok"
-    },
-    {
-      "titulo": "Frío intenso hoy",
-      "texto": "Protección Civil estatal anticipó un nuevo descenso de temperatura para este jueves; Amealco y San Joaquín ya registraron hasta 2 °C y una helada. No se descarta otra tormenta invernal.",
-      "nivel": "warn"
-    },
-    {
-      "titulo": "Frente frío 11: heladas en la sierra",
-      "texto": "El SMN prevé heladas de 0 a 5 °C en zonas serranas de Querétaro en la madrugada del viernes 11, y posibles chubascos hoy. Abrígate y no uses calentones dentro de casa.",
-      "nivel": "warn"
-    },
     {
       "titulo": "Bares y antros hasta las 4:00 en fiestas",
       "texto": "Del 24 al 26 de diciembre y del 31 de diciembre al 2 de enero, bares, antros y centros de entretenimiento podrán cerrar a las 4:00; la venta de alcohol termina a las 3:00 (Secretaría de Gobierno).",
@@ -119,8 +87,8 @@
       "nivel": "ok"
     },
     {
-      "titulo": "Fin de clases el 11 de diciembre",
-      "texto": "Las escuelas públicas de educación básica terminan actividades académicas el viernes 11 de diciembre y regresan el jueves 7 de enero; desde el 14 de diciembre pueden hacer convivios navideños (USEBEQ).",
+      "titulo": "Hoy terminan las clases",
+      "texto": "Las escuelas públicas de educación básica terminan hoy, viernes 11 de diciembre, sus actividades académicas y regresan el jueves 7 de enero; desde el 14 de diciembre pueden hacer convivios navideños (USEBEQ).",
       "nivel": "ok"
     },
     {
@@ -284,36 +252,35 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Obras de JAPAM en San Juan del Río",
-      "texto": "Hasta el 10 de diciembre habrá trabajos y cierres en la calle Netzahualcóyotl, colonia Arboledas. JAPAM publicará las rutas alternas.",
-      "nivel": "warn"
-    },
-    {
       "titulo": "Pista de hielo en San Juan del Río",
-      "texto": "Pista gratuita en Independencia esquina Vicente Guerrero hasta el 12 de diciembre (se pide CURP impresa).",
+      "texto": "Pista gratuita en Independencia esquina Vicente Guerrero hasta mañana, 12 de diciembre (se pide CURP impresa).",
       "nivel": "ok"
     }
   ],
   "agenda": [
     {
-      "hora": "Jueves 10 de diciembre",
-      "texto": "Posada navideña gratuita de El Marqués en La Pradera"
+      "hora": "Hoy, viernes 11, 17:30",
+      "texto": "Peregrinación de Los Farolitos en San Juan del Río hacia el Santuario Guadalupano; misa del obispo Víctor Alejandro Aguilar Ledesma, quema de castillo y mañanitas a las 21:30"
     },
     {
-      "hora": "Jueves 10 (20:00) y domingo 13 de diciembre (20:06)",
-      "texto": "Final del Apertura 2026: Cruz Azul-Chivas, ida en el Estadio Banorte y vuelta en el Estadio Akron"
+      "hora": "Hoy, viernes 11 de diciembre",
+      "texto": "Desfile Navideño del DIF Estatal en El Marqués"
     },
     {
-      "hora": "Jueves 10 de diciembre, 19:00",
-      "texto": "Mega Desfile del Festival Alegría Contigo en El Pueblito, Corregidora, sobre avenida Fray Eulalio Hernández"
+      "hora": "Hoy, viernes 11 de diciembre",
+      "texto": "Morena prevé presentar en la Legislatura su propuesta de nueva ley estatal de agua"
     },
     {
-      "hora": "Jueves 10 de diciembre, 19:00",
-      "texto": "Coronación de la Reina de las Fiestas de Navidad 2026 en el Auditorio Josefa Ortiz de Domínguez"
+      "hora": "Hoy, viernes 11, 14:00",
+      "texto": "Venta general en Ticketmaster del sexto concierto de Luis Miguel en el Estadio GNP (9 de junio de 2027)"
     },
     {
-      "hora": "Viernes 11 de diciembre, 16:00 a 22:00",
-      "texto": "Peregrinación de Los Farolitos en San Juan del Río, de Epic Center al centro histórico, encabezada por el obispo Víctor Alejandro Aguilar Ledesma"
+      "hora": "Del 17 al 31 de diciembre",
+      "texto": "Pista de hielo gratuita en la Plaza del Gran Cué, Corregidora (CURP impresa y carta responsiva)"
+    },
+    {
+      "hora": "Domingo 13 de diciembre (20:06)",
+      "texto": "Vuelta de la final del Apertura 2026 en el Estadio Akron: Cruz Azul llega con ventaja de 2-1 sobre Chivas"
     },
     {
       "hora": "Domingo 13 de diciembre",
@@ -354,10 +321,6 @@
     {
       "hora": "Del 3 al 18 de diciembre",
       "texto": "Posadas Navideñas del DIF estatal en Amealco, Landa, Tolimán, San Joaquín, Cadereyta, Pedro Escobedo, Ezequiel Montes, Arroyo Seco, San Juan del Río y Plan Vida (Querétaro)"
-    },
-    {
-      "hora": "Desde hoy, 10 de diciembre",
-      "texto": "Arranca el operativo vial en la calle Invierno (El Tepetate) por las obras del tren México-Querétaro"
     },
     {
       "hora": "Hasta el 10 de enero",
