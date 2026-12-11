@@ -1,13 +1,13 @@
 {
   "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "06:55 h",
+  "actualizado": "19:05 h",
   "clima": {
-    "max": 22,
-    "min": 8,
-    "texto": "Día fresco y parcialmente nublado en Santiago de Querétaro, con viento moderado a fuerte. El SMN prevé chubascos aislados en el estado por el frente frío 11. El viernes sube la temperatura: hasta 25 °C.",
-    "lluvia": "0 % en la capital; posibles chubascos en el estado",
-    "viento": "Del noreste, de 23 a 51 km/h",
-    "fuente": "Meteored, SMN y Panorama"
+    "max": 21,
+    "min": 9,
+    "texto": "Tarde fresca y parcialmente nublada en Santiago de Querétaro, con viento moderado del este. El viernes 11 se espera un día soleado, con máxima de 25 °C y mínima de 6 °C; el SMN prevé heladas en la sierra en la madrugada.",
+    "lluvia": "0 % en la capital",
+    "viento": "Del este, de 21 a 47 km/h",
+    "fuente": "Meteored y SMN"
   },
   "municipios": [
     {
@@ -314,6 +314,10 @@
     {
       "hora": "Viernes 11 de diciembre, 16:00 a 22:00",
       "texto": "Peregrinación de Los Farolitos en San Juan del Río, de Epic Center al centro histórico, encabezada por el obispo Víctor Alejandro Aguilar Ledesma"
+    },
+    {
+      "hora": "Domingo 13 de diciembre",
+      "texto": "El PAN anuncia en Tequisquiapan sus 13 coordinaciones municipales pendientes y toma protesta a sus 18 coordinadores"
     },
     {
       "hora": "Viernes 11 de diciembre, desde las 22:30",
