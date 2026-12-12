@@ -1,0 +1,22 @@
+{
+  "titulo": "Explosiones en una fábrica de explosivos cerca de Belgrado dejan muertos y unos 700 heridos",
+  "seccion": "internacional",
+  "fecha": "2026-12-12T07:18",
+  "resumen": "Una serie de explosiones de madrugada en la fábrica Prva Iskra, en Baric, a unos 30 kilómetros de Belgrado, Serbia, dejó víctimas mortales, entre ellas un bombero, y alrededor de 700 heridos, según el jefe de emergencias del Ministerio del Interior, Luka Causic. Las autoridades evacuaron todo el pueblo.",
+  "cuerpo": "La primera detonación ocurrió hacia las 3:30 hora local de este sábado, en una zona donde se almacenaba gran cantidad de explosivos, según el gerente de la planta; le siguieron varias explosiones menores. El Ministerio de Salud informó que más de 600 personas fueron atendidas en hospitales de Belgrado, entre ellas 60 niños. El municipio de Obrenovac declaró estado de emergencia y se pidió no beber agua de la llave por contaminación. Aún no se informa un número total de fallecidos.",
+  "imagen_tema": "industria",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "KPBS / NPR",
+      "enlace": "https://www.kpbs.org/news/international/2026/12/12/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+    },
+    {
+      "medio": "Al Jazeera",
+      "enlace": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}

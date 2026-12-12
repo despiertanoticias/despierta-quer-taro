@@ -1,46 +1,40 @@
 {
-  "fecha": "Viernes 11 de diciembre de 2026",
-  "actualizado": "18:58 h",
+  "fecha": "Sábado 12 de diciembre de 2026",
+  "actualizado": "07:10 h",
   "clima": {
-    "max": 24,
-    "min": 8,
-    "texto": "Día fresco con nubes y claros en Santiago de Querétaro, sin lluvia prevista y con viento moderado del este. Mañana y noche frías: abrígate si sales temprano.",
+    "max": 25,
+    "min": 11,
+    "texto": "Día templado con nubes y claros en Santiago de Querétaro, sin lluvia prevista. Mañana fresca; por la tarde el viento del suroeste será moderado, con rachas cercanas a 40 km/h. En la Sierra Gorda puede haber heladas de madrugada.",
     "lluvia": "0 % en la capital",
-    "viento": "Del este, de 17 a 38 km/h",
-    "fuente": "Meteored"
+    "viento": "Del suroeste, de 16 a 40 km/h por la tarde",
+    "fuente": "Meteored; SMN"
   },
   "municipios": [
     {
       "nombre": "Tequisquiapan",
-      "max": 22,
-      "min": 6,
-      "lluvia": "Sin lluvia significativa; mayormente nublado"
-    },
-    {
-      "nombre": "Amealco",
-      "max": 18,
-      "min": 4,
-      "lluvia": "Lluvias dispersas este viernes (Protección Civil estatal)"
+      "max": 23,
+      "min": 10,
+      "lluvia": "Sin lluvia significativa; nubes dispersas"
     },
     {
       "nombre": "San Joaquín",
       "max": 16,
       "min": 2,
-      "lluvia": "Frío intenso; nubosidad dispersa"
+      "lluvia": "Posibles heladas de madrugada en la sierra (SMN)"
     },
     {
       "nombre": "Pinal de Amoles",
       "max": 16,
       "min": 2,
-      "lluvia": "Frío intenso; nubosidad dispersa"
+      "lluvia": "Posibles heladas de madrugada en la sierra (SMN)"
     }
   ],
   "vialidades": [
     {
-      "nombre": "San Juan del Río (centro)",
-      "icono": "SJ",
+      "nombre": "Av. Constituyentes (domingo 13)",
+      "icono": "CO",
       "color": "#dc2626",
-      "estado": "Cierres hoy de 16:00 a 22:00 por la Peregrinación de Los Farolitos, por Juárez e Hidalgo hacia el Santuario Guadalupano. Usa vías alternas.",
+      "estado": "Mañana domingo, cierres de 17:00 a 22:00 entre Ejército Republicano y avenida Tecnológico por el desfile del Festival de la Alegría. Sal con tiempo y usa vías alternas.",
       "nivel": "warn"
     },
     {
@@ -60,7 +54,7 @@
   ],
   "avisos": [
     {
-      "titulo": "Operativo Guadalupe-Reyes desde mañana",
+      "titulo": "Operativo Guadalupe-Reyes desde hoy",
       "texto": "Del 12 de diciembre al 6 de enero, toda la Policía Municipal de Querétaro y las Guardias Cívica, Auxiliar y Vial vigilarán 50 centros comerciales, 43 corredores, 24 tianguis y nueve mercados. Emergencias: 911; denuncia anónima: 089.",
       "nivel": "ok"
     },
@@ -110,8 +104,8 @@
       "nivel": "ok"
     },
     {
-      "titulo": "Hoy terminan las clases",
-      "texto": "Las escuelas públicas de educación básica terminan hoy, viernes 11 de diciembre, sus actividades académicas y regresan el jueves 7 de enero; desde el 14 de diciembre pueden hacer convivios navideños (USEBEQ).",
+      "titulo": "Vacaciones escolares: regreso el 7 de enero",
+      "texto": "Las escuelas públicas de educación básica terminaron clases el viernes 11 de diciembre y regresan el jueves 7 de enero; desde el 14 de diciembre pueden hacer convivios navideños (USEBEQ).",
       "nivel": "ok"
     },
     {
@@ -276,22 +270,26 @@
     },
     {
       "titulo": "Pista de hielo en San Juan del Río",
-      "texto": "Pista gratuita en Independencia esquina Vicente Guerrero hasta mañana, 12 de diciembre (se pide CURP impresa).",
+      "texto": "Pista gratuita en Independencia esquina Vicente Guerrero, último día hoy, 12 de diciembre (se pide CURP impresa).",
       "nivel": "ok"
     }
   ],
   "agenda": [
     {
-      "hora": "Hoy, viernes 11, 17:30",
-      "texto": "Peregrinación de Los Farolitos en San Juan del Río hacia el Santuario Guadalupano; misa del obispo Víctor Alejandro Aguilar Ledesma, quema de castillo y mañanitas a las 21:30"
+      "hora": "Hoy, sábado 12, 17:00 a 24:00",
+      "texto": "Venta nocturna en San Juan del Río con cierre de Mina y J. Campos"
     },
     {
-      "hora": "Hoy, viernes 11 de diciembre",
-      "texto": "Desfile Navideño del DIF Estatal en El Marqués"
+      "hora": "Hoy, sábado 12, 19:00",
+      "texto": "Vuelta de la semifinal de la Liga MX Femenil: Rayadas vs. Chivas en el Estadio BBVA (ida 1-1)"
     },
     {
-      "hora": "Hoy, viernes 11 de diciembre",
-      "texto": "Morena prevé presentar en la Legislatura su propuesta de nueva ley estatal de agua"
+      "hora": "Lunes 14 de diciembre, 19:00",
+      "texto": "Vuelta de la semifinal femenil América vs. Pumas en el Estadio Banorte (ida 2-2)"
+    },
+    {
+      "hora": "Miércoles 23 de diciembre, 16:00 a 23:00",
+      "texto": "Caravana Navideña por el Cuidado Animal en el arcotecho de Amazcala, El Marqués: desfile a las 18:00, verbena y Reyes Magos; entrada libre"
     },
     {
       "hora": "Del 17 al 31 de diciembre",
@@ -306,16 +304,8 @@
       "texto": "El PAN anuncia en Tequisquiapan sus 13 coordinaciones municipales pendientes y toma protesta a sus 18 coordinadores"
     },
     {
-      "hora": "Viernes 11 de diciembre, desde las 22:30",
-      "texto": "Mañanitas a la Virgen desde la Basílica de Guadalupe, con Lucero, Daniela Romo y Alex Lora; transmiten ViX, Las Estrellas y Azteca UNO"
-    },
-    {
-      "hora": "Viernes 11 de diciembre",
-      "texto": "Reapertura de las Casas Consistoriales de San Juan del Río, con museo, espacio del vino y viñedo"
-    },
-    {
       "hora": "Domingo 13 de diciembre, 19:00",
-      "texto": "Desfile del Festival de la Alegría en avenida Constituyentes (de Ejército Republicano a Ezequiel Montes), con transporte gratuito desde Santa Rosa Jáuregui, Montenegro y Buenavista"
+      "texto": "Desfile del Festival de la Alegría en avenida Constituyentes (de Ejército Republicano a Ezequiel Montes), con transporte gratuito desde Santa Rosa Jáuregui, Montenegro y Buenavista; cierres viales de 17:00 a 22:00"
     },
     {
       "hora": "Martes 15 de diciembre",
