@@ -1,6 +1,6 @@
 {
   "fecha": "Viernes 11 de diciembre de 2026",
-  "actualizado": "06:59 h",
+  "actualizado": "18:58 h",
   "clima": {
     "max": 24,
     "min": 8,
@@ -15,6 +15,24 @@
       "max": 22,
       "min": 6,
       "lluvia": "Sin lluvia significativa; mayormente nublado"
+    },
+    {
+      "nombre": "Amealco",
+      "max": 18,
+      "min": 4,
+      "lluvia": "Lluvias dispersas este viernes (Protección Civil estatal)"
+    },
+    {
+      "nombre": "San Joaquín",
+      "max": 16,
+      "min": 2,
+      "lluvia": "Frío intenso; nubosidad dispersa"
+    },
+    {
+      "nombre": "Pinal de Amoles",
+      "max": 16,
+      "min": 2,
+      "lluvia": "Frío intenso; nubosidad dispersa"
     }
   ],
   "vialidades": [
@@ -41,6 +59,11 @@
     }
   ],
   "avisos": [
+    {
+      "titulo": "Operativo Guadalupe-Reyes desde mañana",
+      "texto": "Del 12 de diciembre al 6 de enero, toda la Policía Municipal de Querétaro y las Guardias Cívica, Auxiliar y Vial vigilarán 50 centros comerciales, 43 corredores, 24 tianguis y nueve mercados. Emergencias: 911; denuncia anónima: 089.",
+      "nivel": "ok"
+    },
     {
       "titulo": "Bares y antros hasta las 4:00 en fiestas",
       "texto": "Del 24 al 26 de diciembre y del 31 de diciembre al 2 de enero, bares, antros y centros de entretenimiento podrán cerrar a las 4:00; la venta de alcohol termina a las 3:00 (Secretaría de Gobierno).",
@@ -271,10 +294,6 @@
       "texto": "Morena prevé presentar en la Legislatura su propuesta de nueva ley estatal de agua"
     },
     {
-      "hora": "Hoy, viernes 11, 14:00",
-      "texto": "Venta general en Ticketmaster del sexto concierto de Luis Miguel en el Estadio GNP (9 de junio de 2027)"
-    },
-    {
       "hora": "Del 17 al 31 de diciembre",
       "texto": "Pista de hielo gratuita en la Plaza del Gran Cué, Corregidora (CURP impresa y carta responsiva)"
     },
@@ -341,6 +360,10 @@
     {
       "hora": "Miércoles 16 de diciembre (fecha tentativa)",
       "texto": "Visita del vocero del Tren México-Querétaro, Néstor Núñez, a San Juan del Río para informar sobre las obras complementarias"
+    },
+    {
+      "hora": "Martes 15 y miércoles 16 de diciembre",
+      "texto": "Caravana del Migrante 22: registro en Laredo, Texas, el 15 y salida hacia Querétaro el 16, con unas 25 mil personas"
     }
   ]
 }
