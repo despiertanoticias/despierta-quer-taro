@@ -1,12 +1,12 @@
 {
   "fecha": "Sábado 12 de diciembre de 2026",
-  "actualizado": "07:10 h",
+  "actualizado": "19:05 h",
   "clima": {
     "max": 25,
     "min": 11,
-    "texto": "Día templado con nubes y claros en Santiago de Querétaro, sin lluvia prevista. Mañana fresca; por la tarde el viento del suroeste será moderado, con rachas cercanas a 40 km/h. En la Sierra Gorda puede haber heladas de madrugada.",
+    "texto": "Tarde templada con nubes y claros en Santiago de Querétaro, sin lluvia. Para mañana domingo 13 se esperan de nuevo 25 °C de máxima y 11 °C de mínima, con viento fuerte del suroeste y rachas que pueden llegar a 60 km/h. En la Sierra Gorda siguen las posibles heladas de madrugada hasta el lunes.",
     "lluvia": "0 % en la capital",
-    "viento": "Del suroeste, de 16 a 40 km/h por la tarde",
+    "viento": "Del suroeste, de 16 a 40 km/h; el domingo de 20 a 30 km/h con rachas de 40 a 60 km/h",
     "fuente": "Meteored; SMN"
   },
   "municipios": [
@@ -48,11 +48,16 @@
       "nombre": "Calle Invierno (El Tepetate)",
       "icono": "TR",
       "color": "#7c3aed",
-      "estado": "Sigue el operativo vial por las obras del tren, sin cierre total. No te estaciones en la acera izquierda. Alternas: Corregidora, o Diamante, San Roque y Felipe Ángeles. Informes: 070.",
+      "estado": "Operativo vial por las obras del tren, sin cierre total: 40 auxiliares de Movilidad municipal y AMEQ orientan a conductores de 6:30 a 21:30 durante unos dos meses. No te estaciones en la acera izquierda. Alternas: Corregidora, o Diamante, San Roque y Felipe Ángeles. Informes: 070.",
       "nivel": "warn"
     }
   ],
   "avisos": [
+    {
+      "titulo": "Caravana del Migrante: salida el 16 de diciembre",
+      "texto": "Unas 25 mil personas en 5 mil 500 vehículos saldrán de Laredo, Texas, el 16 de diciembre rumbo a Querétaro. La SSC acompañará con 43 oficiales y 18 unidades; Protección Civil estatal coordina el operativo.",
+      "nivel": "ok"
+    },
     {
       "titulo": "Operativo Guadalupe-Reyes desde hoy",
       "texto": "Del 12 de diciembre al 6 de enero, toda la Policía Municipal de Querétaro y las Guardias Cívica, Auxiliar y Vial vigilarán 50 centros comerciales, 43 corredores, 24 tianguis y nueve mercados. Emergencias: 911; denuncia anónima: 089.",

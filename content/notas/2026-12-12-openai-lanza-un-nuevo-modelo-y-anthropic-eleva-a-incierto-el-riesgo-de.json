@@ -1,0 +1,18 @@
+{
+  "titulo": "OpenAI lanza un nuevo modelo y Anthropic eleva a incierto el riesgo de la IA que investiga IA",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-12T19:01",
+  "resumen": "OpenAI presentó el 11 de diciembre su modelo GPT-6.3 Astra; Sam Altman dijo que no lo considera un sistema de automejora recursiva. Anthropic, en su último informe de riesgos, subió de bajo a incierto su calificación sobre la investigación automatizada en IA.",
+  "cuerpo": "Según el informe, un modelo no lanzado aún no puede crear sucesores desde cero. En paralelo, legisladores de California propusieron medidas para frenar estos desarrollos, incluida una moratoria temporal.",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "La Jornada",
+      "enlace": "https://www.jornada.com.mx/2026/12/12/economia/015n2eco"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
