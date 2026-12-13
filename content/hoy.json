@@ -1,12 +1,12 @@
 {
-  "fecha": "Sábado 12 de diciembre de 2026",
-  "actualizado": "19:05 h",
+  "fecha": "Domingo 13 de diciembre de 2026",
+  "actualizado": "07:15 h",
   "clima": {
     "max": 25,
     "min": 11,
-    "texto": "Tarde templada con nubes y claros en Santiago de Querétaro, sin lluvia. Para mañana domingo 13 se esperan de nuevo 25 °C de máxima y 11 °C de mínima, con viento fuerte del suroeste y rachas que pueden llegar a 60 km/h. En la Sierra Gorda siguen las posibles heladas de madrugada hasta el lunes.",
-    "lluvia": "0 % en la capital",
-    "viento": "Del suroeste, de 16 a 40 km/h; el domingo de 20 a 30 km/h con rachas de 40 a 60 km/h",
+    "texto": "Domingo templado con nubes y claros en Santiago de Querétaro y viento fuerte del suroeste por la tarde. Con el frente frío 12, el SMN prevé heladas de 0 a 5 °C al amanecer en las serranías del estado. Para el lunes 14 sube la probabilidad de lluvia ligera (40 %).",
+    "lluvia": "Baja; sin lluvia significativa",
+    "viento": "Del suroeste, de 22 a 51 km/h",
     "fuente": "Meteored; SMN"
   },
   "municipios": [
@@ -31,10 +31,10 @@
   ],
   "vialidades": [
     {
-      "nombre": "Av. Constituyentes (domingo 13)",
+      "nombre": "Av. Constituyentes (hoy)",
       "icono": "CO",
       "color": "#dc2626",
-      "estado": "Mañana domingo, cierres de 17:00 a 22:00 entre Ejército Republicano y avenida Tecnológico por el desfile del Festival de la Alegría. Sal con tiempo y usa vías alternas.",
+      "estado": "Hoy domingo, cierres de 17:00 a 22:00 entre Ejército Republicano y avenida Tecnológico por el desfile del Festival de la Alegría (19:00). Sal con tiempo y usa vías alternas.",
       "nivel": "warn"
     },
     {
@@ -90,7 +90,7 @@
     },
     {
       "titulo": "San Juan del Río: cierres viales en diciembre",
-      "texto": "Cierres temporales por ventas nocturnas (17:00 a 24:00): Mina y J. Campos el 12; Hidalgo Norte el 13; Hidalgo Sur el 19 y Vicente Guerrero el 20 de diciembre.",
+      "texto": "Cierres temporales por ventas nocturnas (17:00 a 24:00): Hidalgo Norte hoy 13; Hidalgo Sur el 19 y Vicente Guerrero el 20 de diciembre.",
       "nivel": "warn"
     },
     {
@@ -219,13 +219,13 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Influenza: 17 casos en la temporada",
-      "texto": "La Secretaría de Salud estatal suma 17 casos de influenza (13 en el municipio de Querétaro y uno en Corregidora, Ezequiel Montes, Pedro Escobedo y San Juan del Río), sin defunciones. Vacúnate en los 198 centros de salud del estado.",
+      "titulo": "Influenza: 23 casos en la temporada",
+      "texto": "La Secretaría de Salud estatal suma 23 casos de influenza (16 en Querétaro, 3 en San Juan del Río, 2 en Corregidora y 1 en Ezequiel Montes y Pedro Escobedo), sin defunciones. Vacúnate en los 198 centros de salud del estado.",
       "nivel": "warn"
     },
     {
       "titulo": "Vacunación contra influenza: módulo en Plaza de Armas",
-      "texto": "La Secretaría de Salud estatal vacuna en 198 centros de salud de los 18 municipios y en un módulo en Plaza de Armas, de lunes a viernes. Van 313 mil 350 dosis aplicadas, 46.77 % de la meta de 669 mil 980.",
+      "texto": "La Secretaría de Salud estatal vacuna en 198 centros de salud de los 18 municipios y en un módulo en Plaza de Armas, de lunes a viernes de 8:30 a 13:30. Van 350 mil 692 dosis aplicadas, 52.34 % de la meta de 669 mil 980.",
       "nivel": "ok"
     },
     {
@@ -272,25 +272,16 @@
       "titulo": "Alerta por Riopan falsificado",
       "texto": "Cofepris y la Secretaría de Salud estatal piden no comprar Riopan gel de 250 mL de los lotes 12542237 y 12191278 (falsificado y adulterado), sobre todo en tianguis o comercios informales.",
       "nivel": "warn"
-    },
-    {
-      "titulo": "Pista de hielo en San Juan del Río",
-      "texto": "Pista gratuita en Independencia esquina Vicente Guerrero, último día hoy, 12 de diciembre (se pide CURP impresa).",
-      "nivel": "ok"
     }
   ],
   "agenda": [
     {
-      "hora": "Hoy, sábado 12, 17:00 a 24:00",
-      "texto": "Venta nocturna en San Juan del Río con cierre de Mina y J. Campos"
-    },
-    {
-      "hora": "Hoy, sábado 12, 19:00",
-      "texto": "Vuelta de la semifinal de la Liga MX Femenil: Rayadas vs. Chivas en el Estadio BBVA (ida 1-1)"
+      "hora": "Hoy, domingo 13, 17:00 a 24:00",
+      "texto": "Venta nocturna en San Juan del Río con cierre de Hidalgo Norte"
     },
     {
       "hora": "Lunes 14 de diciembre, 19:00",
-      "texto": "Vuelta de la semifinal femenil América vs. Pumas en el Estadio Banorte (ida 2-2)"
+      "texto": "Vuelta de la semifinal femenil América vs. Pumas en el Estadio Banorte (ida 2-2); el ganador enfrenta a Rayadas en la final"
     },
     {
       "hora": "Miércoles 23 de diciembre, 16:00 a 23:00",
@@ -301,15 +292,15 @@
       "texto": "Pista de hielo gratuita en la Plaza del Gran Cué, Corregidora (CURP impresa y carta responsiva)"
     },
     {
-      "hora": "Domingo 13 de diciembre (20:06)",
+      "hora": "Hoy, domingo 13, 20:07",
       "texto": "Vuelta de la final del Apertura 2026 en el Estadio Akron: Cruz Azul llega con ventaja de 2-1 sobre Chivas"
     },
     {
-      "hora": "Domingo 13 de diciembre",
+      "hora": "Hoy, domingo 13",
       "texto": "El PAN anuncia en Tequisquiapan sus 13 coordinaciones municipales pendientes y toma protesta a sus 18 coordinadores"
     },
     {
-      "hora": "Domingo 13 de diciembre, 19:00",
+      "hora": "Hoy, domingo 13, 19:00",
       "texto": "Desfile del Festival de la Alegría en avenida Constituyentes (de Ejército Republicano a Ezequiel Montes), con transporte gratuito desde Santa Rosa Jáuregui, Montenegro y Buenavista; cierres viales de 17:00 a 22:00"
     },
     {
@@ -317,7 +308,7 @@
       "texto": "Fecha prevista para que la Legislatura vote el Presupuesto de Egresos 2027"
     },
     {
-      "hora": "Domingo 13 de diciembre",
+      "hora": "Hoy, domingo 13",
       "texto": "El alcalde de San Juan del Río coloca el nacimiento en el atrio del templo de San Juan Bautista"
     },
     {
@@ -345,7 +336,7 @@
       "texto": "Feria Ganadera: El Trono de México pospuso su presentación por el clima; nueva fecha por anunciar en sus redes"
     },
     {
-      "hora": "Desde el 13 de diciembre",
+      "hora": "Desde hoy, 13 de diciembre",
       "texto": "Pista de hielo gratuita en el Parque La Pila, Tequisquiapan, como parte de la Villa Navideña"
     },
     {
