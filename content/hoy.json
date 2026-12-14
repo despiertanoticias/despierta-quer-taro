@@ -1,47 +1,28 @@
 {
-  "fecha": "Domingo 13 de diciembre de 2026",
-  "actualizado": "20:05 h",
+  "fecha": "Lunes 14 de diciembre de 2026",
+  "actualizado": "07:20 h",
   "clima": {
-    "max": 25,
-    "min": 11,
-    "texto": "Domingo templado con nubes y claros en Santiago de Querétaro y viento fuerte del suroeste por la tarde. Con el frente frío 12, el SMN prevé heladas de 0 a 5 °C al amanecer en las serranías del estado. Para el lunes 14 sube la probabilidad de lluvia ligera (40 %).",
-    "lluvia": "Baja; sin lluvia significativa",
-    "viento": "Del suroeste, de 22 a 51 km/h",
-    "fuente": "Meteored; SMN"
+    "max": 22,
+    "min": 13,
+    "texto": "Lunes muy nublado y fresco en Santiago de Querétaro. Por el frente frío 12, el SMN prevé intervalos de chubascos en el estado y mínimas de 0 a 5 °C con posibles heladas en las zonas altas.",
+    "lluvia": "Intervalos de chubascos (5 a 25 mm) en el estado, según el SMN",
+    "viento": "Débil",
+    "fuente": "Panorama Web; SMN"
   },
-  "municipios": [
-    {
-      "nombre": "Tequisquiapan",
-      "max": 23,
-      "min": 10,
-      "lluvia": "Sin lluvia significativa; nubes dispersas"
-    },
-    {
-      "nombre": "San Joaquín",
-      "max": 16,
-      "min": 2,
-      "lluvia": "Posibles heladas de madrugada en la sierra (SMN)"
-    },
-    {
-      "nombre": "Pinal de Amoles",
-      "max": 16,
-      "min": 2,
-      "lluvia": "Posibles heladas de madrugada en la sierra (SMN)"
-    }
-  ],
+  "municipios": [],
   "vialidades": [
     {
-      "nombre": "Av. Constituyentes (hoy)",
-      "icono": "CO",
+      "nombre": "Autopista Querétaro-Irapuato (km 27)",
+      "icono": "57",
       "color": "#dc2626",
-      "estado": "Hoy domingo, cierres de 17:00 a 22:00 entre Ejército Republicano y avenida Tecnológico por el desfile del Festival de la Alegría (19:00). Sal con tiempo y usa vías alternas.",
+      "estado": "Madrugada de hoy: cierre con dirección a Querétaro por un choque múltiple entre un tractocamión, un camión de carga y una camioneta; reducción de carriles hacia Irapuato. Verifica antes de salir.",
       "nivel": "warn"
     },
     {
       "nombre": "Pasteur Sur y Zaragoza (Centro)",
       "icono": "OB",
       "color": "#ea580c",
-      "estado": "Reducción de carriles de 22:00 a 5:00 hasta el 14 de diciembre por rehabilitación de la carpeta asfáltica: Pasteur Sur entre Zaragoza y Constituyentes, y Zaragoza de Prolongación Corregidora Sur a Pasteur.",
+      "estado": "Último día (hasta el 14 de diciembre) de reducción de carriles de 22:00 a 5:00 por rehabilitación de la carpeta asfáltica en Pasteur Sur (Zaragoza a Constituyentes) y Zaragoza (Prolongación Corregidora Sur a Pasteur).",
       "nivel": "warn"
     },
     {
@@ -54,6 +35,11 @@
   ],
   "avisos": [
     {
+      "titulo": "Transferencias por celular: cambios desde hoy",
+      "texto": "Por disposición de Banxico, desde el 14 de diciembre las apps bancarias homologan los pasos para transferir y se impulsa el uso del número de celular o código QR. La CLABE de 18 dígitos sigue vigente.",
+      "nivel": "ok"
+    },
+    {
       "titulo": "Maltrato animal: denuncia al 911",
       "texto": "El Marqués recuerda que los casos de maltrato o abandono animal se pueden reportar al 911; su Instituto Municipal de Protección Animal atiende los reportes.",
       "nivel": "ok"
@@ -64,7 +50,7 @@
       "nivel": "ok"
     },
     {
-      "titulo": "Operativo Guadalupe-Reyes desde hoy",
+      "titulo": "Operativo Guadalupe-Reyes en marcha",
       "texto": "Del 12 de diciembre al 6 de enero, toda la Policía Municipal de Querétaro y las Guardias Cívica, Auxiliar y Vial vigilarán 50 centros comerciales, 43 corredores, 24 tianguis y nueve mercados. Emergencias: 911; denuncia anónima: 089.",
       "nivel": "ok"
     },
@@ -95,7 +81,7 @@
     },
     {
       "titulo": "San Juan del Río: cierres viales en diciembre",
-      "texto": "Cierres temporales por ventas nocturnas (17:00 a 24:00): Hidalgo Norte hoy 13; Hidalgo Sur el 19 y Vicente Guerrero el 20 de diciembre.",
+      "texto": "Cierres temporales por ventas nocturnas (17:00 a 24:00): Hidalgo Sur el 19 y Vicente Guerrero el 20 de diciembre.",
       "nivel": "warn"
     },
     {
@@ -281,16 +267,20 @@
   ],
   "agenda": [
     {
-      "hora": "Lunes 14 y martes 15 de diciembre",
-      "texto": "Cumbre del G20 en Miami, con la participación de la presidenta Claudia Sheinbaum"
+      "hora": "Hoy lunes 14, 19:00",
+      "texto": "Desfile del Festival Alegría en Huimilpan, de 5 de Mayo y 20 de Noviembre a las oficinas de la CEA"
     },
     {
-      "hora": "Hoy, domingo 13, 17:00 a 24:00",
-      "texto": "Venta nocturna en San Juan del Río con cierre de Hidalgo Norte"
+      "hora": "Martes 15 y miércoles 16, 19:00",
+      "texto": "Desfiles del Festival Alegría en Peñamiller (15) y Jalpan de Serra (16)"
     },
     {
-      "hora": "Lunes 14 de diciembre, 19:00",
-      "texto": "Vuelta de la semifinal femenil América vs. Pumas en el Estadio Banorte (ida 2-2); el ganador enfrenta a Rayadas en la final"
+      "hora": "Hoy lunes 14 y martes 15 de diciembre",
+      "texto": "Cumbre del G20 en el Trump National Doral, Miami, con la participación de la presidenta Claudia Sheinbaum"
+    },
+    {
+      "hora": "Hoy lunes 14, 19:00",
+      "texto": "Vuelta de la semifinal femenil América vs. Pumas en el Estadio Banorte; el ganador enfrenta a Rayadas en la final"
     },
     {
       "hora": "Miércoles 23 de diciembre, 16:00 a 23:00",
@@ -301,20 +291,8 @@
       "texto": "Pista de hielo gratuita en la Plaza del Gran Cué, Corregidora (CURP impresa y carta responsiva)"
     },
     {
-      "hora": "Hoy, domingo 13, 20:07",
-      "texto": "Vuelta de la final del Apertura 2026 en el Estadio Akron: Cruz Azul llega con ventaja de 2-1 sobre Chivas"
-    },
-    {
-      "hora": "Hoy, domingo 13, 19:00",
-      "texto": "Desfile del Festival de la Alegría en avenida Constituyentes (de Ejército Republicano a Ezequiel Montes), con transporte gratuito desde Santa Rosa Jáuregui, Montenegro y Buenavista; cierres viales de 17:00 a 22:00"
-    },
-    {
       "hora": "Martes 15 de diciembre",
       "texto": "Fecha prevista para que la Legislatura vote el Presupuesto de Egresos 2027"
-    },
-    {
-      "hora": "Hoy, domingo 13",
-      "texto": "El alcalde de San Juan del Río coloca el nacimiento en el atrio del templo de San Juan Bautista"
     },
     {
       "hora": "Hasta el 24 de diciembre",
@@ -341,7 +319,7 @@
       "texto": "Feria Ganadera: El Trono de México pospuso su presentación por el clima; nueva fecha por anunciar en sus redes"
     },
     {
-      "hora": "Desde hoy, 13 de diciembre",
+      "hora": "Desde el 13 de diciembre",
       "texto": "Pista de hielo gratuita en el Parque La Pila, Tequisquiapan, como parte de la Villa Navideña"
     },
     {
