@@ -1,6 +1,6 @@
 {
   "fecha": "Domingo 13 de diciembre de 2026",
-  "actualizado": "07:15 h",
+  "actualizado": "20:05 h",
   "clima": {
     "max": 25,
     "min": 11,
@@ -53,6 +53,11 @@
     }
   ],
   "avisos": [
+    {
+      "titulo": "Maltrato animal: denuncia al 911",
+      "texto": "El Marqués recuerda que los casos de maltrato o abandono animal se pueden reportar al 911; su Instituto Municipal de Protección Animal atiende los reportes.",
+      "nivel": "ok"
+    },
     {
       "titulo": "Caravana del Migrante: salida el 16 de diciembre",
       "texto": "Unas 25 mil personas en 5 mil 500 vehículos saldrán de Laredo, Texas, el 16 de diciembre rumbo a Querétaro. La SSC acompañará con 43 oficiales y 18 unidades; Protección Civil estatal coordina el operativo.",
@@ -276,6 +281,10 @@
   ],
   "agenda": [
     {
+      "hora": "Lunes 14 y martes 15 de diciembre",
+      "texto": "Cumbre del G20 en Miami, con la participación de la presidenta Claudia Sheinbaum"
+    },
+    {
       "hora": "Hoy, domingo 13, 17:00 a 24:00",
       "texto": "Venta nocturna en San Juan del Río con cierre de Hidalgo Norte"
     },
@@ -294,10 +303,6 @@
     {
       "hora": "Hoy, domingo 13, 20:07",
       "texto": "Vuelta de la final del Apertura 2026 en el Estadio Akron: Cruz Azul llega con ventaja de 2-1 sobre Chivas"
-    },
-    {
-      "hora": "Hoy, domingo 13",
-      "texto": "El PAN anuncia en Tequisquiapan sus 13 coordinaciones municipales pendientes y toma protesta a sus 18 coordinadores"
     },
     {
       "hora": "Hoy, domingo 13, 19:00",
@@ -350,6 +355,10 @@
     {
       "hora": "Martes 15 y miércoles 16 de diciembre",
       "texto": "Caravana del Migrante 22: registro en Laredo, Texas, el 15 y salida hacia Querétaro el 16, con unas 25 mil personas"
+    },
+    {
+      "hora": "Hasta el 31 de enero, martes a domingo, 10:00 a 17:30",
+      "texto": "Exposición «Gordito de migajas», de Máximo Elizondo, en el Museo de Arte Contemporáneo Querétaro (barrio de La Cruz); entrada libre"
     }
   ]
 }
