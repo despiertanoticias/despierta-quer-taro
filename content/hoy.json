@@ -1,23 +1,16 @@
 {
   "fecha": "Lunes 14 de diciembre de 2026",
-  "actualizado": "07:20 h",
+  "actualizado": "18:45 h",
   "clima": {
     "max": 22,
     "min": 13,
-    "texto": "Lunes muy nublado y fresco en Santiago de Querétaro. Por el frente frío 12, el SMN prevé intervalos de chubascos en el estado y mínimas de 0 a 5 °C con posibles heladas en las zonas altas.",
-    "lluvia": "Intervalos de chubascos (5 a 25 mm) en el estado, según el SMN",
+    "texto": "Lunes nublado y fresco en Santiago de Querétaro, con chubascos por el frente frío 12. Para el martes el SMN prevé solo lluvias aisladas (0.1 a 5 mm) y, del miércoles al viernes, posibles heladas en las madrugadas de las zonas serranas, con mínimas de 0 a 5 °C.",
+    "lluvia": "Hoy chubascos (5 a 25 mm); martes, lluvias aisladas (0.1 a 5 mm), según el SMN",
     "viento": "Débil",
-    "fuente": "Panorama Web; SMN"
+    "fuente": "Panorama Web; Rotativo; SMN"
   },
   "municipios": [],
   "vialidades": [
-    {
-      "nombre": "Autopista Querétaro-Irapuato (km 27)",
-      "icono": "57",
-      "color": "#dc2626",
-      "estado": "Madrugada de hoy: cierre con dirección a Querétaro por un choque múltiple entre un tractocamión, un camión de carga y una camioneta; reducción de carriles hacia Irapuato. Verifica antes de salir.",
-      "nivel": "warn"
-    },
     {
       "nombre": "Pasteur Sur y Zaragoza (Centro)",
       "icono": "OB",
@@ -34,6 +27,21 @@
     }
   ],
   "avisos": [
+    {
+      "titulo": "Albergue Yimpathí, gratis en invierno",
+      "texto": "El DIF municipal de Querétaro ofrece sin costo durante la temporada invernal el albergue Yimpathí a personas que duermen en la calle; atiende en promedio a 44 personas por día y espera hasta 65 en las fiestas.",
+      "nivel": "ok"
+    },
+    {
+      "titulo": "No compres pirotecnia",
+      "texto": "Protección Civil estatal y la Defensa decomisan pirotecnia en mercados, espacios públicos y puntos de venta de los 18 municipios durante toda la temporada decembrina.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Choferes con 3 infracciones: curso obligatorio",
+      "texto": "Desde el 12 de diciembre, la AMEQ exige un curso de capacitación (7 u 8 horas, mil 130 pesos en Icateq) a operadores de transporte público con tres o más infracciones en dos años para obtener o renovar su tarjetón.",
+      "nivel": "warn"
+    },
     {
       "titulo": "Transferencias por celular: cambios desde hoy",
       "texto": "Por disposición de Banxico, desde el 14 de diciembre las apps bancarias homologan los pasos para transferir y se impulsa el uso del número de celular o código QR. La CLABE de 18 dígitos sigue vigente.",
@@ -273,6 +281,10 @@
     {
       "hora": "Martes 15 y miércoles 16, 19:00",
       "texto": "Desfiles del Festival Alegría en Peñamiller (15) y Jalpan de Serra (16)"
+    },
+    {
+      "hora": "Martes 15 de diciembre",
+      "texto": "Segundo y último día de la cumbre del G20 en Miami; Trump y Xi Jinping tienen prevista una cena"
     },
     {
       "hora": "Hoy lunes 14 y martes 15 de diciembre",
