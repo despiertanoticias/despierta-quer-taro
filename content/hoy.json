@@ -1,21 +1,21 @@
 {
-  "fecha": "Lunes 14 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Martes 15 de diciembre de 2026",
+  "actualizado": "07:20 h",
   "clima": {
-    "max": 22,
-    "min": 13,
-    "texto": "Lunes nublado y fresco en Santiago de Querétaro, con chubascos por el frente frío 12. Para el martes el SMN prevé solo lluvias aisladas (0.1 a 5 mm) y, del miércoles al viernes, posibles heladas en las madrugadas de las zonas serranas, con mínimas de 0 a 5 °C.",
-    "lluvia": "Hoy chubascos (5 a 25 mm); martes, lluvias aisladas (0.1 a 5 mm), según el SMN",
-    "viento": "Débil",
-    "fuente": "Panorama Web; Rotativo; SMN"
+    "max": 25,
+    "min": 9,
+    "texto": "Martes con nubes dispersas por la mañana y cielo mayormente despejado por la tarde en Santiago de Querétaro, más cálido que el lunes y con madrugada fría.",
+    "lluvia": "Sin probabilidad de lluvia",
+    "viento": "Débil (unos 2 m/s)",
+    "fuente": "Panorama Web"
   },
   "municipios": [],
   "vialidades": [
     {
-      "nombre": "Pasteur Sur y Zaragoza (Centro)",
-      "icono": "OB",
-      "color": "#ea580c",
-      "estado": "Último día (hasta el 14 de diciembre) de reducción de carriles de 22:00 a 5:00 por rehabilitación de la carpeta asfáltica en Pasteur Sur (Zaragoza a Constituyentes) y Zaragoza (Prolongación Corregidora Sur a Pasteur).",
+      "nombre": "Autopista México-Querétaro",
+      "icono": "AU",
+      "color": "#2563eb",
+      "estado": "Madrugada con incidentes: un motociclista accidentado en el km 47 rumbo a Querétaro (1:20 h; la circulación ya se restableció) y el choque de un camión de carga en el km 103. Maneja con precaución.",
       "nivel": "warn"
     },
     {
@@ -43,8 +43,8 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Transferencias por celular: cambios desde hoy",
-      "texto": "Por disposición de Banxico, desde el 14 de diciembre las apps bancarias homologan los pasos para transferir y se impulsa el uso del número de celular o código QR. La CLABE de 18 dígitos sigue vigente.",
+      "titulo": "Transferencias por celular: nuevos pasos",
+      "texto": "Por disposición de Banxico, desde el lunes 14 de diciembre las apps bancarias homologan los pasos para transferir y se impulsa el uso del número de celular o código QR. La CLABE de 18 dígitos sigue vigente.",
       "nivel": "ok"
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "titulo": "Caravana del Migrante: salida el 16 de diciembre",
-      "texto": "Unas 25 mil personas en 5 mil 500 vehículos saldrán de Laredo, Texas, el 16 de diciembre rumbo a Querétaro. La SSC acompañará con 43 oficiales y 18 unidades; Protección Civil estatal coordina el operativo.",
+      "texto": "Hoy 15 de diciembre es el registro en Laredo, Texas, y el 16 sale la caravana rumbo a Querétaro, con unas 25 mil personas en 5 mil 500 vehículos. La SSC acompañará con 43 oficiales y 18 unidades; Protección Civil estatal coordina el operativo.",
       "nivel": "ok"
     },
     {
@@ -244,7 +244,7 @@
     },
     {
       "titulo": "Credencial del INE: plazo al 25 de enero",
-      "texto": "El INE en Querétaro atiende la Campaña Anual Intensa en sus 17 módulos; después del 25 de enero de 2027 se suspenden las actualizaciones al padrón. Unas 90 mil 774 credenciales vencen este año. El INE analiza extender hasta el 6 de junio de 2027 la vigencia de las credenciales que vencen el 31 de diciembre; aún falta la aprobación del Consejo General.",
+      "texto": "El INE en Querétaro atiende la Campaña Anual Intensa en sus 17 módulos; después del 25 de enero de 2027 se suspenden las actualizaciones al padrón. La Comisión del Registro Federal de Electores ya extendió hasta el 6 de junio de 2027 la vigencia de las credenciales que vencen el 31 de diciembre, pero la prórroga no sustituye la renovación.",
       "nivel": "warn"
     },
     {
@@ -275,24 +275,20 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy lunes 14, 19:00",
-      "texto": "Desfile del Festival Alegría en Huimilpan, de 5 de Mayo y 20 de Noviembre a las oficinas de la CEA"
+      "hora": "Hoy martes 15, 19:00",
+      "texto": "Desfile del Festival Alegría en Peñamiller; el miércoles 16 llega a Jalpan de Serra"
     },
     {
-      "hora": "Martes 15 y miércoles 16, 19:00",
-      "texto": "Desfiles del Festival Alegría en Peñamiller (15) y Jalpan de Serra (16)"
+      "hora": "Hoy martes 15 de diciembre",
+      "texto": "Fecha prevista para que el Pleno de la Legislatura vote la Ley de Ingresos y el Presupuesto de Egresos 2027"
     },
     {
-      "hora": "Martes 15 de diciembre",
-      "texto": "Segundo y último día de la cumbre del G20 en Miami; Trump y Xi Jinping tienen prevista una cena"
+      "hora": "Hoy martes 15 de diciembre",
+      "texto": "Último día de la cumbre del G20 en Miami: sesiones sobre energía e IA, conferencia de cierre y cena privada de Trump con Xi Jinping"
     },
     {
-      "hora": "Hoy lunes 14 y martes 15 de diciembre",
-      "texto": "Cumbre del G20 en el Trump National Doral, Miami, con la participación de la presidenta Claudia Sheinbaum"
-    },
-    {
-      "hora": "Hoy lunes 14, 19:00",
-      "texto": "Vuelta de la semifinal femenil América vs. Pumas en el Estadio Banorte; el ganador enfrenta a Rayadas en la final"
+      "hora": "Miércoles 16 de diciembre",
+      "texto": "Reunión de estudiantes de Ciencias Naturales de la UAQ con autoridades universitarias para decidir si levantan el paro"
     },
     {
       "hora": "Miércoles 23 de diciembre, 16:00 a 23:00",
@@ -301,10 +297,6 @@
     {
       "hora": "Del 17 al 31 de diciembre",
       "texto": "Pista de hielo gratuita en la Plaza del Gran Cué, Corregidora (CURP impresa y carta responsiva)"
-    },
-    {
-      "hora": "Martes 15 de diciembre",
-      "texto": "Fecha prevista para que la Legislatura vote el Presupuesto de Egresos 2027"
     },
     {
       "hora": "Hasta el 24 de diciembre",
