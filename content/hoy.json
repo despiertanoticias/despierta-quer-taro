@@ -1,21 +1,59 @@
 {
   "fecha": "Martes 15 de diciembre de 2026",
-  "actualizado": "07:20 h",
+  "actualizado": "18:55 h",
   "clima": {
-    "max": 25,
+    "max": 24,
     "min": 9,
-    "texto": "Martes con nubes dispersas por la mañana y cielo mayormente despejado por la tarde en Santiago de Querétaro, más cálido que el lunes y con madrugada fría.",
-    "lluvia": "Sin probabilidad de lluvia",
-    "viento": "Débil (unos 2 m/s)",
-    "fuente": "Panorama Web"
+    "texto": "Martes nublado a ratos en Santiago de Querétaro, templado por la tarde y frío al anochecer; para el miércoles se esperan entre 8 y 26 °C con nubes y claros.",
+    "lluvia": "Sin probabilidad de lluvia esta tarde",
+    "viento": "Del este, de 9 a 35 km/h al anochecer",
+    "fuente": "Azteca Querétaro / Meteored"
   },
-  "municipios": [],
+  "municipios": [
+    {
+      "nombre": "Corregidora",
+      "max": 24,
+      "min": 9,
+      "lluvia": "Nublado"
+    },
+    {
+      "nombre": "San Juan del Río",
+      "max": 22,
+      "min": 8,
+      "lluvia": "Nublado"
+    },
+    {
+      "nombre": "El Marqués",
+      "max": 23,
+      "min": 9,
+      "lluvia": "Mayormente nublado"
+    },
+    {
+      "nombre": "Huimilpan",
+      "max": 20,
+      "min": 8,
+      "lluvia": "Nublado"
+    },
+    {
+      "nombre": "Jalpan de Serra",
+      "max": 15,
+      "min": 10,
+      "lluvia": "Nublado"
+    }
+  ],
   "vialidades": [
     {
       "nombre": "Autopista México-Querétaro",
       "icono": "AU",
       "color": "#2563eb",
-      "estado": "Madrugada con incidentes: un motociclista accidentado en el km 47 rumbo a Querétaro (1:20 h; la circulación ya se restableció) y el choque de un camión de carga en el km 103. Maneja con precaución.",
+      "estado": "La Guardia Nacional mantiene un operativo vacacional con 72 elementos: acompañamiento a conductores, revisión de cinturón y condiciones mecánicas, y auxilio a vehículos descompuestos.",
+      "nivel": "ok"
+    },
+    {
+      "nombre": "Bernardo Quintana",
+      "icono": "BQ",
+      "color": "#dc2626",
+      "estado": "Cierre nocturno de carriles centrales de 22:00 a 5:00 esta semana por obras del tren México-Querétaro. Usa rutas alternas y consulta Waze, Google Maps o AppQro.",
       "nivel": "warn"
     },
     {
@@ -30,6 +68,11 @@
     {
       "titulo": "Albergue Yimpathí, gratis en invierno",
       "texto": "El DIF municipal de Querétaro ofrece sin costo durante la temporada invernal el albergue Yimpathí a personas que duermen en la calle; atiende en promedio a 44 personas por día y espera hasta 65 en las fiestas.",
+      "nivel": "ok"
+    },
+    {
+      "titulo": "Vacaciones: cuida tu casa y tu dinero",
+      "texto": "La Policía Municipal de Querétaro pide no cargar mucho efectivo, no dejar objetos a la vista en el auto, desactivar la ubicación en tiempo real en redes al salir de viaje y pedir a alguien de confianza que vigile tu casa. Emergencias: 911; denuncia anónima: 089.",
       "nivel": "ok"
     },
     {
@@ -53,9 +96,9 @@
       "nivel": "ok"
     },
     {
-      "titulo": "Caravana del Migrante: salida el 16 de diciembre",
-      "texto": "Hoy 15 de diciembre es el registro en Laredo, Texas, y el 16 sale la caravana rumbo a Querétaro, con unas 25 mil personas en 5 mil 500 vehículos. La SSC acompañará con 43 oficiales y 18 unidades; Protección Civil estatal coordina el operativo.",
-      "nivel": "ok"
+      "titulo": "Caravana del Migrante: llega el miércoles",
+      "texto": "La caravana sale de Laredo, Texas, el miércoles 16 (2:00 vehículos con remolque, 3:00 el resto) y los primeros grupos llegarían a Querétaro hacia las 18:00, por la Sierra Gorda rumbo a Jalpan y por la carretera 57. Protección Civil estatal acompaña con 65 elementos y 27 unidades; habrá más tráfico en la 57.",
+      "nivel": "warn"
     },
     {
       "titulo": "Operativo Guadalupe-Reyes en marcha",
@@ -275,16 +318,8 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy martes 15, 19:00",
-      "texto": "Desfile del Festival Alegría en Peñamiller; el miércoles 16 llega a Jalpan de Serra"
-    },
-    {
-      "hora": "Hoy martes 15 de diciembre",
-      "texto": "Fecha prevista para que el Pleno de la Legislatura vote la Ley de Ingresos y el Presupuesto de Egresos 2027"
-    },
-    {
-      "hora": "Hoy martes 15 de diciembre",
-      "texto": "Último día de la cumbre del G20 en Miami: sesiones sobre energía e IA, conferencia de cierre y cena privada de Trump con Xi Jinping"
+      "hora": "Miércoles 16 de diciembre, desde las 18:00",
+      "texto": "Llegada prevista de los primeros grupos de la Caravana Migrante a Querétaro, por Jalpan de Serra y la carretera 57"
     },
     {
       "hora": "Miércoles 16 de diciembre",
@@ -335,12 +370,12 @@
       "texto": "Visita del vocero del Tren México-Querétaro, Néstor Núñez, a San Juan del Río para informar sobre las obras complementarias"
     },
     {
-      "hora": "Martes 15 y miércoles 16 de diciembre",
-      "texto": "Caravana del Migrante 22: registro en Laredo, Texas, el 15 y salida hacia Querétaro el 16, con unas 25 mil personas"
-    },
-    {
       "hora": "Hasta el 31 de enero, martes a domingo, 10:00 a 17:30",
       "texto": "Exposición «Gordito de migajas», de Máximo Elizondo, en el Museo de Arte Contemporáneo Querétaro (barrio de La Cruz); entrada libre"
+    },
+    {
+      "hora": "Jueves 28 de enero de 2027",
+      "texto": "Partido amistoso México vs. Uruguay en el Estadio Corregidora"
     }
   ]
 }
