@@ -1,13 +1,14 @@
 {
-  "fecha": "Martes 15 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Miércoles 16 de diciembre de 2026",
+  "actualizado": "06:50 h",
   "clima": {
-    "max": 24,
-    "min": 9,
-    "texto": "Martes nublado a ratos en Santiago de Querétaro, templado por la tarde y frío al anochecer; para el miércoles se esperan entre 8 y 26 °C con nubes y claros.",
-    "lluvia": "Sin probabilidad de lluvia esta tarde",
-    "viento": "Del este, de 9 a 35 km/h al anochecer",
-    "fuente": "Azteca Querétaro / Meteored"
+    "max": 25,
+    "min": 7,
+    "texto": "Miércoles frío al amanecer en Santiago de Querétaro, con nubes y claros y tarde templada. El SMN prevé posibles heladas (0 a 5 °C) en las zonas serranas del estado por el frente frío 12.",
+    "lluvia": "0 % de probabilidad de lluvia",
+    "viento": "Del oeste, de 15 a 36 km/h; el SMN prevé rachas de 30 a 50 km/h en el estado",
+    "fuente": "Meteored / SMN",
+    "ahora": 8
   },
   "municipios": [
     {
@@ -46,7 +47,7 @@
       "nombre": "Autopista México-Querétaro",
       "icono": "AU",
       "color": "#2563eb",
-      "estado": "La Guardia Nacional mantiene un operativo vacacional con 72 elementos: acompañamiento a conductores, revisión de cinturón y condiciones mecánicas, y auxilio a vehículos descompuestos.",
+      "estado": "Más de 700 elementos de la Guardia Nacional participan en el operativo vacacional de invierno en la autopista: vigilancia, acompañamiento a conductores y auxilio vial.",
       "nivel": "ok"
     },
     {
@@ -318,6 +319,10 @@
   ],
   "agenda": [
     {
+      "hora": "Miércoles 16 de diciembre, 20:00",
+      "texto": "Posada tradicional de San Juan del Río en Melchor Ocampo, desde Fernando de Tapia (barrio de San Juan Bautista); en Santo Domingo, en 27 de Septiembre, entre Cuauhtémoc y Ayuntamiento"
+    },
+    {
       "hora": "Miércoles 16 de diciembre, desde las 18:00",
       "texto": "Llegada prevista de los primeros grupos de la Caravana Migrante a Querétaro, por Jalpan de Serra y la carretera 57"
     },
@@ -376,6 +381,10 @@
     {
       "hora": "Jueves 28 de enero de 2027",
       "texto": "Partido amistoso México vs. Uruguay en el Estadio Corregidora"
+    },
+    {
+      "hora": "Viernes 18 de diciembre, 20:00",
+      "texto": "Final de ida de la Liga MX Femenil: Rayadas vs. América en el Estadio BBVA (vuelta el martes 22 en el Estadio Banorte)"
     }
   ]
 }
