@@ -1,0 +1,22 @@
+{
+  "titulo": "Jueves nublado y sin lluvia en Querétaro: máxima de 23 °C y posibles heladas en la sierra",
+  "seccion": "queretaro",
+  "fecha": "2026-12-17T07:32",
+  "resumen": "Meteored prevé para Santiago de Querétaro una máxima de 23 °C hacia las 14:00, una mínima de 11 °C, nubes y claros y 0 % de probabilidad de lluvia, con viento de 5 a 19 km/h y rachas de hasta 43 km/h por la tarde. El Servicio Meteorológico Nacional prevé lluvias aisladas en el estado y temperaturas de 0 a 5 °C con posibles heladas en las zonas serranas al amanecer, además de un descenso marcado de temperatura en el centro del país del 22 al 24 de diciembre.",
+  "cuerpo": "",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Meteored",
+      "enlace": "https://www.meteored.mx/queretaro/por-hora"
+    },
+    {
+      "medio": "Heraldo Binario (SMN)",
+      "enlace": "https://heraldobinario.com.mx/tendencias/2026/12/17/clima-en-mexico-hoy-17-de-diciembre-lluvias-fuertes-heladas-y-10-en-estos-estados-44473.html"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

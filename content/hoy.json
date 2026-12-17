@@ -1,46 +1,15 @@
 {
-  "fecha": "Miércoles 16 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Jueves 17 de diciembre de 2026",
+  "actualizado": "07:40 h",
   "clima": {
-    "max": 25,
-    "min": 7,
-    "texto": "Miércoles sin lluvia en Santiago de Querétaro, frío al amanecer y tarde templada, con nubes y claros. Se acerca el frente frío 13: el SMN prevé chubascos el viernes 18 (5 a 25 mm) y Meteored da 60 % de probabilidad de lluvia débil el sábado y 70 a 80 % el domingo.",
-    "lluvia": "0 % de probabilidad de lluvia",
-    "viento": "Hasta 36 km/h en la capital y 30 km/h en San Juan del Río (Meteored); el SMN prevé rachas de 30 a 50 km/h en el estado",
-    "fuente": "Meteored / SMN (vía Rotativo)"
+    "max": 23,
+    "min": 11,
+    "texto": "Jueves con nubes y claros en Santiago de Querétaro, frío al amanecer y tarde templada, sin lluvia en la capital. El SMN prevé lluvias aisladas en el estado y posibles heladas (0 a 5 °C) en las zonas serranas; el frente frío 13 traería chubascos el viernes 18.",
+    "lluvia": "0 % de probabilidad de lluvia en la capital",
+    "viento": "De 5 a 19 km/h, con rachas de hasta 43 km/h por la tarde (Meteored)",
+    "fuente": "Meteored / SMN"
   },
-  "municipios": [
-    {
-      "nombre": "Corregidora",
-      "max": 24,
-      "min": 9,
-      "lluvia": "Nublado"
-    },
-    {
-      "nombre": "San Juan del Río",
-      "max": 22,
-      "min": 8,
-      "lluvia": "Nublado"
-    },
-    {
-      "nombre": "El Marqués",
-      "max": 23,
-      "min": 9,
-      "lluvia": "Mayormente nublado"
-    },
-    {
-      "nombre": "Huimilpan",
-      "max": 20,
-      "min": 8,
-      "lluvia": "Nublado"
-    },
-    {
-      "nombre": "Jalpan de Serra",
-      "max": 15,
-      "min": 10,
-      "lluvia": "Nublado"
-    }
-  ],
+  "municipios": [],
   "vialidades": [
     {
       "nombre": "Autopista México-Querétaro",
@@ -66,8 +35,8 @@
   ],
   "avisos": [
     {
-      "titulo": "Caravana Migrante: ya viene en camino",
-      "texto": "Unos 22 mil 800 connacionales salieron de Laredo, Texas; el primer grupo llegaría la tarde del miércoles a Arroyo Seco y Jalpan de Serra. Protección Civil estatal acompaña con unas 27 unidades; habrá más tráfico en la Sierra Gorda y la carretera 57.",
+      "titulo": "Caravana Migrante: ya llegan a Querétaro",
+      "texto": "Los primeros contingentes de la Caravana Migrante (más de 22 mil 800 connacionales en unos 5 mil 700 vehículos) llegaron el miércoles a Jalpan de Serra tras unas 19 horas de viaje. Protección Civil estatal acompaña con 65 elementos y 27 unidades; espera más tráfico en la Sierra Gorda, la carretera 57 y Palmillas.",
       "nivel": "warn"
     },
     {
@@ -327,14 +296,6 @@
     }
   ],
   "agenda": [
-    {
-      "hora": "Miércoles 16 de diciembre, 20:00",
-      "texto": "Posada tradicional de San Juan del Río en Melchor Ocampo, desde Fernando de Tapia (barrio de San Juan Bautista); en Santo Domingo, en 27 de Septiembre, entre Cuauhtémoc y Ayuntamiento"
-    },
-    {
-      "hora": "Miércoles 16 de diciembre, desde la tarde",
-      "texto": "Llegada de los primeros grupos de la Caravana Migrante a Arroyo Seco y Jalpan de Serra"
-    },
     {
       "hora": "Miércoles 23 de diciembre, 16:00 a 23:00",
       "texto": "Caravana Navideña por el Cuidado Animal en el arcotecho de Amazcala, El Marqués: desfile a las 18:00, verbena y Reyes Magos; entrada libre"
