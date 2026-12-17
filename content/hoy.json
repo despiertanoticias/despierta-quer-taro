@@ -1,14 +1,13 @@
 {
   "fecha": "Miércoles 16 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:55 h",
   "clima": {
     "max": 25,
     "min": 7,
-    "texto": "Miércoles frío al amanecer en Santiago de Querétaro, con nubes y claros y tarde templada. El SMN prevé posibles heladas (0 a 5 °C) en las zonas serranas del estado por el frente frío 12.",
+    "texto": "Miércoles sin lluvia en Santiago de Querétaro, frío al amanecer y tarde templada, con nubes y claros. Se acerca el frente frío 13: el SMN prevé chubascos el viernes 18 (5 a 25 mm) y Meteored da 60 % de probabilidad de lluvia débil el sábado y 70 a 80 % el domingo.",
     "lluvia": "0 % de probabilidad de lluvia",
-    "viento": "Del oeste, de 15 a 36 km/h; el SMN prevé rachas de 30 a 50 km/h en el estado",
-    "fuente": "Meteored / SMN",
-    "ahora": 8
+    "viento": "Hasta 36 km/h en la capital y 30 km/h en San Juan del Río (Meteored); el SMN prevé rachas de 30 a 50 km/h en el estado",
+    "fuente": "Meteored / SMN (vía Rotativo)"
   },
   "municipios": [
     {
@@ -67,6 +66,21 @@
   ],
   "avisos": [
     {
+      "titulo": "Caravana Migrante: ya viene en camino",
+      "texto": "Unos 22 mil 800 connacionales salieron de Laredo, Texas; el primer grupo llegaría la tarde del miércoles a Arroyo Seco y Jalpan de Serra. Protección Civil estatal acompaña con unas 27 unidades; habrá más tráfico en la Sierra Gorda y la carretera 57.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Lluvia el viernes por el frente frío 13",
+      "texto": "El SMN prevé chubascos el viernes 18 en Querétaro, con acumulados de 5 a 25 mm, y lluvia débil el fin de semana. Ten a la mano paraguas y maneja con precaución.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Obra en Prolongación Zaragoza, Corregidora",
+      "texto": "Inició la repavimentación de Prolongación Zaragoza, de Paseo Constituyentes a la calle Veracruz (colonia El Pocito); terminaría en enero o febrero. Toma precauciones al circular por la zona.",
+      "nivel": "warn"
+    },
+    {
       "titulo": "Albergue Yimpathí, gratis en invierno",
       "texto": "El DIF municipal de Querétaro ofrece sin costo durante la temporada invernal el albergue Yimpathí a personas que duermen en la calle; atiende en promedio a 44 personas por día y espera hasta 65 en las fiestas.",
       "nivel": "ok"
@@ -95,11 +109,6 @@
       "titulo": "Maltrato animal: denuncia al 911",
       "texto": "El Marqués recuerda que los casos de maltrato o abandono animal se pueden reportar al 911; su Instituto Municipal de Protección Animal atiende los reportes.",
       "nivel": "ok"
-    },
-    {
-      "titulo": "Caravana del Migrante: llega el miércoles",
-      "texto": "La caravana sale de Laredo, Texas, el miércoles 16 (2:00 vehículos con remolque, 3:00 el resto) y los primeros grupos llegarían a Querétaro hacia las 18:00, por la Sierra Gorda rumbo a Jalpan y por la carretera 57. Protección Civil estatal acompaña con 65 elementos y 27 unidades; habrá más tráfico en la 57.",
-      "nivel": "warn"
     },
     {
       "titulo": "Operativo Guadalupe-Reyes en marcha",
@@ -323,12 +332,8 @@
       "texto": "Posada tradicional de San Juan del Río en Melchor Ocampo, desde Fernando de Tapia (barrio de San Juan Bautista); en Santo Domingo, en 27 de Septiembre, entre Cuauhtémoc y Ayuntamiento"
     },
     {
-      "hora": "Miércoles 16 de diciembre, desde las 18:00",
-      "texto": "Llegada prevista de los primeros grupos de la Caravana Migrante a Querétaro, por Jalpan de Serra y la carretera 57"
-    },
-    {
-      "hora": "Miércoles 16 de diciembre",
-      "texto": "Reunión de estudiantes de Ciencias Naturales de la UAQ con autoridades universitarias para decidir si levantan el paro"
+      "hora": "Miércoles 16 de diciembre, desde la tarde",
+      "texto": "Llegada de los primeros grupos de la Caravana Migrante a Arroyo Seco y Jalpan de Serra"
     },
     {
       "hora": "Miércoles 23 de diciembre, 16:00 a 23:00",
@@ -371,10 +376,6 @@
       "texto": "Feria Ganadera Huimilpan 2026, con juegos mecánicos gratuitos; entrada libre el 15 y el 20 (10:00 a 15:00)"
     },
     {
-      "hora": "Miércoles 16 de diciembre (fecha tentativa)",
-      "texto": "Visita del vocero del Tren México-Querétaro, Néstor Núñez, a San Juan del Río para informar sobre las obras complementarias"
-    },
-    {
       "hora": "Hasta el 31 de enero, martes a domingo, 10:00 a 17:30",
       "texto": "Exposición «Gordito de migajas», de Máximo Elizondo, en el Museo de Arte Contemporáneo Querétaro (barrio de La Cruz); entrada libre"
     },
@@ -385,6 +386,10 @@
     {
       "hora": "Viernes 18 de diciembre, 20:00",
       "texto": "Final de ida de la Liga MX Femenil: Rayadas vs. América en el Estadio BBVA (vuelta el martes 22 en el Estadio Banorte)"
+    },
+    {
+      "hora": "Jueves 24 de diciembre, 20:00",
+      "texto": "Misa de Nochebuena presidida por el obispo Víctor Alejandro Aguilar en la Catedral de Querétaro (el 31 de diciembre, misa de acción de gracias a la misma hora)"
     }
   ]
 }
