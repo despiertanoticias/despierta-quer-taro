@@ -1,16 +1,60 @@
 {
   "fecha": "Jueves 17 de diciembre de 2026",
-  "actualizado": "07:40 h",
+  "actualizado": "18:55 h",
   "clima": {
     "max": 23,
-    "min": 11,
-    "texto": "Jueves con nubes y claros en Santiago de Querétaro, frío al amanecer y tarde templada, sin lluvia en la capital. El SMN prevé lluvias aisladas en el estado y posibles heladas (0 a 5 °C) en las zonas serranas; el frente frío 13 traería chubascos el viernes 18.",
-    "lluvia": "0 % de probabilidad de lluvia en la capital",
-    "viento": "De 5 a 19 km/h, con rachas de hasta 43 km/h por la tarde (Meteored)",
-    "fuente": "Meteored / SMN"
+    "min": 9,
+    "texto": "Jueves con nubes y claros en Santiago de Querétaro, sin lluvia en la capital ni en San Juan del Río. El SMN prevé lluvias aisladas en otras zonas del estado y heladas (0 a 5 °C) en la sierra en la madrugada del viernes; el viernes 18 habría chubascos de 5 a 25 mm por el frente frío 13.",
+    "lluvia": "Sin probabilidad de lluvia en la capital (SMN)",
+    "viento": "Rachas de 30 a 50 km/h (SMN)",
+    "fuente": "SMN vía Rotativo"
   },
-  "municipios": [],
+  "municipios": [
+    {
+      "nombre": "Corregidora",
+      "max": 24,
+      "min": 8,
+      "lluvia": "Sin lluvia"
+    },
+    {
+      "nombre": "San Juan del Río",
+      "max": 22,
+      "min": 9,
+      "lluvia": "Sin lluvia"
+    },
+    {
+      "nombre": "El Marqués",
+      "max": 23,
+      "min": 9,
+      "lluvia": "Sin lluvia"
+    },
+    {
+      "nombre": "Tequisquiapan",
+      "max": 22,
+      "min": 9,
+      "lluvia": "Sin lluvia"
+    },
+    {
+      "nombre": "Amealco",
+      "max": 22,
+      "min": 8,
+      "lluvia": "Posibles lluvias aisladas"
+    },
+    {
+      "nombre": "Huimilpan",
+      "max": 22,
+      "min": 9,
+      "lluvia": "Posibles lluvias aisladas"
+    }
+  ],
   "vialidades": [
+    {
+      "nombre": "Autopista México-Querétaro (accidentes)",
+      "icono": "AU",
+      "color": "#dc2626",
+      "estado": "Jueves por la tarde, rumbo a Querétaro: carambola de cuatro vehículos cerca del km 165 y un tráiler sin frenos que impactó a cuatro vehículos en el km 160 (central caminera), con cuatro lesionados. Se bloquearon los carriles de alta y central y hubo filas de unos 10 km. Maneja con precaución.",
+      "nivel": "warn"
+    },
     {
       "nombre": "Autopista México-Querétaro",
       "icono": "AU",
@@ -34,6 +78,11 @@
     }
   ],
   "avisos": [
+    {
+      "titulo": "Sin permisos de pirotecnia junto al santuario Santuaai",
+      "texto": "Del 17 de diciembre al 15 de enero, Ezequiel Montes y Colón no otorgarán permisos ni vistos buenos para quemar pirotecnia cerca del santuario Santuaai, mientras se instalan mesas de diálogo.",
+      "nivel": "warn"
+    },
     {
       "titulo": "Caravana Migrante: ya llegan a Querétaro",
       "texto": "Los primeros contingentes de la Caravana Migrante (más de 22 mil 800 connacionales en unos 5 mil 700 vehículos) llegaron el miércoles a Jalpan de Serra tras unas 19 horas de viaje. Protección Civil estatal acompaña con 65 elementos y 27 unidades; espera más tráfico en la Sierra Gorda, la carretera 57 y Palmillas.",
