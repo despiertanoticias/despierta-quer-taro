@@ -1,60 +1,16 @@
 {
-  "fecha": "Jueves 17 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Viernes 18 de diciembre de 2026",
+  "actualizado": "07:00 h",
   "clima": {
     "max": 23,
     "min": 9,
-    "texto": "Jueves con nubes y claros en Santiago de Querétaro, sin lluvia en la capital ni en San Juan del Río. El SMN prevé lluvias aisladas en otras zonas del estado y heladas (0 a 5 °C) en la sierra en la madrugada del viernes; el viernes 18 habría chubascos de 5 a 25 mm por el frente frío 13.",
-    "lluvia": "Sin probabilidad de lluvia en la capital (SMN)",
-    "viento": "Rachas de 30 a 50 km/h (SMN)",
-    "fuente": "SMN vía Rotativo"
+    "texto": "Viernes fresco y nublado en Santiago de Querétaro, con baja probabilidad de lluvia y viento ligero. Por el frente frío 13, Protección Civil estatal reportó mínimas de hasta 6 °C en Amealco, Pinal de Amoles y San Joaquín y máximas cercanas a 17 °C en la sierra; en la zona metropolitana, entre 10 y 25 °C. Sin heladas reportadas.",
+    "lluvia": "Baja probabilidad de lluvia",
+    "viento": "Ligero, unos 2 m/s",
+    "fuente": "Panorama / Protección Civil estatal (SMN)"
   },
-  "municipios": [
-    {
-      "nombre": "Corregidora",
-      "max": 24,
-      "min": 8,
-      "lluvia": "Sin lluvia"
-    },
-    {
-      "nombre": "San Juan del Río",
-      "max": 22,
-      "min": 9,
-      "lluvia": "Sin lluvia"
-    },
-    {
-      "nombre": "El Marqués",
-      "max": 23,
-      "min": 9,
-      "lluvia": "Sin lluvia"
-    },
-    {
-      "nombre": "Tequisquiapan",
-      "max": 22,
-      "min": 9,
-      "lluvia": "Sin lluvia"
-    },
-    {
-      "nombre": "Amealco",
-      "max": 22,
-      "min": 8,
-      "lluvia": "Posibles lluvias aisladas"
-    },
-    {
-      "nombre": "Huimilpan",
-      "max": 22,
-      "min": 9,
-      "lluvia": "Posibles lluvias aisladas"
-    }
-  ],
+  "municipios": [],
   "vialidades": [
-    {
-      "nombre": "Autopista México-Querétaro (accidentes)",
-      "icono": "AU",
-      "color": "#dc2626",
-      "estado": "Jueves por la tarde, rumbo a Querétaro: carambola de cuatro vehículos cerca del km 165 y un tráiler sin frenos que impactó a cuatro vehículos en el km 160 (central caminera), con cuatro lesionados. Se bloquearon los carriles de alta y central y hubo filas de unos 10 km. Maneja con precaución.",
-      "nivel": "warn"
-    },
     {
       "nombre": "Autopista México-Querétaro",
       "icono": "AU",
@@ -75,9 +31,38 @@
       "color": "#7c3aed",
       "estado": "Operativo vial por las obras del tren, sin cierre total: 40 auxiliares de Movilidad municipal y AMEQ orientan a conductores de 6:30 a 21:30 durante unos dos meses. No te estaciones en la acera izquierda. Alternas: Corregidora, o Diamante, San Roque y Felipe Ángeles. Informes: 070.",
       "nivel": "warn"
+    },
+    {
+      "nombre": "Anillo Vial Fray Junípero Serra",
+      "icono": "JS",
+      "color": "#7c3aed",
+      "estado": "Prueba de ajustes viales a la altura de La Vista Residencial: nueva señalética para ordenar entradas y salidas entre carriles centrales y laterales (Movilidad municipal).",
+      "nivel": "warn"
+    },
+    {
+      "nombre": "Bulevar de las Américas",
+      "icono": "BA",
+      "color": "#dc2626",
+      "estado": "Reencarpetado entre Antonio Ancona y Antonio Carranza, colonia Reforma Agraria. Circula con precaución.",
+      "nivel": "warn"
     }
   ],
   "avisos": [
+    {
+      "titulo": "Frío en la sierra por el frente frío 13",
+      "texto": "Mínimas de hasta 6 °C en Amealco, Pinal de Amoles y San Joaquín. Protección Civil pide manejar con precaución en la Sierra Gorda en la madrugada y la noche.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Reporta baches: 442 817 1238",
+      "texto": "El Municipio de Querétaro promete atender los baches reportados en menos de 48 horas ahora que terminaron las lluvias.",
+      "nivel": "ok"
+    },
+    {
+      "titulo": "Evita incendios forestales",
+      "texto": "Más del 90 % de los incendios forestales tiene origen humano. No lances pirotecnia, colillas ni vidrio en zonas naturales, no quemes basura ni pastizales y reporta cualquier incendio al 911.",
+      "nivel": "warn"
+    },
     {
       "titulo": "Sin permisos de pirotecnia junto al santuario Santuaai",
       "texto": "Del 17 de diciembre al 15 de enero, Ezequiel Montes y Colón no otorgarán permisos ni vistos buenos para quemar pirotecnia cerca del santuario Santuaai, mientras se instalan mesas de diálogo.",
@@ -86,11 +71,6 @@
     {
       "titulo": "Caravana Migrante: ya llegan a Querétaro",
       "texto": "Los primeros contingentes de la Caravana Migrante (más de 22 mil 800 connacionales en unos 5 mil 700 vehículos) llegaron el miércoles a Jalpan de Serra tras unas 19 horas de viaje. Protección Civil estatal acompaña con 65 elementos y 27 unidades; espera más tráfico en la Sierra Gorda, la carretera 57 y Palmillas.",
-      "nivel": "warn"
-    },
-    {
-      "titulo": "Lluvia el viernes por el frente frío 13",
-      "texto": "El SMN prevé chubascos el viernes 18 en Querétaro, con acumulados de 5 a 25 mm, y lluvia débil el fin de semana. Ten a la mano paraguas y maneja con precaución.",
       "nivel": "warn"
     },
     {
@@ -350,8 +330,8 @@
       "texto": "Caravana Navideña por el Cuidado Animal en el arcotecho de Amazcala, El Marqués: desfile a las 18:00, verbena y Reyes Magos; entrada libre"
     },
     {
-      "hora": "Del 17 al 31 de diciembre",
-      "texto": "Pista de hielo gratuita en la Plaza del Gran Cué, Corregidora (CURP impresa y carta responsiva)"
+      "hora": "Del 17 de diciembre al 6 de enero, 9:00 a 14:00 y 16:00 a 21:00",
+      "texto": "Pista de hielo gratuita en la Plaza Gran Cué, Corregidora (copia de la CURP)"
     },
     {
       "hora": "Hasta el 24 de diciembre",
@@ -366,7 +346,7 @@
       "texto": "Villa Navideña gratuita en el Centro Municipal de El Marqués: viernes de 16:00 a 21:00, sábados y domingos de 11:00 a 21:00"
     },
     {
-      "hora": "Del 3 al 18 de diciembre",
+      "hora": "Hasta hoy, 18 de diciembre",
       "texto": "Posadas Navideñas del DIF estatal en Amealco, Landa, Tolimán, San Joaquín, Cadereyta, Pedro Escobedo, Ezequiel Montes, Arroyo Seco, San Juan del Río y Plan Vida (Querétaro)"
     },
     {
