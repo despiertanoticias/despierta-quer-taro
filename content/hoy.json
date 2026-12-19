@@ -1,13 +1,14 @@
 {
-  "fecha": "Viernes 18 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Sábado 19 de diciembre de 2026",
+  "actualizado": "07:15 h",
   "clima": {
-    "max": 23,
-    "min": 8,
-    "texto": "Viernes fresco en Santiago de Querétaro, con máxima de 23 °C y baja probabilidad de lluvia. Protección Civil municipal prevé para el fin de semana (18 al 20 de diciembre) mínimas de 8 °C y máximas de hasta 23 °C, con el frío más intenso en la noche y la madrugada. En la sierra, mínimas de hasta 6 °C en Amealco, Pinal de Amoles y San Joaquín por el frente frío 13.",
-    "lluvia": "Baja probabilidad de lluvia",
-    "viento": "Ligero, unos 2 m/s",
-    "fuente": "Protección Civil municipal y estatal (SMN)"
+    "max": 24,
+    "min": 10,
+    "ahora": 11,
+    "texto": "Sábado con nubes y claros en Santiago de Querétaro: máxima de 24 °C y mínima de 10 °C, sin lluvia significativa. A las 6:00 se registraban 11 °C, con sensación térmica de 9 °C. En la sierra se prevén mínimas de 0 a 5 °C y posibles heladas el sábado y el domingo (SMN); el frente frío 14 llega al noreste y oriente del país.",
+    "lluvia": "Prácticamente nula (máximo 10 % por la tarde)",
+    "viento": "Del este, de 17 a 37 km/h",
+    "fuente": "Meteored; SMN (Conagua) vía Rotativo"
   },
   "municipios": [],
   "vialidades": [
@@ -33,17 +34,17 @@
       "nivel": "warn"
     },
     {
-      "nombre": "Anillo Vial Fray Junípero Serra",
-      "icono": "JS",
-      "color": "#7c3aed",
-      "estado": "Prueba de ajustes viales a la altura de La Vista Residencial: nueva señalética para ordenar entradas y salidas entre carriles centrales y laterales (Movilidad municipal).",
-      "nivel": "warn"
-    },
-    {
       "nombre": "Bulevar de las Américas",
       "icono": "BA",
       "color": "#dc2626",
       "estado": "Reencarpetado entre Antonio Ancona y Antonio Carranza, colonia Reforma Agraria. Circula con precaución.",
+      "nivel": "warn"
+    },
+    {
+      "nombre": "Circuito Puerta Real y El Jacal (Corregidora)",
+      "icono": "PR",
+      "color": "#dc2626",
+      "estado": "Recarpetado de más de 3 km en ambos sentidos del Circuito Puerta Real y parte de Prolongación El Jacal, en horario nocturno de 21:00 a 6:00. Circula con precaución.",
       "nivel": "warn"
     }
   ],
@@ -54,9 +55,14 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Frío en la sierra por el frente frío 13",
-      "texto": "Mínimas de hasta 6 °C en Amealco, Pinal de Amoles y San Joaquín. Protección Civil pide manejar con precaución en la Sierra Gorda en la madrugada y la noche.",
+      "titulo": "Heladas en la sierra este fin de semana",
+      "texto": "El SMN prevé mínimas de 0 a 5 °C y posibles heladas el sábado y domingo en la sierra de Querétaro. Protección Civil pide abrigarse y manejar con precaución en la Sierra Gorda en la madrugada y la noche.",
       "nivel": "warn"
+    },
+    {
+      "titulo": "Vacunas gratis en el IMSS",
+      "texto": "El IMSS aplica vacunas contra influenza y COVID-19 en sus Unidades de Medicina Familiar y hospitales del estado, de lunes a viernes de 8:00 a 20:00, hasta el 2 de abril de 2027. Prioridad: mayores de 60 años, embarazadas, niños de 6 a 59 meses y personas con enfermedades crónicas.",
+      "nivel": "ok"
     },
     {
       "titulo": "Reporta baches: 442 817 1238",
@@ -134,7 +140,7 @@
       "nivel": "ok"
     },
     {
-      "titulo": "Aguinaldo: plazo al 20 de diciembre",
+      "titulo": "Aguinaldo: el plazo vence mañana, 20 de diciembre",
       "texto": "Las empresas deben pagar al menos 15 días de salario (o la parte proporcional) a más tardar el 20 de diciembre. Quejas ante la Procuraduría de la Defensa de los Trabajadores; calculadora en cclqueretaro.gob.mx.",
       "nivel": "warn"
     },
@@ -331,6 +337,30 @@
   ],
   "agenda": [
     {
+      "hora": "Sábado 19 de diciembre, 10:00",
+      "texto": "Pop Up Market Navideño en el Museo de Arte Contemporáneo Querétaro (sigue el domingo 20)"
+    },
+    {
+      "hora": "Sábado 19 de diciembre, 17:00",
+      "texto": "Función infantil «La Tripu» en el Centro Cultural Casa del Faldón; entrada libre"
+    },
+    {
+      "hora": "Sábado 19 de diciembre, 18:00",
+      "texto": "Concierto navideño de Capella Queretana en el CEART Querétaro (cuota de recuperación)"
+    },
+    {
+      "hora": "Sábado 19 de diciembre, 19:00",
+      "texto": "Pastorela «En cada hogar, un Belén» en el Museo de la Restauración de la República (cuota de recuperación)"
+    },
+    {
+      "hora": "Domingo 20 de diciembre, 19:00",
+      "texto": "Serenata navideña de la Banda de Música del Estado en el Jardín Zenea; entrada libre"
+    },
+    {
+      "hora": "Martes 22 de diciembre",
+      "texto": "Final de vuelta de la Liga MX Femenil: América vs. Rayadas en la Ciudad de México (ida: América 4-2)"
+    },
+    {
       "hora": "Miércoles 23 de diciembre, 16:00 a 23:00",
       "texto": "Caravana Navideña por el Cuidado Animal en el arcotecho de Amazcala, El Marqués: desfile a las 18:00, verbena y Reyes Magos; entrada libre"
     },
@@ -373,10 +403,6 @@
     {
       "hora": "Jueves 28 de enero de 2027",
       "texto": "Partido amistoso México vs. Uruguay en el Estadio Corregidora"
-    },
-    {
-      "hora": "Viernes 18 de diciembre, 20:00",
-      "texto": "Final de ida de la Liga MX Femenil: Rayadas vs. América en el Estadio BBVA (vuelta el martes 22 en el Estadio Banorte)"
     },
     {
       "hora": "Jueves 24 de diciembre, 20:00",
