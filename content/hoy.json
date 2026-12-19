@@ -1,13 +1,13 @@
 {
   "fecha": "Viernes 18 de diciembre de 2026",
-  "actualizado": "07:00 h",
+  "actualizado": "18:50 h",
   "clima": {
     "max": 23,
-    "min": 9,
-    "texto": "Viernes fresco y nublado en Santiago de Querétaro, con baja probabilidad de lluvia y viento ligero. Por el frente frío 13, Protección Civil estatal reportó mínimas de hasta 6 °C en Amealco, Pinal de Amoles y San Joaquín y máximas cercanas a 17 °C en la sierra; en la zona metropolitana, entre 10 y 25 °C. Sin heladas reportadas.",
+    "min": 8,
+    "texto": "Viernes fresco en Santiago de Querétaro, con máxima de 23 °C y baja probabilidad de lluvia. Protección Civil municipal prevé para el fin de semana (18 al 20 de diciembre) mínimas de 8 °C y máximas de hasta 23 °C, con el frío más intenso en la noche y la madrugada. En la sierra, mínimas de hasta 6 °C en Amealco, Pinal de Amoles y San Joaquín por el frente frío 13.",
     "lluvia": "Baja probabilidad de lluvia",
     "viento": "Ligero, unos 2 m/s",
-    "fuente": "Panorama / Protección Civil estatal (SMN)"
+    "fuente": "Protección Civil municipal y estatal (SMN)"
   },
   "municipios": [],
   "vialidades": [
@@ -48,6 +48,11 @@
     }
   ],
   "avisos": [
+    {
+      "titulo": "Previene incendios en casa",
+      "texto": "Tras dos incendios mortales en viviendas de la capital esta semana, Protección Civil pide revisar instalaciones eléctricas, adornos navideños, conexiones de gas y calentadores. Emergencias: 911.",
+      "nivel": "warn"
+    },
     {
       "titulo": "Frío en la sierra por el frente frío 13",
       "texto": "Mínimas de hasta 6 °C en Amealco, Pinal de Amoles y San Joaquín. Protección Civil pide manejar con precaución en la Sierra Gorda en la madrugada y la noche.",
@@ -344,10 +349,6 @@
     {
       "hora": "Fines de semana, hasta el 20 de diciembre",
       "texto": "Villa Navideña gratuita en el Centro Municipal de El Marqués: viernes de 16:00 a 21:00, sábados y domingos de 11:00 a 21:00"
-    },
-    {
-      "hora": "Hasta hoy, 18 de diciembre",
-      "texto": "Posadas Navideñas del DIF estatal en Amealco, Landa, Tolimán, San Joaquín, Cadereyta, Pedro Escobedo, Ezequiel Montes, Arroyo Seco, San Juan del Río y Plan Vida (Querétaro)"
     },
     {
       "hora": "Hasta el 10 de enero",

@@ -1,0 +1,22 @@
+{
+  "titulo": "Mueren tres personas en el incendio de una casa en Bosques del Sol, en la capital",
+  "seccion": "queretaro",
+  "fecha": "2026-12-18T18:49",
+  "resumen": "Tres personas fueron halladas sin vida dentro de una vivienda de la calle Bosques de Ahuehuete, en la colonia Bosques del Sol, luego de un incendio reportado al 911. Según Expreso Querétaro, se trata de una pareja y otro hombre, todos menores de 30 años; las causas del fuego y de las muertes siguen bajo investigación. Es el segundo incendio mortal en viviendas de la capital esta semana, tras el de Santa Rosa Jáuregui, donde murieron cuatro integrantes de una familia. Protección Civil pidió revisar instalaciones eléctricas, adornos, conexiones de gas y calentadores.",
+  "cuerpo": "",
+  "imagen_tema": "centro",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Universal Querétaro",
+      "enlace": "https://www.eluniversalqueretaro.mx/seguridad/incendio-en-vivienda-de-queretaro-deja-tres-personas-sin-vida/"
+    },
+    {
+      "medio": "Expreso Querétaro",
+      "enlace": "https://expresoqueretaro.com/2026/12/18/incendios-azotan-diciembre-en-los-ultimos-dias-han-dejado-siete-muertos-en-queretaro/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
