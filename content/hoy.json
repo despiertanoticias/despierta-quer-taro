@@ -1,14 +1,14 @@
 {
-  "fecha": "Sábado 19 de diciembre de 2026",
-  "actualizado": "19:00 h",
+  "fecha": "Domingo 20 de diciembre de 2026",
+  "actualizado": "07:00 h",
   "clima": {
-    "max": 24,
+    "max": 25,
     "min": 10,
-    "ahora": 17,
-    "texto": "Sábado con nubes y claros en Santiago de Querétaro: máxima de 24 °C y mínima de 10 °C, sin lluvia significativa. A las 18:00 se registraban 17 °C, con sensación térmica de 15 °C. Para el domingo se esperan cielo parcialmente nublado, máxima de 25 °C y mínima de 10 °C, sin lluvia. En la sierra se prevén mínimas de 0 a 5 °C y posibles heladas el fin de semana (SMN).",
-    "lluvia": "Prácticamente nula (máximo 10 % por la tarde)",
-    "viento": "Del este, de 13 a 32 km/h; el domingo, del suroeste, de 15 a 35 km/h",
-    "fuente": "Meteored; SMN (Conagua) vía Rotativo"
+    "ahora": null,
+    "texto": "Domingo con cielo de nublado a parcialmente nublado en Santiago de Querétaro: máxima de 23 a 25 °C y mínima de 10 °C en la madrugada, sin lluvia prevista. Mañana fría; abrígate temprano. A nivel nacional se esperan heladas en la Mesa Central.",
+    "lluvia": "Nula (0 % según Meteored)",
+    "viento": "Del suroeste, de 15 a 36 km/h",
+    "fuente": "Meteored; Panorama"
   },
   "municipios": [],
   "vialidades": [
@@ -50,6 +50,11 @@
   ],
   "avisos": [
     {
+      "titulo": "Playas no aptas para nadar",
+      "texto": "Si viajas en vacaciones: la Cofepris declaró no aptas para uso recreativo 14 playas, entre ellas Caleta e Icacos (Acapulco), Costa de Oro y Pelícano (Veracruz), Telchac (Yucatán) y siete de Baja California.",
+      "nivel": "warn"
+    },
+    {
       "titulo": "Gasolina: abasto intermitente",
       "texto": "Una falla en la refinería de Tula provoca abasto intermitente en cerca de 75 % de las gasolineras que se surten de Pemex en Querétaro. Los gasolineros piden no hacer compras de pánico; las estaciones de otras marcas operan con normalidad y el suministro suele volver en dos o tres horas.",
       "nivel": "warn"
@@ -61,7 +66,7 @@
     },
     {
       "titulo": "Heladas en la sierra este fin de semana",
-      "texto": "El SMN prevé mínimas de 0 a 5 °C y posibles heladas el sábado y domingo en la sierra de Querétaro. Protección Civil pide abrigarse y manejar con precaución en la Sierra Gorda en la madrugada y la noche.",
+      "texto": "El SMN prevé mínimas de 0 a 5 °C y posibles heladas este domingo en la sierra de Querétaro. Protección Civil pide abrigarse y manejar con precaución en la Sierra Gorda en la madrugada y la noche.",
       "nivel": "warn"
     },
     {
@@ -145,8 +150,8 @@
       "nivel": "ok"
     },
     {
-      "titulo": "Aguinaldo: el plazo vence mañana, 20 de diciembre",
-      "texto": "Las empresas deben pagar al menos 15 días de salario (o la parte proporcional) a más tardar el 20 de diciembre. Quejas ante la Procuraduría de la Defensa de los Trabajadores; calculadora en cclqueretaro.gob.mx.",
+      "titulo": "Aguinaldo: hoy vence el plazo",
+      "texto": "Las empresas deben pagar al menos 15 días de salario (o la parte proporcional) a más tardar hoy, 20 de diciembre. Quejas ante la Procuraduría de la Defensa de los Trabajadores; calculadora en cclqueretaro.gob.mx.",
       "nivel": "warn"
     },
     {
@@ -156,7 +161,7 @@
     },
     {
       "titulo": "San Juan del Río: cierres viales en diciembre",
-      "texto": "Cierres temporales por ventas nocturnas (17:00 a 24:00): Hidalgo Sur el 19 y Vicente Guerrero el 20 de diciembre.",
+      "texto": "Hoy, de 17:00 a 24:00, cierre temporal de la calle Vicente Guerrero por ventas nocturnas.",
       "nivel": "warn"
     },
     {
@@ -205,7 +210,7 @@
       "nivel": "ok"
     },
     {
-      "titulo": "UNEA Querétaro cierra el 20 de diciembre",
+      "titulo": "UNEA Querétaro cierra hoy, 20 de diciembre",
       "texto": "Alumnos con dudas sobre su reubicación pueden acudir a Prolongación Zaragoza 64, col. Ensueño, o llamar al 800 008 2667 (lunes a viernes de 9:00 a 18:00, sábados de 9:00 a 14:00).",
       "nivel": "warn"
     },
@@ -342,15 +347,15 @@
   ],
   "agenda": [
     {
-      "hora": "Domingo 20 de diciembre",
+      "hora": "Hoy, 15:00 (hora del centro)",
+      "texto": "SpaceX abre la ventana de lanzamiento del vuelo 16 de Starship en Texas; intentará atrapar con la torre el propulsor y la nave"
+    },
+    {
+      "hora": "Hoy, domingo 20 de diciembre",
       "texto": "Último día del Pop Up Market Navideño en el Museo de Arte Contemporáneo Querétaro"
     },
     {
-      "hora": "Sábado 19 de diciembre, 19:00",
-      "texto": "Pastorela «En cada hogar, un Belén» en el Museo de la Restauración de la República (cuota de recuperación)"
-    },
-    {
-      "hora": "Domingo 20 de diciembre, 19:00",
+      "hora": "Hoy, 19:00",
       "texto": "Serenata navideña de la Banda de Música del Estado en el Jardín Zenea; entrada libre"
     },
     {
@@ -370,12 +375,12 @@
       "texto": "Actividades navideñas gratuitas en Pedro Escobedo: desfile en avenida Panamericana (10), piñatas con la Estudiantina de la UAQ (16), danza folclórica (18) y Santa Claus (24)"
     },
     {
-      "hora": "Viernes a domingo, hasta el 20 de diciembre",
+      "hora": "Hoy, último día",
       "texto": "Conciertos del corredor «Navidad en Avenida Universidad», en cuatro escenarios entre Ezequiel Montes y Gutiérrez Nájera"
     },
     {
-      "hora": "Fines de semana, hasta el 20 de diciembre",
-      "texto": "Villa Navideña gratuita en el Centro Municipal de El Marqués: viernes de 16:00 a 21:00, sábados y domingos de 11:00 a 21:00"
+      "hora": "Hoy, último día, 11:00 a 21:00",
+      "texto": "Villa Navideña gratuita en el Centro Municipal de El Marqués"
     },
     {
       "hora": "Hasta el 10 de enero",
@@ -390,8 +395,8 @@
       "texto": "Pista de hielo gratuita en el Parque La Pila, Tequisquiapan, como parte de la Villa Navideña"
     },
     {
-      "hora": "15 al 20 de diciembre",
-      "texto": "Feria Ganadera Huimilpan 2026, con juegos mecánicos gratuitos; entrada libre el 15 y el 20 (10:00 a 15:00)"
+      "hora": "Hoy, último día (entrada libre de 10:00 a 15:00)",
+      "texto": "Feria Ganadera Huimilpan 2026, con juegos mecánicos gratuitos"
     },
     {
       "hora": "Hasta el 31 de enero, martes a domingo, 10:00 a 17:30",
