@@ -1,13 +1,13 @@
 {
   "fecha": "Sábado 19 de diciembre de 2026",
-  "actualizado": "07:15 h",
+  "actualizado": "19:00 h",
   "clima": {
     "max": 24,
     "min": 10,
-    "ahora": 11,
-    "texto": "Sábado con nubes y claros en Santiago de Querétaro: máxima de 24 °C y mínima de 10 °C, sin lluvia significativa. A las 6:00 se registraban 11 °C, con sensación térmica de 9 °C. En la sierra se prevén mínimas de 0 a 5 °C y posibles heladas el sábado y el domingo (SMN); el frente frío 14 llega al noreste y oriente del país.",
+    "ahora": 17,
+    "texto": "Sábado con nubes y claros en Santiago de Querétaro: máxima de 24 °C y mínima de 10 °C, sin lluvia significativa. A las 18:00 se registraban 17 °C, con sensación térmica de 15 °C. Para el domingo se esperan cielo parcialmente nublado, máxima de 25 °C y mínima de 10 °C, sin lluvia. En la sierra se prevén mínimas de 0 a 5 °C y posibles heladas el fin de semana (SMN).",
     "lluvia": "Prácticamente nula (máximo 10 % por la tarde)",
-    "viento": "Del este, de 17 a 37 km/h",
+    "viento": "Del este, de 13 a 32 km/h; el domingo, del suroeste, de 15 a 35 km/h",
     "fuente": "Meteored; SMN (Conagua) vía Rotativo"
   },
   "municipios": [],
@@ -49,6 +49,11 @@
     }
   ],
   "avisos": [
+    {
+      "titulo": "Gasolina: abasto intermitente",
+      "texto": "Una falla en la refinería de Tula provoca abasto intermitente en cerca de 75 % de las gasolineras que se surten de Pemex en Querétaro. Los gasolineros piden no hacer compras de pánico; las estaciones de otras marcas operan con normalidad y el suministro suele volver en dos o tres horas.",
+      "nivel": "warn"
+    },
     {
       "titulo": "Previene incendios en casa",
       "texto": "Tras dos incendios mortales en viviendas de la capital esta semana, Protección Civil pide revisar instalaciones eléctricas, adornos navideños, conexiones de gas y calentadores. Emergencias: 911.",
@@ -337,16 +342,8 @@
   ],
   "agenda": [
     {
-      "hora": "Sábado 19 de diciembre, 10:00",
-      "texto": "Pop Up Market Navideño en el Museo de Arte Contemporáneo Querétaro (sigue el domingo 20)"
-    },
-    {
-      "hora": "Sábado 19 de diciembre, 17:00",
-      "texto": "Función infantil «La Tripu» en el Centro Cultural Casa del Faldón; entrada libre"
-    },
-    {
-      "hora": "Sábado 19 de diciembre, 18:00",
-      "texto": "Concierto navideño de Capella Queretana en el CEART Querétaro (cuota de recuperación)"
+      "hora": "Domingo 20 de diciembre",
+      "texto": "Último día del Pop Up Market Navideño en el Museo de Arte Contemporáneo Querétaro"
     },
     {
       "hora": "Sábado 19 de diciembre, 19:00",
