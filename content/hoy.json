@@ -1,14 +1,14 @@
 {
   "fecha": "Domingo 20 de diciembre de 2026",
-  "actualizado": "07:00 h",
+  "actualizado": "18:50 h",
   "clima": {
-    "max": 25,
+    "max": 24,
     "min": 10,
     "ahora": null,
-    "texto": "Domingo con cielo de nublado a parcialmente nublado en Santiago de Querétaro: máxima de 23 a 25 °C y mínima de 10 °C en la madrugada, sin lluvia prevista. Mañana fría; abrígate temprano. A nivel nacional se esperan heladas en la Mesa Central.",
-    "lluvia": "Nula (0 % según Meteored)",
-    "viento": "Del suroeste, de 15 a 36 km/h",
-    "fuente": "Meteored; Panorama"
+    "texto": "Domingo parcialmente nublado en Santiago de Querétaro, con máxima de 24 °C, mínima de 10 °C y posible lluvia débil. Para el lunes 21 se espera un ambiente similar: máxima de 24 °C y mínima de 12 °C. El frente frío 14 entra el lunes por el norte del país.",
+    "lluvia": "30 % (débil), igual el lunes",
+    "viento": "Del oeste, de 13 a 32 km/h",
+    "fuente": "Meteored; SMN vía UnoTV"
   },
   "municipios": [],
   "vialidades": [
@@ -16,14 +16,7 @@
       "nombre": "Autopista México-Querétaro",
       "icono": "AU",
       "color": "#2563eb",
-      "estado": "Más de 700 elementos de la Guardia Nacional participan en el operativo vacacional de invierno en la autopista: vigilancia, acompañamiento a conductores y auxilio vial.",
-      "nivel": "ok"
-    },
-    {
-      "nombre": "Bernardo Quintana",
-      "icono": "BQ",
-      "color": "#dc2626",
-      "estado": "Cierre nocturno de carriles centrales de 22:00 a 5:00 esta semana por obras del tren México-Querétaro. Usa rutas alternas y consulta Waze, Google Maps o AppQro.",
+      "estado": "A las 12:20 de hoy se reportaba carga vehicular en el km 56, hacia Querétaro, a la altura de Jorobas, sin accidentes. Más de 700 elementos de la Guardia Nacional participan en el operativo vacacional de invierno. Consulta el 074 antes de salir.",
       "nivel": "warn"
     },
     {
@@ -50,6 +43,16 @@
   ],
   "avisos": [
     {
+      "titulo": "Aguinaldo: el plazo vence hoy",
+      "texto": "Las empresas deben pagar al menos 15 días de salario (o la parte proporcional) a más tardar hoy, 20 de diciembre. Si no lo recibiste, presenta tu queja ante la Procuraduría de la Defensa de los Trabajadores; calculadora en cclqueretaro.gob.mx.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Frente frío 14: precaución si viajas al norte",
+      "texto": "Desde este lunes 21, el SMN prevé nieve o aguanieve en Baja California, Sonora, Chihuahua y Durango, rachas de hasta 90 km/h y mínimas de hasta -15 °C en sierras del norte.",
+      "nivel": "warn"
+    },
+    {
       "titulo": "Playas no aptas para nadar",
       "texto": "Si viajas en vacaciones: la Cofepris declaró no aptas para uso recreativo 14 playas, entre ellas Caleta e Icacos (Acapulco), Costa de Oro y Pelícano (Veracruz), Telchac (Yucatán) y siete de Baja California.",
       "nivel": "warn"
@@ -62,11 +65,6 @@
     {
       "titulo": "Previene incendios en casa",
       "texto": "Tras dos incendios mortales en viviendas de la capital esta semana, Protección Civil pide revisar instalaciones eléctricas, adornos navideños, conexiones de gas y calentadores. Emergencias: 911.",
-      "nivel": "warn"
-    },
-    {
-      "titulo": "Heladas en la sierra este fin de semana",
-      "texto": "El SMN prevé mínimas de 0 a 5 °C y posibles heladas este domingo en la sierra de Querétaro. Protección Civil pide abrigarse y manejar con precaución en la Sierra Gorda en la madrugada y la noche.",
       "nivel": "warn"
     },
     {
@@ -150,19 +148,9 @@
       "nivel": "ok"
     },
     {
-      "titulo": "Aguinaldo: hoy vence el plazo",
-      "texto": "Las empresas deben pagar al menos 15 días de salario (o la parte proporcional) a más tardar hoy, 20 de diciembre. Quejas ante la Procuraduría de la Defensa de los Trabajadores; calculadora en cclqueretaro.gob.mx.",
-      "nivel": "warn"
-    },
-    {
       "titulo": "Héroes Paisanos: apoyo en la carretera 57",
       "texto": "La Guardia Nacional orienta y asiste a connacionales en casetas y puntos de la carretera federal 57, con tarjetas de números de emergencia y bebidas calientes; los Ángeles Verdes atienden fallas mecánicas.",
       "nivel": "ok"
-    },
-    {
-      "titulo": "San Juan del Río: cierres viales en diciembre",
-      "texto": "Hoy, de 17:00 a 24:00, cierre temporal de la calle Vicente Guerrero por ventas nocturnas.",
-      "nivel": "warn"
     },
     {
       "titulo": "Policía Estatal, sin vacaciones en diciembre",
@@ -208,11 +196,6 @@
       "titulo": "Funcionarios: prohibido aceptar regalos",
       "texto": "La Contraloría estatal recuerda que los servidores públicos no pueden recibir obsequios de contratistas ni proveedores. Denuncias al 442 235 3482, ext. 2000, en AppQro o en Av. Corregidora Sur 16.",
       "nivel": "ok"
-    },
-    {
-      "titulo": "UNEA Querétaro cierra hoy, 20 de diciembre",
-      "texto": "Alumnos con dudas sobre su reubicación pueden acudir a Prolongación Zaragoza 64, col. Ensueño, o llamar al 800 008 2667 (lunes a viernes de 9:00 a 18:00, sábados de 9:00 a 14:00).",
-      "nivel": "warn"
     },
     {
       "titulo": "Casetas más caras",
@@ -290,13 +273,13 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Influenza: 23 casos en la temporada",
-      "texto": "La Secretaría de Salud estatal suma 23 casos de influenza (16 en Querétaro, 3 en San Juan del Río, 2 en Corregidora y 1 en Ezequiel Montes y Pedro Escobedo), sin defunciones. Vacúnate en los 198 centros de salud del estado.",
+      "titulo": "Influenza: 34 casos y una muerte en la temporada",
+      "texto": "La Secretaría de Salud estatal suma 34 casos de influenza al 17 de diciembre (24 en Querétaro, 5 en San Juan del Río, 3 en Corregidora y 1 en Ezequiel Montes y Pedro Escobedo) y una defunción en la capital. Vacúnate en los 198 centros de salud del estado.",
       "nivel": "warn"
     },
     {
       "titulo": "Vacunación contra influenza: módulo en Plaza de Armas",
-      "texto": "La Secretaría de Salud estatal vacuna en 198 centros de salud de los 18 municipios y en un módulo en Plaza de Armas, de lunes a viernes de 8:30 a 13:30. Van 350 mil 692 dosis aplicadas, 52.34 % de la meta de 669 mil 980.",
+      "texto": "La Secretaría de Salud estatal vacuna en 198 centros de salud de los 18 municipios y en un módulo en Plaza de Armas, de lunes a viernes de 8:30 a 13:30. Van 361 mil 514 dosis aplicadas, 53.95 % de la meta de 669 mil 980.",
       "nivel": "ok"
     },
     {
@@ -347,16 +330,28 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy, 15:00 (hora del centro)",
-      "texto": "SpaceX abre la ventana de lanzamiento del vuelo 16 de Starship en Texas; intentará atrapar con la torre el propulsor y la nave"
-    },
-    {
-      "hora": "Hoy, domingo 20 de diciembre",
-      "texto": "Último día del Pop Up Market Navideño en el Museo de Arte Contemporáneo Querétaro"
-    },
-    {
       "hora": "Hoy, 19:00",
       "texto": "Serenata navideña de la Banda de Música del Estado en el Jardín Zenea; entrada libre"
+    },
+    {
+      "hora": "Hoy, 20:00",
+      "texto": "Posada de San Juan Bautista en la calle Carranza, desde Mina, en San Juan del Río; el lunes 21, en la calle Abasolo, desde Ayuntamiento"
+    },
+    {
+      "hora": "Lunes 21 o martes 22 de diciembre",
+      "texto": "Posible nuevo intento de lanzamiento del vuelo 16 de Starship, aplazado hoy por problemas en la plataforma y clima"
+    },
+    {
+      "hora": "Miércoles 23 de diciembre, 19:00",
+      "texto": "Cabalgata de Navidad en el Centro Histórico de Querétaro; sale de avenida Corregidora, a la altura de Morelos"
+    },
+    {
+      "hora": "Jueves 24 de diciembre, 17:30 y 19:00",
+      "texto": "Arrullo del Niño Dios en el Jardín Zenea (17:30) y Desfile de Carros Bíblicos en el Centro Histórico (19:00)"
+    },
+    {
+      "hora": "Viernes 25 de diciembre, 18:00",
+      "texto": "Verbena de Navidad en el Jardín Zenea"
     },
     {
       "hora": "Martes 22 de diciembre",
@@ -375,14 +370,6 @@
       "texto": "Actividades navideñas gratuitas en Pedro Escobedo: desfile en avenida Panamericana (10), piñatas con la Estudiantina de la UAQ (16), danza folclórica (18) y Santa Claus (24)"
     },
     {
-      "hora": "Hoy, último día",
-      "texto": "Conciertos del corredor «Navidad en Avenida Universidad», en cuatro escenarios entre Ezequiel Montes y Gutiérrez Nájera"
-    },
-    {
-      "hora": "Hoy, último día, 11:00 a 21:00",
-      "texto": "Villa Navideña gratuita en el Centro Municipal de El Marqués"
-    },
-    {
       "hora": "Hasta el 10 de enero",
       "texto": "Exposición «Abelardo Ávila y sus contemporáneos» en el Museo de la Restauración de la República, entrada libre"
     },
@@ -393,10 +380,6 @@
     {
       "hora": "Desde el 13 de diciembre",
       "texto": "Pista de hielo gratuita en el Parque La Pila, Tequisquiapan, como parte de la Villa Navideña"
-    },
-    {
-      "hora": "Hoy, último día (entrada libre de 10:00 a 15:00)",
-      "texto": "Feria Ganadera Huimilpan 2026, con juegos mecánicos gratuitos"
     },
     {
       "hora": "Hasta el 31 de enero, martes a domingo, 10:00 a 17:30",
