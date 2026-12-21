@@ -1,0 +1,26 @@
+{
+  "titulo": "SpaceX reprograma para hoy el vuelo 16 de Starship tras una fuga en la plataforma",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-21T06:39",
+  "resumen": "El nuevo intento quedó fijado para este lunes 21 de diciembre, después de que una fuga de combustible en la plataforma obligara a cancelar el del domingo. La misión saldrá de Starbase, Texas, con 24 satélites Starlink V3, y busca atrapar las dos etapas del cohete. Sería la primera recuperación completa de un cohete de clase orbital.",
+  "cuerpo": "",
+  "imagen_tema": "texas",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Space.com",
+      "enlace": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt"
+    },
+    {
+      "medio": "Space.com (cancelación)",
+      "enlace": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video"
+    },
+    {
+      "medio": "Spaceflight Now",
+      "enlace": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

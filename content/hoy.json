@@ -1,14 +1,14 @@
 {
-  "fecha": "Domingo 20 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Lunes 21 de diciembre de 2026",
+  "actualizado": "06:58 h",
   "clima": {
     "max": 24,
-    "min": 10,
+    "min": 12,
     "ahora": null,
-    "texto": "Domingo parcialmente nublado en Santiago de Querétaro, con máxima de 24 °C, mínima de 10 °C y posible lluvia débil. Para el lunes 21 se espera un ambiente similar: máxima de 24 °C y mínima de 12 °C. El frente frío 14 entra el lunes por el norte del país.",
-    "lluvia": "30 % (débil), igual el lunes",
-    "viento": "Del oeste, de 13 a 32 km/h",
-    "fuente": "Meteored; SMN vía UnoTV"
+    "texto": "Lunes parcialmente nublado en Santiago de Querétaro, con máxima de 24 °C y mínima de 11 a 12 °C; posible lluvia débil y aislada. En las zonas serranas del estado se esperan mínimas de 0 a 5 °C con posibles heladas. El martes subiría a 26 °C, con viento más fuerte.",
+    "lluvia": "30 % (débil)",
+    "viento": "Del suroeste, de 14 a 33 km/h",
+    "fuente": "Meteored; SMN vía UnoTV; Panorama"
   },
   "municipios": [],
   "vialidades": [
@@ -16,8 +16,8 @@
       "nombre": "Autopista México-Querétaro",
       "icono": "AU",
       "color": "#2563eb",
-      "estado": "A las 12:20 de hoy se reportaba carga vehicular en el km 56, hacia Querétaro, a la altura de Jorobas, sin accidentes. Más de 700 elementos de la Guardia Nacional participan en el operativo vacacional de invierno. Consulta el 074 antes de salir.",
-      "nivel": "warn"
+      "estado": "A las 2:50 de hoy se restableció la circulación en la salida de la caseta Palmillas Bis (km 146, hacia Querétaro), cerrada en la madrugada por el incendio de una camioneta. En la Querétaro-Irapuato, el km 72 también opera con normalidad tras un choque. Consulta el 074 antes de salir.",
+      "nivel": "ok"
     },
     {
       "nombre": "Calle Invierno (El Tepetate)",
@@ -43,13 +43,23 @@
   ],
   "avisos": [
     {
-      "titulo": "Aguinaldo: el plazo vence hoy",
-      "texto": "Las empresas deben pagar al menos 15 días de salario (o la parte proporcional) a más tardar hoy, 20 de diciembre. Si no lo recibiste, presenta tu queja ante la Procuraduría de la Defensa de los Trabajadores; calculadora en cclqueretaro.gob.mx.",
+      "titulo": "Heladas en la sierra de Querétaro",
+      "texto": "El SMN prevé para hoy mínimas de 0 a 5 °C y posibles heladas en las zonas serranas del estado, además de lluvias aisladas. Abrígate y maneja con precaución.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Congreso de Querétaro, cerrado desde hoy",
+      "texto": "Las instalaciones de la Legislatura cierran por vacaciones desde hoy, 21 de diciembre; las actividades se reanudan el jueves 7 de enero.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Obras en enero: Constituyentes y 5 de Febrero",
+      "texto": "El 18 de enero iniciaría la rehabilitación de Paseo Constituyentes, entre Prolongación Zaragoza y Santa Bárbara (Corregidora), hasta el 17 de abril, y el mantenimiento de 5 de Febrero, en la capital. Se prevén trabajos nocturnos.",
       "nivel": "warn"
     },
     {
       "titulo": "Frente frío 14: precaución si viajas al norte",
-      "texto": "Desde este lunes 21, el SMN prevé nieve o aguanieve en Baja California, Sonora, Chihuahua y Durango, rachas de hasta 90 km/h y mínimas de hasta -15 °C en sierras del norte.",
+      "texto": "Hoy entra por el noroeste con la segunda tormenta invernal: nieve o aguanieve en sierras de Baja California, Sonora y Chihuahua, rachas de hasta 90 km/h y mínimas de hasta -15 °C en zonas serranas del norte.",
       "nivel": "warn"
     },
     {
@@ -59,7 +69,7 @@
     },
     {
       "titulo": "Gasolina: abasto intermitente",
-      "texto": "Una falla en la refinería de Tula provoca abasto intermitente en cerca de 75 % de las gasolineras que se surten de Pemex en Querétaro. Los gasolineros piden no hacer compras de pánico; las estaciones de otras marcas operan con normalidad y el suministro suele volver en dos o tres horas.",
+      "texto": "Sigue la escasez de Magna y diésel en algunas estaciones Pemex de la capital, San Juan del Río, Ezequiel Montes, Tolimán y Peñamiller, tras la falla en la refinería de Tula. Las estaciones de otras marcas operan con normalidad; los gasolineros piden no hacer compras de pánico.",
       "nivel": "warn"
     },
     {
@@ -330,16 +340,12 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy, 19:00",
-      "texto": "Serenata navideña de la Banda de Música del Estado en el Jardín Zenea; entrada libre"
-    },
-    {
       "hora": "Hoy, 20:00",
-      "texto": "Posada de San Juan Bautista en la calle Carranza, desde Mina, en San Juan del Río; el lunes 21, en la calle Abasolo, desde Ayuntamiento"
+      "texto": "Posada en la calle Abasolo, desde Ayuntamiento, en San Juan del Río"
     },
     {
-      "hora": "Lunes 21 o martes 22 de diciembre",
-      "texto": "Posible nuevo intento de lanzamiento del vuelo 16 de Starship, aplazado hoy por problemas en la plataforma y clima"
+      "hora": "Hoy",
+      "texto": "Nuevo intento de lanzamiento del vuelo 16 de Starship, desde Starbase, Texas"
     },
     {
       "hora": "Miércoles 23 de diciembre, 19:00",
