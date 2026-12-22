@@ -1,6 +1,6 @@
 {
   "fecha": "Lunes 21 de diciembre de 2026",
-  "actualizado": "06:58 h",
+  "actualizado": "18:55 h",
   "clima": {
     "max": 24,
     "min": 12,
@@ -18,6 +18,13 @@
       "color": "#2563eb",
       "estado": "A las 2:50 de hoy se restableció la circulación en la salida de la caseta Palmillas Bis (km 146, hacia Querétaro), cerrada en la madrugada por el incendio de una camioneta. En la Querétaro-Irapuato, el km 72 también opera con normalidad tras un choque. Consulta el 074 antes de salir.",
       "nivel": "ok"
+    },
+    {
+      "nombre": "Paseo de la República (Nuevo Juriquilla)",
+      "icono": "PR",
+      "color": "#dc2626",
+      "estado": "Bomberos cerró este lunes la lateral con dirección a la ciudad, a la altura de Nuevo Juriquilla, por un derrame de ácido muriático; la fuga ya fue controlada y neutralizada, pero quedaban pendientes el retiro del material y del autotanque. Circula con precaución y sigue las indicaciones de las autoridades.",
+      "nivel": "warn"
     },
     {
       "nombre": "Calle Invierno (El Tepetate)",
@@ -43,6 +50,11 @@
   ],
   "avisos": [
     {
+      "titulo": "Gasolina: Pemex reanuda envíos de Magna",
+      "texto": "Pemex reanudó el fin de semana los envíos de Magna a la terminal de Querétaro y el abasto empieza a recuperarse, aunque todavía hay estaciones Pemex sin Magna o diésel en la capital y otros municipios; las de otras marcas operan con normalidad. Los gasolineros piden no hacer compras de pánico.",
+      "nivel": "warn"
+    },
+    {
       "titulo": "Heladas en la sierra de Querétaro",
       "texto": "El SMN prevé para hoy mínimas de 0 a 5 °C y posibles heladas en las zonas serranas del estado, además de lluvias aisladas. Abrígate y maneja con precaución.",
       "nivel": "warn"
@@ -50,6 +62,11 @@
     {
       "titulo": "Congreso de Querétaro, cerrado desde hoy",
       "texto": "Las instalaciones de la Legislatura cierran por vacaciones desde hoy, 21 de diciembre; las actividades se reanudan el jueves 7 de enero.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Cuidado con falsos abogados laborales",
+      "texto": "La Procuraduría de la Defensa de los Trabajadores da asesoría y representación gratuita. Denuncia a quien se haga pasar por procurador fuera de sus oficinas: 442 227 0610, ext. 1708.",
       "nivel": "warn"
     },
     {
@@ -65,11 +82,6 @@
     {
       "titulo": "Playas no aptas para nadar",
       "texto": "Si viajas en vacaciones: la Cofepris declaró no aptas para uso recreativo 14 playas, entre ellas Caleta e Icacos (Acapulco), Costa de Oro y Pelícano (Veracruz), Telchac (Yucatán) y siete de Baja California.",
-      "nivel": "warn"
-    },
-    {
-      "titulo": "Gasolina: abasto intermitente",
-      "texto": "Sigue la escasez de Magna y diésel en algunas estaciones Pemex de la capital, San Juan del Río, Ezequiel Montes, Tolimán y Peñamiller, tras la falla en la refinería de Tula. Las estaciones de otras marcas operan con normalidad; los gasolineros piden no hacer compras de pánico.",
       "nivel": "warn"
     },
     {
@@ -340,12 +352,12 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy, 20:00",
-      "texto": "Posada en la calle Abasolo, desde Ayuntamiento, en San Juan del Río"
+      "hora": "Martes 22 de diciembre, 13:30 aprox.",
+      "texto": "Regreso de la nave Starship del vuelo 16 e intento de atraparla con la torre en Starbase, Texas"
     },
     {
-      "hora": "Hoy",
-      "texto": "Nuevo intento de lanzamiento del vuelo 16 de Starship, desde Starbase, Texas"
+      "hora": "Hoy, 20:00",
+      "texto": "Posada en la calle Abasolo, desde Ayuntamiento, en San Juan del Río"
     },
     {
       "hora": "Miércoles 23 de diciembre, 19:00",
@@ -354,6 +366,10 @@
     {
       "hora": "Jueves 24 de diciembre, 17:30 y 19:00",
       "texto": "Arrullo del Niño Dios en el Jardín Zenea (17:30) y Desfile de Carros Bíblicos en el Centro Histórico (19:00)"
+    },
+    {
+      "hora": "Jueves 31 de diciembre",
+      "texto": "Recibimiento del Año Nuevo en la Calzada de Los Arcos: show de drones, láser y artistas en tres escenarios, sin pirotecnia (horario por anunciar)"
     },
     {
       "hora": "Viernes 25 de diciembre, 18:00",
