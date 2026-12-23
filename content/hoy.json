@@ -1,29 +1,42 @@
 {
-  "fecha": "Martes 22 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Miércoles 23 de diciembre de 2026",
+  "actualizado": "07:10 h",
   "clima": {
-    "max": 26,
-    "min": 12,
+    "max": 24,
+    "min": 13,
     "ahora": null,
-    "texto": "Martes despejado y soleado en Santiago de Querétaro, con máxima de 26 °C y mínima de 12 °C; no se prevén lluvias. Abrígate en la mañana y en la noche.",
+    "texto": "Miércoles despejado en Santiago de Querétaro, con máxima de 24 °C y mínima de 13 °C; no se prevén lluvias. Desde mañana jueves baja la temperatura por la segunda tormenta invernal.",
     "lluvia": "Sin lluvia prevista",
-    "viento": "Calmo, alrededor de 7 km/h",
+    "viento": "Ligero, alrededor de 7 km/h",
     "fuente": "Panorama"
   },
-  "municipios": [],
+  "municipios": [
+    {
+      "nombre": "Tequisquiapan",
+      "max": 25,
+      "min": 11,
+      "lluvia": "Sin lluvia"
+    },
+    {
+      "nombre": "Bernal (Ezequiel Montes)",
+      "max": 21,
+      "min": 12,
+      "lluvia": "Sin lluvia"
+    }
+  ],
   "vialidades": [
     {
       "nombre": "Autopista México-Querétaro",
       "icono": "AU",
       "color": "#2563eb",
-      "estado": "La Guardia Nacional atendió este martes un accidente de un vehículo de carga en el km 64 y abanderó la zona; Capufe y la Guardia Nacional reportan afectaciones en la vía. Consulta el 074 antes de salir.",
+      "estado": "Este miércoles un vehículo de carga salió del camino a la altura del km 52, según la Guardia Nacional; Capufe y la GN reportan otros incidentes en la vía. Consulta el 074 antes de salir.",
       "nivel": "warn"
     },
     {
       "nombre": "Paseo 5 de Febrero (Universidad–Epigmenio González)",
       "icono": "5F",
       "color": "#dc2626",
-      "estado": "La noche del lunes un tractocamión salió de los carriles centrales al dejar el paso inferior de avenida Universidad (sentido norte-sur) y derribó árboles y una luminaria; el tramo hacia la carretera a Tlacote quedó sin alumbrado. Además, los carriles centrales de sur a norte entre Universidad y Epigmenio González siguen cerrados por trabajos. Circula con precaución.",
+      "estado": "Los carriles centrales de sur a norte entre Universidad y Epigmenio González siguen cerrados por trabajos. Circula con precaución.",
       "nivel": "warn"
     },
     {
@@ -46,6 +59,13 @@
       "color": "#dc2626",
       "estado": "Recarpetado de más de 3 km en ambos sentidos del Circuito Puerta Real y parte de Prolongación El Jacal, en horario nocturno de 21:00 a 6:00. Circula con precaución.",
       "nivel": "warn"
+    },
+    {
+      "nombre": "Qrobús",
+      "icono": "QB",
+      "color": "#16a34a",
+      "estado": "Rutas y frecuencias normales. El 24 y 31 de diciembre y el 5 de enero las rutas nocturnas (M214, M215, M216, M217, T01, T02, T04, T07 y T12) se extienden hasta la madrugada; el 25 de diciembre y el 1 de enero habrá servicio con menor frecuencia (AMEQ).",
+      "nivel": "ok"
     }
   ],
   "avisos": [
@@ -70,8 +90,8 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Heladas en la sierra de Querétaro",
-      "texto": "El SMN prevé para hoy mínimas de 0 a 5 °C y posibles heladas en las zonas serranas del estado, además de lluvias aisladas. Abrígate y maneja con precaución.",
+      "titulo": "Frío desde mañana: hasta 2 °C en la sierra",
+      "texto": "Protección Civil estatal prevé que el jueves 24 y el viernes 25 bajen las temperaturas en todo el estado: mínimas de 7 y 5 °C en la zona metropolitana y de 3 y 2 °C en San Joaquín y Pinal de Amoles, con posibles lluvias dispersas el jueves en la sierra. Abrígate.",
       "nivel": "warn"
     },
     {
@@ -336,7 +356,7 @@
     },
     {
       "titulo": "Credencial del INE: plazo al 25 de enero",
-      "texto": "El INE en Querétaro atiende la Campaña Anual Intensa en sus 17 módulos; después del 25 de enero de 2027 se suspenden las actualizaciones al padrón. La Comisión del Registro Federal de Electores ya extendió hasta el 6 de junio de 2027 la vigencia de las credenciales que vencen el 31 de diciembre, pero la prórroga no sustituye la renovación. Los módulos del INE atienden con normalidad hasta el miércoles 23 de diciembre, cierran desde el 24 y reabren el lunes 4 de enero.",
+      "texto": "El INE en Querétaro atiende la Campaña Anual Intensa en sus 17 módulos; después del 25 de enero de 2027 se suspenden las actualizaciones al padrón. La Comisión del Registro Federal de Electores ya extendió hasta el 6 de junio de 2027 la vigencia de las credenciales que vencen el 31 de diciembre, pero la prórroga no sustituye la renovación. Hoy miércoles 23 es el último día de atención en los módulos antes de las fiestas: cierran desde el 24 y reabren el lunes 4 de enero.",
       "nivel": "warn"
     },
     {
@@ -367,7 +387,7 @@
   ],
   "agenda": [
     {
-      "hora": "Miércoles 23 de diciembre, 19:00",
+      "hora": "Hoy, 19:00",
       "texto": "Cabalgata de Navidad en el Centro Histórico de Querétaro; sale de avenida Corregidora, a la altura de Morelos"
     },
     {
@@ -379,15 +399,15 @@
       "texto": "Recibimiento del Año Nuevo en la Calzada de Los Arcos: show de drones, láser y artistas en tres escenarios, sin pirotecnia (horario por anunciar)"
     },
     {
+      "hora": "Viernes 25 de diciembre, 16:00",
+      "texto": "Corrida navideña en la plaza de toros de San Juan del Río, con Diego Silveti en el cartel; un juez federal resolverá el 24 si suspende el uso de instrumentos taurinos"
+    },
+    {
       "hora": "Viernes 25 de diciembre, 18:00",
       "texto": "Verbena de Navidad en el Jardín Zenea"
     },
     {
-      "hora": "Hoy",
-      "texto": "Final de vuelta de la Liga MX Femenil: América vs. Rayadas en la Ciudad de México (ida: América 4-2)"
-    },
-    {
-      "hora": "Miércoles 23 de diciembre, 16:00 a 23:00",
+      "hora": "Hoy, 16:00 a 23:00",
       "texto": "Caravana Navideña por el Cuidado Animal en el arcotecho de Amazcala, El Marqués: desfile a las 18:00, verbena y Reyes Magos; entrada libre"
     },
     {
