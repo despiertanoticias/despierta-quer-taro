@@ -1,6 +1,6 @@
 {
   "fecha": "Martes 22 de diciembre de 2026",
-  "actualizado": "07:00 h",
+  "actualizado": "18:45 h",
   "clima": {
     "max": 26,
     "min": 12,
@@ -49,6 +49,16 @@
     }
   ],
   "avisos": [
+    {
+      "titulo": "Fuga en toma clandestina en Santa Cruz Escandón",
+      "texto": "Protección Civil de San Juan del Río evacuó de madrugada a 95 personas de 16 casas en la zona de Los Rocíos por una fuga de MTBE, aditivo inflamable de la gasolina, y fijó un perímetro de unos 100 metros. Evita la zona y sigue las indicaciones de las autoridades.",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Gobierno estatal, de vacaciones hasta el 6 de enero",
+      "texto": "Las dependencias estatales trabajan con guardias del 22 de diciembre al 6 de enero; seguridad pública y Protección Civil operan con normalidad. Considéralo si tienes trámites pendientes.",
+      "nivel": "ok"
+    },
     {
       "titulo": "Corregidora: sin recolección de basura el 25 y el 1",
       "texto": "Servicios Públicos de Corregidora suspende la recolección el viernes 25 de diciembre y el viernes 1 de enero; se reanuda al día siguiente en rutas y horarios habituales. No saques residuos a la calle esos días.",
@@ -356,10 +366,6 @@
     }
   ],
   "agenda": [
-    {
-      "hora": "Hoy, 13:45 aprox.",
-      "texto": "Regreso de la nave Starship del vuelo 16 e intento de atraparla con la torre en Starbase, Texas"
-    },
     {
       "hora": "Miércoles 23 de diciembre, 19:00",
       "texto": "Cabalgata de Navidad en el Centro Histórico de Querétaro; sale de avenida Corregidora, a la altura de Morelos"
