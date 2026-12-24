@@ -1,6 +1,6 @@
 {
   "fecha": "Miércoles 23 de diciembre de 2026",
-  "actualizado": "07:10 h",
+  "actualizado": "18:40 h",
   "clima": {
     "max": 24,
     "min": 13,
@@ -29,7 +29,7 @@
       "nombre": "Autopista México-Querétaro",
       "icono": "AU",
       "color": "#2563eb",
-      "estado": "Este miércoles un vehículo de carga salió del camino a la altura del km 52, según la Guardia Nacional; Capufe y la GN reportan otros incidentes en la vía. Consulta el 074 antes de salir.",
+      "estado": "Este miércoles, filas de más de 20 km rumbo a la CDMX entre La Palma (Pedro Escobedo) y San Juan del Río; la SICT estima hasta 10 horas de viaje a la capital por obras y percances. Capufe reportó un cierre y derrame de diésel en el km 82, rumbo a la CDMX, por choque de tractocamiones. Considera el macrolibramiento y consulta el 074 antes de salir.",
       "nivel": "warn"
     },
     {
@@ -69,6 +69,21 @@
     }
   ],
   "avisos": [
+    {
+      "titulo": "Estacionamientos: un peso más desde el 1 de enero",
+      "texto": "En el municipio de Querétaro, la primera hora en plazas comerciales pasa de 17 a 18 pesos (tipo A), de 15 a 16 (B) y de 9 a 10 (C); en estacionamientos públicos independientes sube de 38 a 39, de 30 a 31 y de 24 a 25 pesos, según la categoría (Movilidad municipal).",
+      "nivel": "warn"
+    },
+    {
+      "titulo": "Embarazadas: vacuna contra el VSR en el IMSS",
+      "texto": "Las Unidades de Medicina Familiar del IMSS en el estado vacunan contra el virus sincitial respiratorio a embarazadas de 32 a 36 semanas, de lunes a viernes de 8:00 a 20:00. Lleva tu cartilla y tu expediente de embarazo.",
+      "nivel": "ok"
+    },
+    {
+      "titulo": "Sin mañanera el 24, 25, 31 y 1",
+      "texto": "La conferencia matutina de la presidenta se suspende el 24 y 25 de diciembre y el 31 de diciembre y 1 de enero; regresa el lunes 28.",
+      "nivel": "ok"
+    },
     {
       "titulo": "Fuga en toma clandestina en Santa Cruz Escandón",
       "texto": "Protección Civil de San Juan del Río evacuó de madrugada a 95 personas de 16 casas en la zona de Los Rocíos por una fuga de MTBE, aditivo inflamable de la gasolina, y fijó un perímetro de unos 100 metros. Evita la zona y sigue las indicaciones de las autoridades.",
