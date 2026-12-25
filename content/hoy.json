@@ -1,14 +1,14 @@
 {
-  "fecha": "Jueves 24 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Viernes 25 de diciembre de 2026",
+  "actualizado": "07:05 h",
   "clima": {
-    "max": 24,
-    "min": 10,
+    "max": 21,
+    "min": 9,
     "ahora": null,
-    "texto": "Nochebuena con cielo despejado y ambiente frío en Santiago de Querétaro: máxima de 24 °C y mínima de 10 °C, sin lluvia. Protección Civil prevé mínimas de hasta 5 °C en la zona metropolitana entre hoy y mañana por la segunda tormenta invernal.",
-    "lluvia": "Sin lluvia prevista (0 %)",
-    "viento": "Ligero, alrededor de 7 km/h",
-    "fuente": "Panorama / Protección Civil estatal"
+    "texto": "Navidad fresca con nubes dispersas en Santiago de Querétaro: máxima de 21 °C y mínima de 9 °C. Por el frente frío 14 se prevén lluvias aisladas en el estado y heladas en la sierra la madrugada del sábado, con mínimas de -5 a 0 °C.",
+    "lluvia": "Sin lluvia prevista en la capital; posibles lluvias aisladas en el estado",
+    "viento": "Ligero, alrededor de 14 km/h (4 m/s)",
+    "fuente": "Panorama / pronóstico SMN (Uno TV)"
   },
   "municipios": [],
   "vialidades": [
@@ -16,7 +16,7 @@
       "nombre": "Autopista México-Querétaro",
       "icono": "AU",
       "color": "#2563eb",
-      "estado": "Este jueves por la mañana, un tráiler chocó contra una camioneta en el km 41, en Cuautitlán Izcalli, rumbo a la CDMX: cerraron los carriles centrales y hubo tres lesionados leves; el tránsito se desvió por laterales. En San Juan del Río también se reportó un choque múltiple con un tráiler. Espera carga alta por las fiestas; considera el macrolibramiento y consulta el 074 antes de salir.",
+      "estado": "Capufe reportó neblina a la altura del km 133 en la madrugada de este viernes (1:49 h); maneja con precaución y luces encendidas. Por las vacaciones se espera carga vehicular alta; consulta el 074 antes de salir.",
       "nivel": "warn"
     },
     {
@@ -58,19 +58,19 @@
       "nombre": "Qrobús",
       "icono": "QB",
       "color": "#16a34a",
-      "estado": "Rutas y frecuencias normales. El 24 y 31 de diciembre y el 5 de enero las rutas nocturnas (M214, M215, M216, M217, T01, T02, T04, T07 y T12) se extienden hasta la madrugada; el 25 de diciembre y el 1 de enero habrá servicio con menor frecuencia (AMEQ).",
+      "estado": "Hoy, 25 de diciembre, opera con menos unidades por la baja de pasajeros; el 1 de enero tampoco se suspende el servicio. El 31 de diciembre y el 5 de enero las rutas nocturnas (M214, M215, M216, M217, T01, T02, T04, T07 y T12) se extienden hasta la madrugada (AMEQ).",
       "nivel": "ok"
     }
   ],
   "avisos": [
     {
-      "titulo": "IMSS abierto el 25 de diciembre",
+      "titulo": "IMSS abierto hoy, 25 de diciembre",
       "texto": "Urgencias y Hospitalización funcionan en los HGR 1 (avenida Zaragoza) y 2 (El Marqués) y en el HGZ 3 (San Juan del Río); atienden 24 horas las UMF 4 (Tequisquiapan), 6 y 7 (San Juan del Río), 8 (El Marqués), 9 (Felipe Carrillo Puerto), 12 (Cadereyta), 15 (Desarrollo San Pablo) y 17 (Santa Bárbara).",
       "nivel": "ok"
     },
     {
       "titulo": "Hoy No Circula en CDMX y Edomex",
-      "texto": "Si viajas a la capital este jueves 24, no circulan de 5:00 a 22:00 los autos con engomado verde, terminación de placa 1 y 2 y hologramas 1 y 2, incluidas placas foráneas.",
+      "texto": "Si viajas a la capital este viernes 25, no circulan de 5:00 a 22:00 los autos con engomado azul, terminación de placa 9 y 0 y hologramas 1 y 2; las placas foráneas no circulan de 5:00 a 11:00. Exentos: hologramas 0 y 00, eléctricos e híbridos.",
       "nivel": "warn"
     },
     {
@@ -89,8 +89,8 @@
       "nivel": "ok"
     },
     {
-      "titulo": "Sin mañanera el 24, 25, 31 y 1",
-      "texto": "La conferencia matutina de la presidenta se suspende el 24 y 25 de diciembre y el 31 de diciembre y 1 de enero; regresa el lunes 28.",
+      "titulo": "Sin mañanera hoy ni el 31 y 1",
+      "texto": "La conferencia matutina de la presidenta no se realiza hoy 25 ni el 31 de diciembre y 1 de enero; regresa el lunes 28.",
       "nivel": "ok"
     },
     {
@@ -114,8 +114,8 @@
       "nivel": "warn"
     },
     {
-      "titulo": "Frío hoy y mañana: hasta 2 °C en la sierra",
-      "texto": "Protección Civil estatal prevé que el jueves 24 y el viernes 25 bajen las temperaturas en todo el estado: mínimas de 7 y 5 °C en la zona metropolitana y de 3 y 2 °C en San Joaquín y Pinal de Amoles, con posibles lluvias dispersas el jueves en la sierra. Abrígate.",
+      "titulo": "Frío y heladas en la sierra",
+      "texto": "El frente frío 14 mantiene el ambiente frío en el estado: se prevén lluvias aisladas este viernes y heladas en las zonas serranas la madrugada del sábado, con mínimas de -5 a 0 °C. Abrígate y no uses calentones dentro de casa.",
       "nivel": "warn"
     },
     {
@@ -375,7 +375,7 @@
     },
     {
       "titulo": "Credencial del INE: plazo al 25 de enero",
-      "texto": "El INE en Querétaro atiende la Campaña Anual Intensa en sus 17 módulos; después del 25 de enero de 2027 se suspenden las actualizaciones al padrón. La Comisión del Registro Federal de Electores ya extendió hasta el 6 de junio de 2027 la vigencia de las credenciales que vencen el 31 de diciembre, pero la prórroga no sustituye la renovación. Hoy miércoles 23 es el último día de atención en los módulos antes de las fiestas: cierran desde el 24 y reabren el lunes 4 de enero.",
+      "texto": "El INE en Querétaro atiende la Campaña Anual Intensa en sus 17 módulos; después del 25 de enero de 2027 se suspenden las actualizaciones al padrón. La Comisión del Registro Federal de Electores ya extendió hasta el 6 de junio de 2027 la vigencia de las credenciales que vencen el 31 de diciembre, pero la prórroga no sustituye la renovación. Los módulos están cerrados por las fiestas y reabren el lunes 4 de enero.",
       "nivel": "warn"
     },
     {
@@ -406,24 +406,20 @@
   ],
   "agenda": [
     {
+      "hora": "Hoy, 16:00",
+      "texto": "Corrida de Navidad en la plaza del Centro Expositor de San Juan del Río, con Antonio Ferrera, «El Payo» y Diego Silveti (toros de Campo Hermoso) y la novillera Olga Casado; un tribunal revocó la suspensión que prohibía puyas, banderillas y espadas"
+    },
+    {
+      "hora": "Hoy, 18:00",
+      "texto": "Verbena de Navidad en el Jardín Zenea"
+    },
+    {
       "hora": "Jueves 31 de diciembre",
       "texto": "Recibimiento del Año Nuevo en la Calzada de Los Arcos: show de drones, láser y artistas en tres escenarios, sin pirotecnia (horario por anunciar)"
     },
     {
-      "hora": "Viernes 25 de diciembre, 16:00",
-      "texto": "Corrida navideña en la plaza de toros de San Juan del Río, con Diego Silveti en el cartel; un juez federal resolverá el 24 si suspende el uso de instrumentos taurinos"
-    },
-    {
-      "hora": "Viernes 25 de diciembre, 18:00",
-      "texto": "Verbena de Navidad en el Jardín Zenea"
-    },
-    {
       "hora": "Hasta el 31 de diciembre, 9:00 a 14:00 y 16:00 a 21:00",
       "texto": "Pista de hielo gratuita en la Plaza del Gran Cué, El Pueblito, Corregidora (copia impresa de la CURP y carta responsiva firmada)"
-    },
-    {
-      "hora": "Hasta el 24 de diciembre",
-      "texto": "Actividades navideñas gratuitas en Pedro Escobedo: desfile en avenida Panamericana (10), piñatas con la Estudiantina de la UAQ (16), danza folclórica (18) y Santa Claus (24)"
     },
     {
       "hora": "Martes 29 de diciembre",
@@ -448,10 +444,6 @@
     {
       "hora": "Jueves 28 de enero de 2027",
       "texto": "Partido amistoso México vs. Uruguay en el Estadio Corregidora"
-    },
-    {
-      "hora": "Hoy, 20:00",
-      "texto": "Misa de Nochebuena presidida por el obispo Víctor Alejandro Aguilar en la Catedral de Querétaro (el 31 de diciembre, misa de acción de gracias a la misma hora)"
     }
   ]
 }
