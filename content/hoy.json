@@ -1,6 +1,6 @@
 {
   "fecha": "Jueves 24 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:45 h",
   "clima": {
     "max": 24,
     "min": 10,
@@ -16,7 +16,7 @@
       "nombre": "Autopista México-Querétaro",
       "icono": "AU",
       "color": "#2563eb",
-      "estado": "Este miércoles, filas de más de 20 km rumbo a la CDMX entre La Palma (Pedro Escobedo) y San Juan del Río; la SICT estima hasta 10 horas de viaje a la capital por obras y percances. Capufe reportó un cierre y derrame de diésel en el km 82, rumbo a la CDMX, por choque de tractocamiones. Considera el macrolibramiento y consulta el 074 antes de salir.",
+      "estado": "Este jueves por la mañana, un tráiler chocó contra una camioneta en el km 41, en Cuautitlán Izcalli, rumbo a la CDMX: cerraron los carriles centrales y hubo tres lesionados leves; el tránsito se desvió por laterales. En San Juan del Río también se reportó un choque múltiple con un tráiler. Espera carga alta por las fiestas; considera el macrolibramiento y consulta el 074 antes de salir.",
       "nivel": "warn"
     },
     {
@@ -41,6 +41,13 @@
       "nivel": "warn"
     },
     {
+      "nombre": "Calle Plateros",
+      "icono": "PL",
+      "color": "#dc2626",
+      "estado": "Terminó el reencarpetado de 400 m entre Estibadores y Jardineros y ya se circula en ese tramo; la próxima semana inician trabajos en el cuerpo de subida (hacia el norte). Circula con precaución.",
+      "nivel": "warn"
+    },
+    {
       "nombre": "Circuito Puerta Real y El Jacal (Corregidora)",
       "icono": "PR",
       "color": "#dc2626",
@@ -56,6 +63,11 @@
     }
   ],
   "avisos": [
+    {
+      "titulo": "IMSS abierto el 25 de diciembre",
+      "texto": "Urgencias y Hospitalización funcionan en los HGR 1 (avenida Zaragoza) y 2 (El Marqués) y en el HGZ 3 (San Juan del Río); atienden 24 horas las UMF 4 (Tequisquiapan), 6 y 7 (San Juan del Río), 8 (El Marqués), 9 (Felipe Carrillo Puerto), 12 (Cadereyta), 15 (Desarrollo San Pablo) y 17 (Santa Bárbara).",
+      "nivel": "ok"
+    },
     {
       "titulo": "Hoy No Circula en CDMX y Edomex",
       "texto": "Si viajas a la capital este jueves 24, no circulan de 5:00 a 22:00 los autos con engomado verde, terminación de placa 1 y 2 y hologramas 1 y 2, incluidas placas foráneas.",
@@ -394,10 +406,6 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy, 17:30 y 19:00",
-      "texto": "Arrullo del Niño Dios en el Jardín Zenea (17:30) y Desfile de Carros Bíblicos en el Centro Histórico (19:00)"
-    },
-    {
       "hora": "Jueves 31 de diciembre",
       "texto": "Recibimiento del Año Nuevo en la Calzada de Los Arcos: show de drones, láser y artistas en tres escenarios, sin pirotecnia (horario por anunciar)"
     },
@@ -416,6 +424,10 @@
     {
       "hora": "Hasta el 24 de diciembre",
       "texto": "Actividades navideñas gratuitas en Pedro Escobedo: desfile en avenida Panamericana (10), piñatas con la Estudiantina de la UAQ (16), danza folclórica (18) y Santa Claus (24)"
+    },
+    {
+      "hora": "Martes 29 de diciembre",
+      "texto": "Asamblea del ejido de Santa Rosa Jáuregui, con informe del proyecto de lotificación en el cerro de Pie de Gallo, que activistas piden frenar por riesgo a una zona arqueológica"
     },
     {
       "hora": "Hasta el 10 de enero",
