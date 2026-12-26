@@ -1,6 +1,6 @@
 {
   "fecha": "Viernes 25 de diciembre de 2026",
-  "actualizado": "07:05 h",
+  "actualizado": "19:05 h",
   "clima": {
     "max": 21,
     "min": 9,
@@ -17,6 +17,13 @@
       "icono": "AU",
       "color": "#2563eb",
       "estado": "Capufe reportó neblina a la altura del km 133 en la madrugada de este viernes (1:49 h); maneja con precaución y luces encendidas. Por las vacaciones se espera carga vehicular alta; consulta el 074 antes de salir.",
+      "nivel": "warn"
+    },
+    {
+      "nombre": "Carretera 120 (Galindo–Amealco)",
+      "icono": "120",
+      "color": "#dc2626",
+      "estado": "Esta mañana un choque frontal entre dos camionetas en el km 28 dejó una persona sin vida; la circulación se cerró en ese punto y se habilitó un desvío lateral, con desvío de vehículos pesados. Circula con precaución.",
       "nivel": "warn"
     },
     {
@@ -63,6 +70,11 @@
     }
   ],
   "avisos": [
+    {
+      "titulo": "Alerta por Dysport 500 U falsificado",
+      "texto": "Cofepris pide no comprar ni usar Dysport 500 U de los lotes 025157, P27580, P27588 y P31320, que el fabricante no reconoce. No compres medicamentos en redes sociales y revisa lote y caducidad.",
+      "nivel": "warn"
+    },
     {
       "titulo": "IMSS abierto hoy, 25 de diciembre",
       "texto": "Urgencias y Hospitalización funcionan en los HGR 1 (avenida Zaragoza) y 2 (El Marqués) y en el HGZ 3 (San Juan del Río); atienden 24 horas las UMF 4 (Tequisquiapan), 6 y 7 (San Juan del Río), 8 (El Marqués), 9 (Felipe Carrillo Puerto), 12 (Cadereyta), 15 (Desarrollo San Pablo) y 17 (Santa Bárbara).",
@@ -405,10 +417,6 @@
     }
   ],
   "agenda": [
-    {
-      "hora": "Hoy, 16:00",
-      "texto": "Corrida de Navidad en la plaza del Centro Expositor de San Juan del Río, con Antonio Ferrera, «El Payo» y Diego Silveti (toros de Campo Hermoso) y la novillera Olga Casado; un tribunal revocó la suspensión que prohibía puyas, banderillas y espadas"
-    },
     {
       "hora": "Hoy, 18:00",
       "texto": "Verbena de Navidad en el Jardín Zenea"
