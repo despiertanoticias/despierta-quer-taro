@@ -1,13 +1,13 @@
 {
-  "fecha": "Viernes 25 de diciembre de 2026",
-  "actualizado": "19:05 h",
+  "fecha": "Sábado 26 de diciembre de 2026",
+  "actualizado": "06:55 h",
   "clima": {
-    "max": 21,
+    "max": 22,
     "min": 9,
     "ahora": null,
-    "texto": "Navidad fresca con nubes dispersas en Santiago de Querétaro: máxima de 21 °C y mínima de 9 °C. Por el frente frío 14 se prevén lluvias aisladas en el estado y heladas en la sierra la madrugada del sábado, con mínimas de -5 a 0 °C.",
-    "lluvia": "Sin lluvia prevista en la capital; posibles lluvias aisladas en el estado",
-    "viento": "Ligero, alrededor de 14 km/h (4 m/s)",
+    "texto": "Sábado despejado y soleado en Santiago de Querétaro: máxima de 22 °C y mínima de 9 °C. Sale el frente frío 14 y entra el 15 por el norte; se prevén heladas en zonas serranas del estado la madrugada del domingo, con mínimas de -5 a 0 °C.",
+    "lluvia": "Sin lluvia prevista (0 %)",
+    "viento": "Ligero, alrededor de 7 km/h (2 m/s)",
     "fuente": "Panorama / pronóstico SMN (Uno TV)"
   },
   "municipios": [],
@@ -16,14 +16,7 @@
       "nombre": "Autopista México-Querétaro",
       "icono": "AU",
       "color": "#2563eb",
-      "estado": "Capufe reportó neblina a la altura del km 133 en la madrugada de este viernes (1:49 h); maneja con precaución y luces encendidas. Por las vacaciones se espera carga vehicular alta; consulta el 074 antes de salir.",
-      "nivel": "warn"
-    },
-    {
-      "nombre": "Carretera 120 (Galindo–Amealco)",
-      "icono": "120",
-      "color": "#dc2626",
-      "estado": "Esta mañana un choque frontal entre dos camionetas en el km 28 dejó una persona sin vida; la circulación se cerró en ese punto y se habilitó un desvío lateral, con desvío de vehículos pesados. Circula con precaución.",
+      "estado": "Capufe reportó a las 4:27 de este sábado un cierre parcial de carril por un accidente (impacto contra una piedra) en el km 188, dirección CDMX; a las 4:56 la circulación quedó restablecida. Por las vacaciones se espera carga vehicular alta; consulta el 074 antes de salir.",
       "nivel": "warn"
     },
     {
@@ -65,7 +58,7 @@
       "nombre": "Qrobús",
       "icono": "QB",
       "color": "#16a34a",
-      "estado": "Hoy, 25 de diciembre, opera con menos unidades por la baja de pasajeros; el 1 de enero tampoco se suspende el servicio. El 31 de diciembre y el 5 de enero las rutas nocturnas (M214, M215, M216, M217, T01, T02, T04, T07 y T12) se extienden hasta la madrugada (AMEQ).",
+      "estado": "El 1 de enero no se suspende el servicio. El 31 de diciembre y el 5 de enero las rutas nocturnas (M214, M215, M216, M217, T01, T02, T04, T07 y T12) se extienden hasta la madrugada (AMEQ).",
       "nivel": "ok"
     }
   ],
@@ -76,18 +69,13 @@
       "nivel": "warn"
     },
     {
-      "titulo": "IMSS abierto hoy, 25 de diciembre",
-      "texto": "Urgencias y Hospitalización funcionan en los HGR 1 (avenida Zaragoza) y 2 (El Marqués) y en el HGZ 3 (San Juan del Río); atienden 24 horas las UMF 4 (Tequisquiapan), 6 y 7 (San Juan del Río), 8 (El Marqués), 9 (Felipe Carrillo Puerto), 12 (Cadereyta), 15 (Desarrollo San Pablo) y 17 (Santa Bárbara).",
-      "nivel": "ok"
-    },
-    {
       "titulo": "Hoy No Circula en CDMX y Edomex",
-      "texto": "Si viajas a la capital este viernes 25, no circulan de 5:00 a 22:00 los autos con engomado azul, terminación de placa 9 y 0 y hologramas 1 y 2; las placas foráneas no circulan de 5:00 a 11:00. Exentos: hologramas 0 y 00, eléctricos e híbridos.",
+      "texto": "Si viajas a la capital este sábado 26, de 5:00 a 22:00 no circulan los autos con holograma 2, los de holograma 1 con terminación de placa par y los de placas foráneas. Pueden circular hologramas 0 y 00 y vehículos exentos.",
       "nivel": "warn"
     },
     {
-      "titulo": "Operativo contra venta de pirotecnia hoy y del 29 al 31",
-      "texto": "En el municipio de Querétaro ningún comercio tiene permiso para vender pirotecnia; ya se aseguraron unos 450 kilos. Habrá operativos con la 17 Zona Militar este 24 y del 29 al 31 de diciembre.",
+      "titulo": "Operativo contra venta de pirotecnia del 29 al 31",
+      "texto": "En el municipio de Querétaro ningún comercio tiene permiso para vender pirotecnia; ya se aseguraron unos 450 kilos. Habrá operativos con la 17 Zona Militar del 29 al 31 de diciembre.",
       "nivel": "warn"
     },
     {
@@ -101,11 +89,6 @@
       "nivel": "ok"
     },
     {
-      "titulo": "Sin mañanera hoy ni el 31 y 1",
-      "texto": "La conferencia matutina de la presidenta no se realiza hoy 25 ni el 31 de diciembre y 1 de enero; regresa el lunes 28.",
-      "nivel": "ok"
-    },
-    {
       "titulo": "Fuga en toma clandestina en Santa Cruz Escandón",
       "texto": "Protección Civil de San Juan del Río evacuó de madrugada a 95 personas de 16 casas en la zona de Los Rocíos por una fuga de MTBE, aditivo inflamable de la gasolina, y fijó un perímetro de unos 100 metros. Evita la zona y sigue las indicaciones de las autoridades.",
       "nivel": "warn"
@@ -116,8 +99,8 @@
       "nivel": "ok"
     },
     {
-      "titulo": "Corregidora: sin recolección de basura el 25 y el 1",
-      "texto": "Servicios Públicos de Corregidora suspende la recolección el viernes 25 de diciembre y el viernes 1 de enero; se reanuda al día siguiente en rutas y horarios habituales. No saques residuos a la calle esos días.",
+      "titulo": "Corregidora: sin recolección de basura el 1 de enero",
+      "texto": "Servicios Públicos de Corregidora suspende la recolección el viernes 1 de enero; se reanuda al día siguiente en rutas y horarios habituales. No saques residuos a la calle ese día.",
       "nivel": "warn"
     },
     {
@@ -127,7 +110,7 @@
     },
     {
       "titulo": "Frío y heladas en la sierra",
-      "texto": "El frente frío 14 mantiene el ambiente frío en el estado: se prevén lluvias aisladas este viernes y heladas en las zonas serranas la madrugada del sábado, con mínimas de -5 a 0 °C. Abrígate y no uses calentones dentro de casa.",
+      "texto": "Con la entrada del frente frío 15 por el norte, se prevén heladas en las zonas serranas del estado la madrugada del domingo 27, con mínimas de -5 a 0 °C. Abrígate y no uses anafres, braseros ni calentones dentro de casa: el monóxido de carbono puede intoxicar. Ante síntomas, sal al aire libre y llama al 911.",
       "nivel": "warn"
     },
     {
@@ -418,8 +401,8 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy, 18:00",
-      "texto": "Verbena de Navidad en el Jardín Zenea"
+      "hora": "Hoy",
+      "texto": "Tarde musical gratuita «La Navidad en Alameda» en la Alameda de Querétaro"
     },
     {
       "hora": "Jueves 31 de diciembre",
